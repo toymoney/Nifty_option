@@ -5903,7 +5903,7 @@
       "target": 140.19,
       "stop": 109.71,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "STOP",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|47839",
@@ -5931,9 +5931,9 @@
         },
         "spot": 25807.05
       },
-      "last": 108.95,
-      "last_seen": "2026-11-30T10:05:30.096185+05:30",
-      "checked_until": "2026-11-30T10:04:00+05:30",
+      "last": 103.45,
+      "last_seen": "2026-11-30T10:06:00+05:30",
+      "checked_until": "2026-11-30T10:05:00+05:30",
       "entry_minute_excluded": true,
       "x": [
         1.0,
@@ -5964,7 +5964,12 @@
       "journal_changed": false,
       "journal_reason": "usual setup rules",
       "base_allowed": true,
-      "journal_role": "main"
+      "journal_role": "main",
+      "closed": "2026-11-30T10:06:00+05:30",
+      "exit_price": 109.71,
+      "evidence": "completed_1m_candle",
+      "gross_pct": -10.000000000000009,
+      "net_estimated_pct": -10.500000000000009
     },
     {
       "id": "158b5cd32f4a3f",
@@ -5979,7 +5984,7 @@
       "target": 126.5,
       "stop": 99.0,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "TARGET",
       "shadow": true,
       "features_snapshot": {
         "key": "NSE_FO|47846",
@@ -6007,13 +6012,18 @@
         },
         "spot": 25807.05
       },
-      "last": 129.1,
-      "last_seen": "2026-11-30T10:05:30.096185+05:30",
-      "checked_until": "2026-11-30T10:04:00+05:30",
+      "last": 137.0,
+      "last_seen": "2026-11-30T10:06:00+05:30",
+      "checked_until": "2026-11-30T10:05:00+05:30",
       "entry_minute_excluded": true,
       "parent_id": "302a60de30a03c",
       "journal_role": "counter",
-      "counter_definition": "Buy opposite CE/PE at same strike and time; shadow only"
+      "counter_definition": "Buy opposite CE/PE at same strike and time; shadow only",
+      "closed": "2026-11-30T10:06:00+05:30",
+      "exit_price": 126.5,
+      "evidence": "completed_1m_candle",
+      "gross_pct": 14.999999999999991,
+      "net_estimated_pct": 14.499999999999991
     }
   ],
   "outbox": [
@@ -6880,6 +6890,11 @@
     {
       "id": "entry-302a60de30a03c",
       "text": "S1 PAPER RESEARCH | NIFTY 25800 CE\nExpiry 2026-12-01 | 10:00:56 IST\nLTP/reference \u20b9121.90\nTarget \u20b9140.19 (+15%) | SL \u20b9109.71 (-10%)\nNo trailing SL.\nKronos 15m forecast +0.120% | learned score 0.550 (not calibrated win probability)\nID 302a60de30a03c",
+      "sent": true
+    },
+    {
+      "id": "exit-302a60de30a03c",
+      "text": "S1 | NIFTY 25800 CE\nSTOP: \u20b9109.71\nEvidence: completed_1m_candle\nID 302a60de30a03c | 10:06 IST",
       "sent": true
     }
   ],
