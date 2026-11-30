@@ -1181,6 +1181,202 @@
       "active_forward": null,
       "new_training_cases": 0,
       "milestone": false
+    },
+    "2026-11-30": {
+      "date": "2026-11-30",
+      "session_number": 7,
+      "market_session": true,
+      "today_summary": {
+        "S1": {
+          "alerts": 1,
+          "target": 0,
+          "stop": 1,
+          "unresolved": 0
+        },
+        "S2": {
+          "alerts": 1,
+          "target": 1,
+          "stop": 0,
+          "unresolved": 0
+        },
+        "S3": {
+          "alerts": 0,
+          "target": 0,
+          "stop": 0,
+          "unresolved": 0
+        }
+      },
+      "patterns": [
+        {
+          "tag": "side:CE",
+          "label": "buying calls",
+          "stats": {
+            "cases": 7,
+            "days": 5,
+            "wins": 5,
+            "losses": 2,
+            "mean_net_pct": 7.357136067249499
+          },
+          "comparison": {
+            "cases": 0,
+            "days": 0,
+            "wins": 0,
+            "losses": 0,
+            "mean_net_pct": null
+          },
+          "difference_pct": null,
+          "candidate_action": null
+        },
+        {
+          "tag": "iv:normal",
+          "label": "options with IV below 25%",
+          "stats": {
+            "cases": 6,
+            "days": 4,
+            "wins": 4,
+            "losses": 2,
+            "mean_net_pct": 6.166658745124417
+          },
+          "comparison": {
+            "cases": 1,
+            "days": 1,
+            "wins": 1,
+            "losses": 0,
+            "mean_net_pct": 14.499999999999991
+          },
+          "difference_pct": -8.333341254875574,
+          "candidate_action": null
+        },
+        {
+          "tag": "iv:high",
+          "label": "options with IV of 25% or more",
+          "stats": {
+            "cases": 1,
+            "days": 1,
+            "wins": 1,
+            "losses": 0,
+            "mean_net_pct": 14.499999999999991
+          },
+          "comparison": {
+            "cases": 6,
+            "days": 4,
+            "wins": 4,
+            "losses": 2,
+            "mean_net_pct": 6.166658745124417
+          },
+          "difference_pct": 8.333341254875574,
+          "candidate_action": null
+        },
+        {
+          "tag": "spread:tight",
+          "label": "options with a bid/ask gap of 1.5% or less",
+          "stats": {
+            "cases": 7,
+            "days": 5,
+            "wins": 5,
+            "losses": 2,
+            "mean_net_pct": 7.357136067249499
+          },
+          "comparison": {
+            "cases": 0,
+            "days": 0,
+            "wins": 0,
+            "losses": 0,
+            "mean_net_pct": null
+          },
+          "difference_pct": null,
+          "candidate_action": null
+        },
+        {
+          "tag": "forecast:small",
+          "label": "Kronos moves below 0.20%",
+          "stats": {
+            "cases": 7,
+            "days": 5,
+            "wins": 5,
+            "losses": 2,
+            "mean_net_pct": 7.357136067249499
+          },
+          "comparison": {
+            "cases": 0,
+            "days": 0,
+            "wins": 0,
+            "losses": 0,
+            "mean_net_pct": null
+          },
+          "difference_pct": null,
+          "candidate_action": null
+        },
+        {
+          "tag": "time:morning",
+          "label": "entries before noon",
+          "stats": {
+            "cases": 3,
+            "days": 3,
+            "wins": 2,
+            "losses": 1,
+            "mean_net_pct": 6.166994944521039
+          },
+          "comparison": {
+            "cases": 4,
+            "days": 2,
+            "wins": 3,
+            "losses": 1,
+            "mean_net_pct": 8.249741909295844
+          },
+          "difference_pct": -2.082746964774805,
+          "candidate_action": null
+        },
+        {
+          "tag": "time:afternoon",
+          "label": "entries after noon",
+          "stats": {
+            "cases": 4,
+            "days": 2,
+            "wins": 3,
+            "losses": 1,
+            "mean_net_pct": 8.249741909295844
+          },
+          "comparison": {
+            "cases": 3,
+            "days": 3,
+            "wins": 2,
+            "losses": 1,
+            "mean_net_pct": 6.166994944521039
+          },
+          "difference_pct": 2.082746964774805,
+          "candidate_action": null
+        },
+        {
+          "tag": "oi:rising",
+          "label": "open interest rising by at least 10%",
+          "stats": {
+            "cases": 7,
+            "days": 5,
+            "wins": 5,
+            "losses": 2,
+            "mean_net_pct": 7.357136067249499
+          },
+          "comparison": {
+            "cases": 0,
+            "days": 0,
+            "wins": 0,
+            "losses": 0,
+            "mean_net_pct": null
+          },
+          "difference_pct": null,
+          "candidate_action": null
+        }
+      ],
+      "actions": [],
+      "tomorrow_policy": null,
+      "evaluated_rule": null,
+      "tomorrow_policies": [],
+      "evaluated_rules": [],
+      "active_rules": [],
+      "active_forward": null,
+      "new_training_cases": 1,
+      "milestone": false
     }
   },
   "rules": {},
