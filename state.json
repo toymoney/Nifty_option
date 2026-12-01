@@ -1098,7 +1098,9 @@
     },
     "2026-12-01": {
       "date": "2026-12-01",
-      "diagnostics": {},
+      "diagnostics": {
+        "Kronos": "Native pretrained Kronos-mini forecast successful; no base-model fine-tuning."
+      },
       "expiry": "2026-12-01",
       "previous_date": "2026-11-30",
       "previous_spot": 26150.55,
@@ -1124,7 +1126,18 @@
           "key": "NSE_FO|47909"
         }
       },
-      "opening_done": true
+      "opening_done": true,
+      "forecast_slot": "20261201091",
+      "forecasts": [
+        {
+          "at": "2026-12-01T09:35:44.468637+05:30",
+          "return_15m": 0.00047172088389668687,
+          "reference_close": 26023.4,
+          "reference_bar": "2026-12-01T09:30:00+05:30",
+          "target_bar": "2026-12-01T09:45:00+05:30",
+          "predicted_close": 26035.67578125
+        }
+      ]
     }
   },
   "trades": [
@@ -6256,9 +6269,9 @@
         },
         "spot": 25956.05
       },
-      "last": 8.25,
-      "last_seen": "2026-12-01T09:32:08.368852+05:30",
-      "checked_until": "2026-12-01T09:30:00+05:30",
+      "last": 10.05,
+      "last_seen": "2026-12-01T09:37:15.908417+05:30",
+      "checked_until": "2026-12-01T09:36:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 23.041201892954692,
       "peer_iv": 28.620681307719785,
@@ -6313,9 +6326,9 @@
         },
         "spot": 25956.05
       },
-      "last": 12.7,
-      "last_seen": "2026-12-01T09:32:08.368852+05:30",
-      "checked_until": "2026-12-01T09:30:00+05:30",
+      "last": 15.6,
+      "last_seen": "2026-12-01T09:37:15.908417+05:30",
+      "checked_until": "2026-12-01T09:36:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 22.149811929230818,
       "peer_iv": 28.593879289814065,
@@ -6430,9 +6443,9 @@
         },
         "spot": 25956.05
       },
-      "last": 20.0,
-      "last_seen": "2026-12-01T09:32:08.368852+05:30",
-      "checked_until": "2026-12-01T09:30:00+05:30",
+      "last": 25.05,
+      "last_seen": "2026-12-01T09:37:15.908417+05:30",
+      "checked_until": "2026-12-01T09:36:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 19.434688600486552,
       "peer_iv": 28.482802410437795,
