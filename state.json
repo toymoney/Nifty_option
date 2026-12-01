@@ -6256,9 +6256,9 @@
         },
         "spot": 25956.05
       },
-      "last": 19.05,
-      "last_seen": "2026-12-01T09:21:40.322984+05:30",
-      "checked_until": "2026-12-01T09:20:25.158506+05:30",
+      "last": 12.8,
+      "last_seen": "2026-12-01T09:26:55.082021+05:30",
+      "checked_until": "2026-12-01T09:25:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 23.041201892954692,
       "peer_iv": 28.620681307719785,
@@ -6313,9 +6313,9 @@
         },
         "spot": 25956.05
       },
-      "last": 31.7,
-      "last_seen": "2026-12-01T09:21:40.322984+05:30",
-      "checked_until": "2026-12-01T09:20:25.158506+05:30",
+      "last": 20.5,
+      "last_seen": "2026-12-01T09:26:55.082021+05:30",
+      "checked_until": "2026-12-01T09:25:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 22.149811929230818,
       "peer_iv": 28.593879289814065,
@@ -6342,7 +6342,7 @@
       "target": 106.73,
       "stop": null,
       "direction": "DOWN",
-      "status": "OPEN",
+      "status": "VALUE_REACHED",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|47855",
@@ -6370,9 +6370,9 @@
         },
         "spot": 25956.05
       },
-      "last": 108.0,
-      "last_seen": "2026-12-01T09:21:40.322984+05:30",
-      "checked_until": "2026-12-01T09:20:25.158506+05:30",
+      "last": 108.15,
+      "last_seen": "2026-12-01T09:22:00+05:30",
+      "checked_until": "2026-12-01T09:21:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -16.739384238241,
       "peer_iv": 27.290710193315416,
@@ -6384,7 +6384,10 @@
         "provider_theta": -129.2692
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
-      "severity": "15\u201325%"
+      "severity": "15\u201325%",
+      "closed": "2026-12-01T09:22:00+05:30",
+      "exit_price": 106.73,
+      "evidence": "completed_1m_candle"
     },
     {
       "id": "d17e5981ae32c2",
@@ -6427,9 +6430,9 @@
         },
         "spot": 25956.05
       },
-      "last": 48.5,
-      "last_seen": "2026-12-01T09:21:40.322984+05:30",
-      "checked_until": "2026-12-01T09:20:25.158506+05:30",
+      "last": 33.35,
+      "last_seen": "2026-12-01T09:26:55.082021+05:30",
+      "checked_until": "2026-12-01T09:25:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 19.434688600486552,
       "peer_iv": 28.482802410437795,
@@ -6516,7 +6519,7 @@
       "target": 75.28,
       "stop": null,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "VALUE_REACHED",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|47894",
@@ -6544,9 +6547,9 @@
         },
         "spot": 25956.05
       },
-      "last": 70.2,
-      "last_seen": "2026-12-01T09:21:40.322984+05:30",
-      "checked_until": "2026-12-01T09:20:25.158506+05:30",
+      "last": 69.85,
+      "last_seen": "2026-12-01T09:22:00+05:30",
+      "checked_until": "2026-12-01T09:21:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 18.506816675327418,
       "peer_iv": 28.664469013932507,
@@ -6558,7 +6561,10 @@
         "provider_theta": -149.8816
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
-      "severity": "15\u201325%"
+      "severity": "15\u201325%",
+      "closed": "2026-12-01T09:22:00+05:30",
+      "exit_price": 75.28,
+      "evidence": "completed_1m_candle"
     },
     {
       "id": "701137a332a189",
@@ -6573,7 +6579,7 @@
       "target": 56.57,
       "stop": null,
       "direction": "DOWN",
-      "status": "OPEN",
+      "status": "VALUE_REACHED",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|47895",
@@ -6601,9 +6607,9 @@
         },
         "spot": 25956.05
       },
-      "last": 56.75,
-      "last_seen": "2026-12-01T09:21:40.322984+05:30",
-      "checked_until": "2026-12-01T09:20:25.158506+05:30",
+      "last": 57.8,
+      "last_seen": "2026-12-01T09:22:00+05:30",
+      "checked_until": "2026-12-01T09:21:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -21.61417817063417,
       "peer_iv": 27.720554305018887,
@@ -6615,7 +6621,10 @@
         "provider_theta": -146.7979
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
-      "severity": "15\u201325%"
+      "severity": "15\u201325%",
+      "closed": "2026-12-01T09:22:00+05:30",
+      "exit_price": 56.57,
+      "evidence": "completed_1m_candle"
     },
     {
       "id": "4cee39a3329927",
@@ -6630,7 +6639,7 @@
       "target": 103.36,
       "stop": null,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "VALUE_REACHED",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|47900",
@@ -6658,9 +6667,9 @@
         },
         "spot": 25956.05
       },
-      "last": 98.3,
-      "last_seen": "2026-12-01T09:21:40.322984+05:30",
-      "checked_until": "2026-12-01T09:20:25.158506+05:30",
+      "last": 97.55,
+      "last_seen": "2026-12-01T09:22:00+05:30",
+      "checked_until": "2026-12-01T09:21:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 15.63578135513064,
       "peer_iv": 29.106268893937614,
@@ -6672,7 +6681,10 @@
         "provider_theta": -153.1854
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
-      "severity": "15\u201325%"
+      "severity": "15\u201325%",
+      "closed": "2026-12-01T09:22:00+05:30",
+      "exit_price": 103.36,
+      "evidence": "completed_1m_candle"
     },
     {
       "id": "35774477172ce3",
@@ -6687,7 +6699,7 @@
       "target": 39.34,
       "stop": null,
       "direction": "DOWN",
-      "status": "OPEN",
+      "status": "VALUE_REACHED",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|47901",
@@ -6715,9 +6727,9 @@
         },
         "spot": 25956.05
       },
-      "last": 39.8,
-      "last_seen": "2026-12-01T09:21:40.322984+05:30",
-      "checked_until": "2026-12-01T09:20:25.158506+05:30",
+      "last": 40.45,
+      "last_seen": "2026-12-01T09:22:00+05:30",
+      "checked_until": "2026-12-01T09:21:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -24.180578917136476,
       "peer_iv": 28.029452178213198,
@@ -6729,7 +6741,10 @@
         "provider_theta": -142.8303
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
-      "severity": "15\u201325%"
+      "severity": "15\u201325%",
+      "closed": "2026-12-01T09:22:00+05:30",
+      "exit_price": 39.34,
+      "evidence": "completed_1m_candle"
     },
     {
       "id": "339d51cd622a54",
@@ -6744,7 +6759,7 @@
       "target": 27.08,
       "stop": null,
       "direction": "DOWN",
-      "status": "OPEN",
+      "status": "VALUE_REACHED",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|47904",
@@ -6772,9 +6787,9 @@
         },
         "spot": 25956.05
       },
-      "last": 28.65,
-      "last_seen": "2026-12-01T09:21:40.322984+05:30",
-      "checked_until": "2026-12-01T09:20:25.158506+05:30",
+      "last": 27.8,
+      "last_seen": "2026-12-01T09:22:00+05:30",
+      "checked_until": "2026-12-01T09:21:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -26.67089699696355,
       "peer_iv": 28.619453695445674,
@@ -6786,7 +6801,10 @@
         "provider_theta": -129.3449
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
-      "severity": "25%+"
+      "severity": "25%+",
+      "closed": "2026-12-01T09:22:00+05:30",
+      "exit_price": 27.08,
+      "evidence": "completed_1m_candle"
     },
     {
       "id": "860f7bbc58f6bc",
@@ -6801,7 +6819,7 @@
       "target": 18.2,
       "stop": null,
       "direction": "DOWN",
-      "status": "OPEN",
+      "status": "VALUE_REACHED",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|47906",
@@ -6829,9 +6847,9 @@
         },
         "spot": 25956.05
       },
-      "last": 19.1,
-      "last_seen": "2026-12-01T09:21:40.322984+05:30",
-      "checked_until": "2026-12-01T09:20:25.158506+05:30",
+      "last": 18.75,
+      "last_seen": "2026-12-01T09:22:00+05:30",
+      "checked_until": "2026-12-01T09:21:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -26.353951326707776,
       "peer_iv": 29.186953912643933,
@@ -6843,7 +6861,10 @@
         "provider_theta": -110.6751
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
-      "severity": "25%+"
+      "severity": "25%+",
+      "closed": "2026-12-01T09:22:00+05:30",
+      "exit_price": 18.2,
+      "evidence": "completed_1m_candle"
     }
   ],
   "outbox": [
@@ -7795,6 +7816,41 @@
     {
       "id": "exit-d40636be24b861",
       "text": "S3 | NIFTY 25950 CE\nVALUE_REACHED: \u20b978.75\nEvidence: polled_LTP valuation touch\nID d40636be24b861 | 09:21 IST",
+      "sent": true
+    },
+    {
+      "id": "exit-95243e39c978f8",
+      "text": "S3 | NIFTY 25900 CE\nVALUE_REACHED: \u20b9106.73\nEvidence: completed_1m_candle\nID 95243e39c978f8 | 09:22 IST",
+      "sent": true
+    },
+    {
+      "id": "exit-7590af8d8bd8df",
+      "text": "S3 | NIFTY 25950 PE\nVALUE_REACHED: \u20b975.28\nEvidence: completed_1m_candle\nID 7590af8d8bd8df | 09:22 IST",
+      "sent": true
+    },
+    {
+      "id": "exit-701137a332a189",
+      "text": "S3 | NIFTY 26000 CE\nVALUE_REACHED: \u20b956.57\nEvidence: completed_1m_candle\nID 701137a332a189 | 09:22 IST",
+      "sent": true
+    },
+    {
+      "id": "exit-4cee39a3329927",
+      "text": "S3 | NIFTY 26000 PE\nVALUE_REACHED: \u20b9103.36\nEvidence: completed_1m_candle\nID 4cee39a3329927 | 09:22 IST",
+      "sent": true
+    },
+    {
+      "id": "exit-35774477172ce3",
+      "text": "S3 | NIFTY 26050 CE\nVALUE_REACHED: \u20b939.34\nEvidence: completed_1m_candle\nID 35774477172ce3 | 09:22 IST",
+      "sent": true
+    },
+    {
+      "id": "exit-339d51cd622a54",
+      "text": "S3 | NIFTY 26100 CE\nVALUE_REACHED: \u20b927.08\nEvidence: completed_1m_candle\nID 339d51cd622a54 | 09:22 IST",
+      "sent": true
+    },
+    {
+      "id": "exit-860f7bbc58f6bc",
+      "text": "S3 | NIFTY 26150 CE\nVALUE_REACHED: \u20b918.20\nEvidence: completed_1m_candle\nID 860f7bbc58f6bc | 09:22 IST",
       "sent": true
     }
   ],
