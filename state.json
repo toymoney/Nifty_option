@@ -1127,7 +1127,7 @@
         }
       },
       "opening_done": true,
-      "forecast_slot": "20261201100",
+      "forecast_slot": "20261201101",
       "forecasts": [
         {
           "at": "2026-12-01T09:35:44.468637+05:30",
@@ -1144,6 +1144,14 @@
           "reference_bar": "2026-12-01T09:55:00+05:30",
           "target_bar": "2026-12-01T10:10:00+05:30",
           "predicted_close": 26003.876953125
+        },
+        {
+          "at": "2026-12-01T10:31:01.426318+05:30",
+          "return_15m": -4.5353182256513414e-05,
+          "reference_close": 25925.0,
+          "reference_bar": "2026-12-01T10:25:00+05:30",
+          "target_bar": "2026-12-01T10:40:00+05:30",
+          "predicted_close": 25923.82421875
         }
       ]
     }
@@ -6249,7 +6257,7 @@
       "target": 23.65,
       "stop": null,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "VALUE_REACHED",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|47846",
@@ -6277,9 +6285,9 @@
         },
         "spot": 25956.05
       },
-      "last": 17.05,
-      "last_seen": "2026-12-01T10:28:27.318841+05:30",
-      "checked_until": "2026-12-01T10:27:00+05:30",
+      "last": 24.85,
+      "last_seen": "2026-12-01T10:30:30.358629+05:30",
+      "checked_until": "2026-12-01T10:29:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 23.041201892954692,
       "peer_iv": 28.620681307719785,
@@ -6291,7 +6299,10 @@
         "provider_theta": -97.162
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
-      "severity": "15\u201325%"
+      "severity": "15\u201325%",
+      "closed": "2026-12-01T10:30:30.358629+05:30",
+      "exit_price": 24.85,
+      "evidence": "polled_LTP valuation touch"
     },
     {
       "id": "f2e3cca7de116d",
@@ -8098,6 +8109,11 @@
     {
       "id": "exit-f2e3cca7de116d",
       "text": "S3 | NIFTY 25850 PE\nVALUE_REACHED: \u20b936.22\nEvidence: completed_1m_candle\nID f2e3cca7de116d | 10:25 IST",
+      "sent": true
+    },
+    {
+      "id": "exit-7ed10b166c8a48",
+      "text": "S3 | NIFTY 25800 PE\nVALUE_REACHED: \u20b924.85\nEvidence: polled_LTP valuation touch\nID 7ed10b166c8a48 | 10:30 IST",
       "sent": true
     }
   ],
