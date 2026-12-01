@@ -1242,6 +1242,18 @@
       ],
       "new_training_cases": 0,
       "reported": true
+    },
+    "2026-12-02": {
+      "date": "2026-12-02",
+      "diagnostics": {},
+      "expiry": "2026-12-08",
+      "previous_date": "2026-12-01",
+      "previous_spot": 25893.25,
+      "previous_atm": 25900,
+      "opening_contracts": {
+        "CE": "NSE_FO|42758",
+        "PE": "NSE_FO|42759"
+      }
     }
   },
   "trades": [
@@ -8212,6 +8224,11 @@
     {
       "id": "report-2026-12-01-1",
       "text": "Kronos: Native pretrained Kronos-mini forecast successful; no base-model fine-tuning.\n",
+      "sent": true
+    },
+    {
+      "id": "online-2026-12-02",
+      "text": "Nifty research bot ONLINE | 2026-12-02\nExpiry 2026-12-08; previous-close ATM 25900.\nS1 Kronos + learning; S2 opening gap; S3 relative fair value.\nPaper alerts only. Daily report around 16:15 IST.",
       "sent": true
     }
   ],
