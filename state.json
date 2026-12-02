@@ -7256,9 +7256,9 @@
         },
         "spot": 25700.0
       },
-      "last": 341.25,
-      "last_seen": "2026-12-02T09:41:29.675191+05:30",
-      "checked_until": "2026-12-02T09:40:00+05:30",
+      "last": 349.35,
+      "last_seen": "2026-12-02T09:46:37.591339+05:30",
+      "checked_until": "2026-12-02T09:45:00+05:30",
       "entry_minute_excluded": true,
       "previous_close": 162.0,
       "opening": 219.75
