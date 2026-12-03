@@ -1403,7 +1403,9 @@
     },
     "2026-12-03": {
       "date": "2026-12-03",
-      "diagnostics": {},
+      "diagnostics": {
+        "Kronos": "Native pretrained Kronos-mini forecast successful; no base-model fine-tuning."
+      },
       "expiry": "2026-12-08",
       "previous_date": "2026-12-02",
       "previous_spot": 25670.0,
@@ -1429,7 +1431,18 @@
           "key": "NSE_FO|42749"
         }
       },
-      "opening_done": true
+      "opening_done": true,
+      "forecast_slot": "20261203091",
+      "forecasts": [
+        {
+          "at": "2026-12-03T09:35:45.188252+05:30",
+          "return_15m": 0.00020481976831110416,
+          "reference_close": 25754.35,
+          "reference_bar": "2026-12-03T09:30:00+05:30",
+          "target_bar": "2026-12-03T09:45:00+05:30",
+          "predicted_close": 25759.625
+        }
+      ]
     }
   },
   "trades": [
