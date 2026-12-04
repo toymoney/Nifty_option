@@ -1547,6 +1547,22 @@
       ],
       "new_training_cases": 0,
       "reported": true
+    },
+    "2026-12-04": {
+      "date": "2026-12-04",
+      "diagnostics": {
+        "S2": "Opening alert skipped: runner/data started after 09:25 IST; no backdated entry."
+      },
+      "expiry": "2026-12-08",
+      "previous_date": "2026-12-03",
+      "previous_spot": 25648.5,
+      "previous_atm": 25650,
+      "opening_contracts": {
+        "CE": "NSE_FO|42747",
+        "PE": "NSE_FO|42749"
+      },
+      "market_seen": true,
+      "opening_done": true
     }
   },
   "trades": [
@@ -8663,6 +8679,11 @@
     {
       "id": "report-2026-12-03-0",
       "text": "MY DAILY LEARNING REVIEW | 2026-12-03\nRecorded market session: 10\n\nWHAT I DID WELL\n- I have no verified target/value hit to call a success today.\n\nWHAT WENT WRONG\n- S2: 25650 CE hit its stop. I saved the entry conditions to compare with future results.\n\nWHAT THE RECORD IS TEACHING ME\n- Encouraging: options with IV of 25% or more: 1 targets and 0 stops across 1 sessions. Average paper result after assumed costs: +14.5% of entry premium. An observation only; not enough comparative evidence for a new rule.\n- I updated my small scoring model from 0 newly resolved alert(s). Kronos was not changed.\n\nWHAT I WILL TRY TOMORROW\n- Keep the entry rules while I collect more evidence. No extra filter is justified yet.\n- I will keep reviewing the opening and value-watch results. Their original rules stay fixed.\n\nMY 15\u201330 SESSION RECORD\n- 0 trial(s) recorded. Every keep/pause decision and daily plan is saved.\n- Next checkpoint: session 15. Calendar days without observed market data do not count.\nThese are observed patterns, not proven reasons. No forced new rule after a single win or loss.\n\nDETAILED RESULTS\nNIFTY PAPER REPORT | 2026-12-03 | 16:15 IST\nValues/returns are research estimates, not executed trades.\n\nS1: 0 alerts\n\nS2: 1 alerts\n25650 CE: STOP; entry 279.20, last 249.50, net estimate -10.50%\n\nS3: 0 alerts\n\nSilently followed skipped S1 setups: 0; targets missed 0; stops avoided 0.\n\nKronos underlying forecasts: 4/10 correct direction; MAE 0.190 percentage points.\n\nCounter trades (opposite option, shadow): 0\n\nLearning: 7 resolved S1 samples. Warm-up; no learned filtering yet.\nForward Brier score: 0.2473 (lower is better; uncalibrated small sample).\nObserved CE/normal_iv: 4/6 targets. Association, not proven cause.\nObserved CE/high_iv: 1/1 targets. Association, not proven cause.\nforecast magnitude: winners mean 0.133, losses mean 0.114.\nIV/50: winners mean 0.390, losses mean 0.326.\nabsolute Delta: winners mean 0.515, losses mean 0.510.\nOI change: winners mean 0.831, losses mean 0.683.\nspread x10: winners mean 0.020, losses mean 0.021.\nS2 rules and S3 model are never rewritten by the learner. Losses can recur.\nKronos: Native pretrained Kronos-mini forecast successful; no base-model fine-tuning.\n",
+      "sent": true
+    },
+    {
+      "id": "online-2026-12-04",
+      "text": "Nifty research bot ONLINE | 2026-12-04\nExpiry 2026-12-08; previous-close ATM 25650.\nS1 Kronos + learning; S2 opening gap; S3 relative fair value.\nPaper alerts only. Daily report around 16:15 IST.",
       "sent": true
     }
   ],
