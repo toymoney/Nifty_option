@@ -1,0 +1,35 @@
+NIFTY PAPER REPORT | 2026-12-04 | 16:15 IST
+Values/returns are research estimates, not executed trades.
+
+S1: 1 alerts
+25600 CE: STOP; entry 214.15, last 194.05, net estimate -10.50%
+
+S2: 0 alerts
+
+S3: 6 alerts
+25400 PE: VALUE_REACHED; entry 59.05, last 101.55, fixed fair 71.21, remaining gap -42.6%
+25450 PE: VALUE_REACHED; entry 71.60, last 116.90, fixed fair 84.68, remaining gap -38.0%
+25500 PE: VALUE_REACHED; entry 84.15, last 136.00, fixed fair 100.33, remaining gap -35.6%
+25700 CE: VALUE_REACHED; entry 170.20, last 112.70, fixed fair 147.43, remaining gap +23.6%
+25750 CE: VALUE_REACHED; entry 145.10, last 92.85, fixed fair 124.87, remaining gap +25.6%
+25800 CE: VALUE_REACHED; entry 120.75, last 79.00, fixed fair 104.67, remaining gap +24.5%
+
+Silently followed skipped S1 setups: 0; targets missed 0; stops avoided 0.
+
+Kronos underlying forecasts: 6/11 correct direction; MAE 0.116 percentage points.
+
+Counter trades (opposite option, shadow): 1
+25600 PE: STOP
+
+Learning: 8 resolved S1 samples. Warm-up; no learned filtering yet.
+Forward Brier score: 0.2514 (lower is better; uncalibrated small sample).
+Observed CE/normal_iv: 4/7 targets. Association, not proven cause.
+Observed CE/high_iv: 1/1 targets. Association, not proven cause.
+forecast magnitude: winners mean 0.133, losses mean 0.130.
+IV/50: winners mean 0.390, losses mean 0.329.
+absolute Delta: winners mean 0.515, losses mean 0.523.
+OI change: winners mean 0.831, losses mean 0.632.
+spread x10: winners mean 0.020, losses mean 0.017.
+S2 rules and S3 model are never rewritten by the learner. Losses can recur.
+S2: Opening alert skipped: runner/data started after 09:25 IST; no backdated entry.
+Kronos: Native pretrained Kronos-mini forecast successful; no base-model fine-tuning.
