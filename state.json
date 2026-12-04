@@ -7624,7 +7624,7 @@
       "target": 246.27,
       "stop": 192.74,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "STOP",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|42745",
@@ -7652,9 +7652,9 @@
         },
         "spot": 25624.9
       },
-      "last": 196.5,
-      "last_seen": "2026-12-04T09:39:45.904073+05:30",
-      "checked_until": "2026-12-04T09:37:00+05:30",
+      "last": 194.05,
+      "last_seen": "2026-12-04T09:40:00+05:30",
+      "checked_until": "2026-12-04T09:39:00+05:30",
       "entry_minute_excluded": true,
       "x": [
         1.0,
@@ -7685,7 +7685,12 @@
       "journal_changed": false,
       "journal_reason": "usual setup rules",
       "base_allowed": true,
-      "journal_role": "main"
+      "journal_role": "main",
+      "closed": "2026-12-04T09:40:00+05:30",
+      "exit_price": 192.74,
+      "evidence": "completed_1m_candle",
+      "gross_pct": -9.997665187952364,
+      "net_estimated_pct": -10.497665187952364
     },
     {
       "id": "872844b6149027",
@@ -7728,9 +7733,9 @@
         },
         "spot": 25624.9
       },
-      "last": 152.15,
-      "last_seen": "2026-12-04T09:39:45.904073+05:30",
-      "checked_until": "2026-12-04T09:38:00+05:30",
+      "last": 153.15,
+      "last_seen": "2026-12-04T09:44:50.282098+05:30",
+      "checked_until": "2026-12-04T09:43:00+05:30",
       "entry_minute_excluded": true,
       "parent_id": "5afd4cbadde1a7",
       "journal_role": "counter",
@@ -8826,6 +8831,11 @@
     {
       "id": "entry-5afd4cbadde1a7",
       "text": "S1 PAPER RESEARCH | NIFTY 25600 CE\nExpiry 2026-12-08 | 09:35:42 IST\nLTP/reference \u20b9214.15\nTarget \u20b9246.27 (+15%) | SL \u20b9192.74 (-10%)\nNo trailing SL.\nKronos 15m forecast +0.161% | learned score 0.529 (not calibrated win probability)\nID 5afd4cbadde1a7",
+      "sent": true
+    },
+    {
+      "id": "exit-5afd4cbadde1a7",
+      "text": "S1 | NIFTY 25600 CE\nSTOP: \u20b9192.74\nEvidence: completed_1m_candle\nID 5afd4cbadde1a7 | 09:40 IST",
       "sent": true
     }
   ],
