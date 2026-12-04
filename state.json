@@ -7705,7 +7705,7 @@
       "target": 163.82,
       "stop": 128.2,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "STOP",
       "shadow": true,
       "features_snapshot": {
         "key": "NSE_FO|42746",
@@ -7733,13 +7733,18 @@
         },
         "spot": 25624.9
       },
-      "last": 153.15,
-      "last_seen": "2026-12-04T09:44:50.282098+05:30",
-      "checked_until": "2026-12-04T09:43:00+05:30",
+      "last": 127.9,
+      "last_seen": "2026-12-04T09:48:00+05:30",
+      "checked_until": "2026-12-04T09:47:00+05:30",
       "entry_minute_excluded": true,
       "parent_id": "5afd4cbadde1a7",
       "journal_role": "counter",
-      "counter_definition": "Buy opposite CE/PE at same strike and time; shadow only"
+      "counter_definition": "Buy opposite CE/PE at same strike and time; shadow only",
+      "closed": "2026-12-04T09:48:00+05:30",
+      "exit_price": 128.2,
+      "evidence": "completed_1m_candle",
+      "gross_pct": -10.003510003510009,
+      "net_estimated_pct": -10.503510003510009
     }
   ],
   "outbox": [
