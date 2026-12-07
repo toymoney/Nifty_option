@@ -1,0 +1,364 @@
+{
+  "day": {
+    "date": "2026-12-07",
+    "diagnostics": {
+      "Kronos": "Native pretrained Kronos-mini forecast successful; no base-model fine-tuning."
+    },
+    "expiry": "2026-12-08",
+    "previous_date": "2026-12-04",
+    "previous_spot": 25698.9,
+    "previous_atm": 25700,
+    "opening_contracts": {
+      "PE": "NSE_FO|42751",
+      "CE": "NSE_FO|42750"
+    },
+    "market_seen": true,
+    "opening_checked": [
+      "PE",
+      "CE"
+    ],
+    "opening_reference": {
+      "PE": {
+        "close": 107.85,
+        "open": 107.85,
+        "key": "NSE_FO|42751"
+      },
+      "CE": {
+        "close": 174.3,
+        "open": 152.85,
+        "key": "NSE_FO|42750"
+      }
+    },
+    "opening_done": true,
+    "forecast_slot": "20261207140",
+    "forecasts": [
+      {
+        "at": "2026-12-07T09:35:48.253396+05:30",
+        "return_15m": -0.0003796253954613249,
+        "reference_close": 25776.85,
+        "reference_bar": "2026-12-07T09:30:00+05:30",
+        "target_bar": "2026-12-07T09:45:00+05:30",
+        "predicted_close": 25767.064453125,
+        "actual_return": -0.0001706957987496205,
+        "absolute_error_pct": 0.02089295967117044,
+        "direction_correct": true
+      },
+      {
+        "at": "2026-12-07T10:00:37.237938+05:30",
+        "return_15m": 1.3792869878459513e-05,
+        "reference_close": 25743.6,
+        "reference_bar": "2026-12-07T09:55:00+05:30",
+        "target_bar": "2026-12-07T10:10:00+05:30",
+        "predicted_close": 25743.955078125,
+        "actual_return": -0.0010857067387621822,
+        "absolute_error_pct": 0.10994996086406417,
+        "direction_correct": false
+      },
+      {
+        "at": "2026-12-07T10:30:58.636777+05:30",
+        "return_15m": -0.00012766236881156523,
+        "reference_close": 25745.4,
+        "reference_bar": "2026-12-07T10:25:00+05:30",
+        "target_bar": "2026-12-07T10:40:00+05:30",
+        "predicted_close": 25742.11328125,
+        "actual_return": -0.0005534969353748753,
+        "absolute_error_pct": 0.04258345665633101,
+        "direction_correct": true
+      },
+      {
+        "at": "2026-12-07T11:00:49.737071+05:30",
+        "return_15m": -6.899208708577298e-05,
+        "reference_close": 25733.25,
+        "reference_bar": "2026-12-07T10:55:00+05:30",
+        "target_bar": "2026-12-07T11:10:00+05:30",
+        "predicted_close": 25731.474609375,
+        "actual_return": 0.0017992286244450373,
+        "absolute_error_pct": 0.18682207115308103,
+        "direction_correct": false
+      },
+      {
+        "at": "2026-12-07T11:30:43.074003+05:30",
+        "return_15m": 0.0003478189617693861,
+        "reference_close": 25762.1,
+        "reference_bar": "2026-12-07T11:25:00+05:30",
+        "target_bar": "2026-12-07T11:40:00+05:30",
+        "predicted_close": 25771.060546875,
+        "actual_return": -0.00026589447288838386,
+        "absolute_error_pct": 0.061371343465776995,
+        "direction_correct": false
+      },
+      {
+        "at": "2026-12-07T12:00:36.312328+05:30",
+        "return_15m": -0.0001821116440736681,
+        "reference_close": 25741.85,
+        "reference_bar": "2026-12-07T11:55:00+05:30",
+        "target_bar": "2026-12-07T12:10:00+05:30",
+        "predicted_close": 25737.162109375,
+        "actual_return": -0.0004972447590207985,
+        "absolute_error_pct": 0.03151331149471304,
+        "direction_correct": true
+      },
+      {
+        "at": "2026-12-07T12:30:57.633964+05:30",
+        "return_15m": 0.0006543088851584944,
+        "reference_close": 25735.05,
+        "reference_bar": "2026-12-07T12:25:00+05:30",
+        "target_bar": "2026-12-07T12:40:00+05:30",
+        "predicted_close": 25751.888671875,
+        "actual_return": 0.001292012255659003,
+        "absolute_error_pct": 0.06377033705005086,
+        "direction_correct": true
+      },
+      {
+        "at": "2026-12-07T13:00:49.149815+05:30",
+        "return_15m": 0.0002460301615057059,
+        "reference_close": 25763.8,
+        "reference_bar": "2026-12-07T12:55:00+05:30",
+        "target_bar": "2026-12-07T13:10:00+05:30",
+        "predicted_close": 25770.138671875,
+        "actual_return": -1.5525660034487743e-05,
+        "absolute_error_pct": 0.026155582154019363,
+        "direction_correct": false
+      },
+      {
+        "at": "2026-12-07T13:30:41.502382+05:30",
+        "return_15m": -0.0002185521518309752,
+        "reference_close": 25753.65,
+        "reference_bar": "2026-12-07T13:25:00+05:30",
+        "target_bar": "2026-12-07T13:40:00+05:30",
+        "predicted_close": 25748.021484375,
+        "actual_return": -6.795153308369883e-05,
+        "absolute_error_pct": 0.015060061874727637,
+        "direction_correct": true
+      },
+      {
+        "at": "2026-12-07T14:00:33.116849+05:30",
+        "return_15m": -1.258833064787801e-05,
+        "reference_close": 25755.5,
+        "reference_bar": "2026-12-07T13:55:00+05:30",
+        "target_bar": "2026-12-07T14:10:00+05:30",
+        "predicted_close": 25755.17578125,
+        "actual_return": -7.571198384814792e-05,
+        "absolute_error_pct": 0.006312365320026991,
+        "direction_correct": true
+      }
+    ],
+    "new_training_cases": 0
+  },
+  "trades": [
+    {
+      "id": "6381325bdd6aef",
+      "day": "2026-12-07",
+      "strategy": "S3",
+      "key": "NSE_FO|42744",
+      "strike": 25550.0,
+      "side": "PE",
+      "expiry": "2026-12-08",
+      "entry": 39.85,
+      "entered": "2026-12-07T09:24:01.825902+05:30",
+      "target": 47.17,
+      "stop": null,
+      "direction": "UP",
+      "status": "VALUE_REACHED",
+      "shadow": false,
+      "features_snapshot": {
+        "key": "NSE_FO|42744",
+        "strike": 25550.0,
+        "side": "PE",
+        "expiry": "2026-12-08",
+        "market": {
+          "ltp": 39.85,
+          "volume": 8706750,
+          "oi": 4938310.0,
+          "close_price": 59.6,
+          "bid_price": 39.65,
+          "bid_qty": 4355,
+          "ask_price": 39.7,
+          "ask_qty": 260,
+          "prev_oi": 3355170.0
+        },
+        "greeks": {
+          "vega": 4.5616,
+          "theta": -36.3136,
+          "gamma": 0.001,
+          "delta": -0.2277,
+          "iv": 19.97,
+          "pop": 19.25
+        },
+        "spot": 25740.9
+      },
+      "last": 45.85,
+      "last_seen": "2026-12-07T09:26:00+05:30",
+      "checked_until": "2026-12-07T09:25:00+05:30",
+      "entry_minute_excluded": true,
+      "gap_pct": 15.511947509500843,
+      "peer_iv": 20.078877743322117,
+      "time_to_expiry_years": 0.003436015160388128,
+      "greek_scenarios": {
+        "spot_up_1pct_approx": -25.482332659500003,
+        "spot_down_1pct_approx": 91.7417259405,
+        "iv_up_1_percentage_point": 4.5616,
+        "provider_theta": -36.3136
+      },
+      "fair_model": "leave_one_out_peer_IV_Black_Scholes",
+      "severity": "15\u201325%",
+      "closed": "2026-12-07T09:26:00+05:30",
+      "exit_price": 47.17,
+      "evidence": "completed_1m_candle"
+    },
+    {
+      "id": "7580474a883d85",
+      "day": "2026-12-07",
+      "strategy": "S3",
+      "key": "NSE_FO|42758",
+      "strike": 25900.0,
+      "side": "CE",
+      "expiry": "2026-12-08",
+      "entry": 69.95,
+      "entered": "2026-12-07T09:24:01.825902+05:30",
+      "target": 60.1,
+      "stop": null,
+      "direction": "DOWN",
+      "status": "VALUE_REACHED",
+      "shadow": false,
+      "features_snapshot": {
+        "key": "NSE_FO|42758",
+        "strike": 25900.0,
+        "side": "CE",
+        "expiry": "2026-12-08",
+        "market": {
+          "ltp": 69.95,
+          "volume": 17811235,
+          "oi": 8576750.0,
+          "close_price": 78.7,
+          "bid_price": 69.95,
+          "bid_qty": 1625,
+          "ask_price": 70.15,
+          "ask_qty": 65,
+          "prev_oi": 5860075.0
+        },
+        "greeks": {
+          "vega": 5.5423,
+          "theta": -44.6936,
+          "gamma": 0.0012,
+          "delta": 0.341,
+          "iv": 20.23,
+          "pop": 25.92
+        },
+        "spot": 25740.9
+      },
+      "last": 57.9,
+      "last_seen": "2026-12-07T09:25:38.773842+05:30",
+      "checked_until": "2026-12-07T09:24:01.825902+05:30",
+      "entry_minute_excluded": true,
+      "gap_pct": -16.3967018301552,
+      "peer_iv": 20.244927982939355,
+      "time_to_expiry_years": 0.003436015160388128,
+      "greek_scenarios": {
+        "spot_up_1pct_approx": 127.53210496860001,
+        "spot_down_1pct_approx": -48.020833031400024,
+        "iv_up_1_percentage_point": 5.5423,
+        "provider_theta": -44.6936
+      },
+      "fair_model": "leave_one_out_peer_IV_Black_Scholes",
+      "severity": "15\u201325%",
+      "closed": "2026-12-07T09:25:38.773842+05:30",
+      "exit_price": 57.9,
+      "evidence": "polled_LTP valuation touch"
+    },
+    {
+      "id": "8e89d6596b9a60",
+      "day": "2026-12-07",
+      "strategy": "S3",
+      "key": "NSE_FO|42760",
+      "strike": 25950.0,
+      "side": "CE",
+      "expiry": "2026-12-08",
+      "entry": 53.4,
+      "entered": "2026-12-07T09:24:01.825902+05:30",
+      "target": 45.27,
+      "stop": null,
+      "direction": "DOWN",
+      "status": "VALUE_REACHED",
+      "shadow": false,
+      "features_snapshot": {
+        "key": "NSE_FO|42760",
+        "strike": 25950.0,
+        "side": "CE",
+        "expiry": "2026-12-08",
+        "market": {
+          "ltp": 53.4,
+          "volume": 10773230,
+          "oi": 4374695.0,
+          "close_price": 62.35,
+          "bid_price": 52.65,
+          "bid_qty": 585,
+          "ask_price": 52.8,
+          "ask_qty": 2080,
+          "prev_oi": 3163290.0
+        },
+        "greeks": {
+          "vega": 5.0987,
+          "theta": -40.6818,
+          "gamma": 0.0011,
+          "delta": 0.2814,
+          "iv": 20.02,
+          "pop": 22.29
+        },
+        "spot": 25740.9
+      },
+      "last": 43.55,
+      "last_seen": "2026-12-07T09:25:38.773842+05:30",
+      "checked_until": "2026-12-07T09:24:01.825902+05:30",
+      "entry_minute_excluded": true,
+      "gap_pct": -17.94888761152645,
+      "peer_iv": 20.042331236008177,
+      "time_to_expiry_years": 0.003436015160388128,
+      "greek_scenarios": {
+        "spot_up_1pct_approx": 108.87755890455,
+        "spot_down_1pct_approx": -35.992226295449996,
+        "iv_up_1_percentage_point": 5.0987,
+        "provider_theta": -40.6818
+      },
+      "fair_model": "leave_one_out_peer_IV_Black_Scholes",
+      "severity": "15\u201325%",
+      "closed": "2026-12-07T09:25:38.773842+05:30",
+      "exit_price": 43.55,
+      "evidence": "polled_LTP valuation touch"
+    }
+  ],
+  "learner": {
+    "weights": [
+      0.0234872145219557,
+      0.0033460685895525103,
+      0.01241195467932557,
+      0.011730895473247356,
+      0.02136950990304356,
+      0.02594950856490481,
+      0.002641071657727534,
+      0.02925426653546259,
+      0.0005780168400376063,
+      0.021168790419615703
+    ],
+    "trained_ids": [
+      "b6acbfa524060d",
+      "15c8a6e0e322cc",
+      "39baa78a7ce3ae",
+      "32fef99dacc3dc",
+      "18eb0b9eff7e8b",
+      "46bb9a4731a531",
+      "302a60de30a03c",
+      "5afd4cbadde1a7"
+    ],
+    "brier": [
+      0.25,
+      0.2352399419845218,
+      0.2293077676463842,
+      0.29093709402753015,
+      0.2118485602251541,
+      0.21155868746252854,
+      0.3024535769694665,
+      0.2802250566788143
+    ]
+  }
+}
