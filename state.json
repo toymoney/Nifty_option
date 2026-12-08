@@ -8934,9 +8934,9 @@
         },
         "spot": 25959.95
       },
-      "last": 10.3,
-      "last_seen": "2026-12-08T12:18:51.575027+05:30",
-      "checked_until": "2026-12-08T12:17:00+05:30",
+      "last": 11.45,
+      "last_seen": "2026-12-08T12:23:57.166638+05:30",
+      "checked_until": "2026-12-08T12:22:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 15.137586593142032,
       "peer_iv": 21.63966636397234,
@@ -9368,6 +9368,66 @@
       "severity": "15\u201325%",
       "closed": "2026-12-08T10:25:49.710540+05:30",
       "exit_price": 26.15,
+      "evidence": "polled_LTP valuation touch"
+    },
+    {
+      "id": "5e563d1f09f264",
+      "day": "2026-12-08",
+      "strategy": "S3",
+      "key": "NSE_FO|42772",
+      "strike": 26100.0,
+      "side": "CE",
+      "expiry": "2026-12-08",
+      "entry": 23.5,
+      "entered": "2026-12-08T12:21:24.371787+05:30",
+      "target": 20.26,
+      "stop": null,
+      "direction": "DOWN",
+      "status": "VALUE_REACHED",
+      "shadow": false,
+      "features_snapshot": {
+        "key": "NSE_FO|42772",
+        "strike": 26100.0,
+        "side": "CE",
+        "expiry": "2026-12-08",
+        "market": {
+          "ltp": 23.5,
+          "volume": 825487845,
+          "oi": 34960900.0,
+          "close_price": 19.9,
+          "bid_price": 23.65,
+          "bid_qty": 10270,
+          "ask_price": 23.75,
+          "ask_qty": 20670,
+          "prev_oi": 6075355.0
+        },
+        "greeks": {
+          "vega": 1.6933,
+          "theta": -169.2862,
+          "gamma": 0.0026,
+          "delta": 0.2914,
+          "iv": 26.25,
+          "pop": 23.08
+        },
+        "spot": 26014.15
+      },
+      "last": 20.0,
+      "last_seen": "2026-12-08T12:21:55.277612+05:30",
+      "checked_until": "2026-12-08T12:21:24.371787+05:30",
+      "entry_minute_excluded": true,
+      "gap_pct": -15.982769639288069,
+      "peer_iv": 26.523500356762092,
+      "time_to_expiry_years": 0.0003588162167998478,
+      "greek_scenarios": {
+        "spot_up_1pct_approx": 163.78091312892502,
+        "spot_down_1pct_approx": 12.170446928924989,
+        "iv_up_1_percentage_point": 1.6933,
+        "provider_theta": -169.2862
+      },
+      "fair_model": "leave_one_out_peer_IV_Black_Scholes",
+      "severity": "15\u201325%",
+      "closed": "2026-12-08T12:21:55.277612+05:30",
+      "exit_price": 20.0,
       "evidence": "polled_LTP valuation touch"
     }
   ],
@@ -10690,6 +10750,16 @@
     {
       "id": "exit-81d2986816521c",
       "text": "S3 | NIFTY 25950 PE\nVALUE_REACHED: \u20b913.33\nEvidence: completed_1m_candle\nID 81d2986816521c | 10:27 IST",
+      "sent": true
+    },
+    {
+      "id": "entry-5e563d1f09f264",
+      "text": "S3 PAPER RESEARCH | NIFTY 26100 CE\nExpiry 2026-12-08 | 12:21:24 IST\nLTP/reference \u20b923.50\nFixed model value \u20b920.26; direction DOWN\nGap -16.0%; peer IV 26.52%\nNo stop: valuation watch only.\nIV 26.25% | \u0394 0.291 | \u0393 0.00260\n\u0398 -169.29 | Vega 1.69 | OI 3.49609e+07\nExpiry in 0.13 days\nID 5e563d1f09f264",
+      "sent": true
+    },
+    {
+      "id": "exit-5e563d1f09f264",
+      "text": "S3 | NIFTY 26100 CE\nVALUE_REACHED: \u20b920.00\nEvidence: polled_LTP valuation touch\nID 5e563d1f09f264 | 12:21 IST",
       "sent": true
     }
   ],
