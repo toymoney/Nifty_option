@@ -1883,7 +1883,7 @@
         }
       },
       "opening_done": true,
-      "forecast_slot": "20261208100",
+      "forecast_slot": "20261208101",
       "forecasts": [
         {
           "at": "2026-12-08T09:35:53.487005+05:30",
@@ -1900,6 +1900,14 @@
           "reference_bar": "2026-12-08T09:55:00+05:30",
           "target_bar": "2026-12-08T10:10:00+05:30",
           "predicted_close": 25966.05859375
+        },
+        {
+          "at": "2026-12-08T10:30:59.184688+05:30",
+          "return_15m": 2.9531457752973722e-05,
+          "reference_close": 26097.7,
+          "reference_bar": "2026-12-08T10:25:00+05:30",
+          "target_bar": "2026-12-08T10:40:00+05:30",
+          "predicted_close": 26098.470703125
         }
       ]
     }
@@ -8902,9 +8910,9 @@
         },
         "spot": 25959.95
       },
-      "last": 9.8,
-      "last_seen": "2026-12-08T10:26:52.170846+05:30",
-      "checked_until": "2026-12-08T10:25:00+05:30",
+      "last": 9.4,
+      "last_seen": "2026-12-08T10:31:59.971432+05:30",
+      "checked_until": "2026-12-08T10:30:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 15.137586593142032,
       "peer_iv": 21.63966636397234,
@@ -8991,7 +8999,7 @@
       "target": 13.33,
       "stop": null,
       "direction": "DOWN",
-      "status": "OPEN",
+      "status": "VALUE_REACHED",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|42761",
@@ -9019,9 +9027,9 @@
         },
         "spot": 26095.5
       },
-      "last": 13.95,
-      "last_seen": "2026-12-08T10:26:52.170846+05:30",
-      "checked_until": "2026-12-08T10:25:11.587136+05:30",
+      "last": 13.1,
+      "last_seen": "2026-12-08T10:27:00+05:30",
+      "checked_until": "2026-12-08T10:26:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -18.57129358106409,
       "peer_iv": 24.07582526699954,
@@ -9033,7 +9041,10 @@
         "provider_theta": -96.6431
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
-      "severity": "15\u201325%"
+      "severity": "15\u201325%",
+      "closed": "2026-12-08T10:27:00+05:30",
+      "exit_price": 13.33,
+      "evidence": "completed_1m_candle"
     },
     {
       "id": "fa81a95fdf1527",
@@ -10650,6 +10661,11 @@
     {
       "id": "exit-fa6cec34399aa4",
       "text": "S3 | NIFTY 26150 PE\nVALUE_REACHED: \u20b974.45\nEvidence: polled_LTP valuation touch\nID fa6cec34399aa4 | 10:26 IST",
+      "sent": true
+    },
+    {
+      "id": "exit-81d2986816521c",
+      "text": "S3 | NIFTY 25950 PE\nVALUE_REACHED: \u20b913.33\nEvidence: completed_1m_candle\nID 81d2986816521c | 10:27 IST",
       "sent": true
     }
   ],
