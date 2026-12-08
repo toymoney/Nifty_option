@@ -8938,7 +8938,7 @@
       "target": 31.29,
       "stop": null,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "EOD_OPEN",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|42759",
@@ -8966,9 +8966,9 @@
         },
         "spot": 25959.95
       },
-      "last": 0.4,
-      "last_seen": "2026-12-08T15:27:24.247999+05:30",
-      "checked_until": "2026-12-08T15:26:00+05:30",
+      "last": 0.15,
+      "last_seen": "2026-12-08T15:29:56.949949+05:30",
+      "checked_until": "2026-12-08T15:28:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 15.137586593142032,
       "peer_iv": 21.63966636397234,
@@ -8980,7 +8980,10 @@
         "provider_theta": -103.306
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
-      "severity": "15\u201325%"
+      "severity": "15\u201325%",
+      "closed": "2026-12-08T15:30:27.223838+05:30",
+      "exit_price": 0.15,
+      "evidence": "last_available_price; neither barrier verified"
     },
     {
       "id": "9eb06d11205374",
