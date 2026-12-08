@@ -8852,6 +8852,63 @@
       "evidence": "completed_1m_candle",
       "gross_pct": -9.99290276792052,
       "net_estimated_pct": -10.49290276792052
+    },
+    {
+      "id": "b29dc7c24f1938",
+      "day": "2026-12-08",
+      "strategy": "S3",
+      "key": "NSE_FO|42759",
+      "strike": 25900.0,
+      "side": "PE",
+      "expiry": "2026-12-08",
+      "entry": 26.55,
+      "entered": "2026-12-08T09:54:38.841718+05:30",
+      "target": 31.29,
+      "stop": null,
+      "direction": "UP",
+      "status": "OPEN",
+      "shadow": false,
+      "features_snapshot": {
+        "key": "NSE_FO|42759",
+        "strike": 25900.0,
+        "side": "PE",
+        "expiry": "2026-12-08",
+        "market": {
+          "ltp": 26.55,
+          "volume": 175139705,
+          "oi": 30810065.0,
+          "close_price": 99.05,
+          "bid_price": 26.45,
+          "bid_qty": 25805,
+          "ask_price": 26.55,
+          "ask_qty": 13780,
+          "prev_oi": 3695835.0
+        },
+        "greeks": {
+          "vega": 2.282,
+          "theta": -103.306,
+          "gamma": 0.0025,
+          "delta": -0.2998,
+          "iv": 21.12,
+          "pop": 23.85
+        },
+        "spot": 25959.95
+      },
+      "last": 26.45,
+      "last_seen": "2026-12-08T09:56:10.846971+05:30",
+      "checked_until": "2026-12-08T09:54:38.841718+05:30",
+      "entry_minute_excluded": true,
+      "gap_pct": 15.137586593142032,
+      "peer_iv": 21.63966636397234,
+      "time_to_expiry_years": 0.000638037743594622,
+      "greek_scenarios": {
+        "spot_up_1pct_approx": 6.4119454003125185,
+        "spot_down_1pct_approx": 162.0678056003125,
+        "iv_up_1_percentage_point": 2.282,
+        "provider_theta": -103.306
+      },
+      "fair_model": "leave_one_out_peer_IV_Black_Scholes",
+      "severity": "15\u201325%"
     }
   ],
   "outbox": [
@@ -10098,6 +10155,11 @@
     {
       "id": "exit-8c8242cfdb3943",
       "text": "S1 | NIFTY 25950 PE\nTARGET: \u20b956.00\nEvidence: completed_1m_candle\nID 8c8242cfdb3943 | 09:39 IST",
+      "sent": true
+    },
+    {
+      "id": "entry-b29dc7c24f1938",
+      "text": "S3 PAPER RESEARCH | NIFTY 25900 PE\nExpiry 2026-12-08 | 09:54:38 IST\nLTP/reference \u20b926.55\nFixed model value \u20b931.29; direction UP\nGap 15.1%; peer IV 21.64%\nNo stop: valuation watch only.\nIV 21.12% | \u0394 -0.300 | \u0393 0.00250\n\u0398 -103.31 | Vega 2.28 | OI 3.08101e+07\nExpiry in 0.23 days\nID b29dc7c24f1938",
       "sent": true
     }
   ],
