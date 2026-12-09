@@ -9793,7 +9793,7 @@
       "target": 307.28,
       "stop": 240.48,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "TARGET",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|52814",
@@ -9821,12 +9821,17 @@
         },
         "spot": 25987.15
       },
-      "last": 280.8,
-      "last_seen": "2026-12-09T09:38:36.021510+05:30",
-      "checked_until": "2026-12-09T09:36:00+05:30",
+      "last": 303.6,
+      "last_seen": "2026-12-09T09:42:00+05:30",
+      "checked_until": "2026-12-09T09:41:00+05:30",
       "entry_minute_excluded": true,
       "previous_close": 231.8,
-      "opening": 261.75
+      "opening": 261.75,
+      "closed": "2026-12-09T09:42:00+05:30",
+      "exit_price": 307.28,
+      "evidence": "completed_1m_candle",
+      "gross_pct": 14.999999999999991,
+      "net_estimated_pct": 14.499999999999991
     }
   ],
   "outbox": [
@@ -11218,6 +11223,11 @@
     {
       "id": "entry-2a8cb714543128",
       "text": "S2 PAPER RESEARCH | NIFTY 25900 CE\nExpiry 2026-12-15 | 09:17:13 IST\nLTP/reference \u20b9267.20\nPrevious close \u20b9231.80; open \u20b9261.75\nTarget \u20b9307.28 (+15%) | SL \u20b9240.48 (-10%)\nNo trailing SL.\nID 2a8cb714543128",
+      "sent": true
+    },
+    {
+      "id": "exit-2a8cb714543128",
+      "text": "S2 | NIFTY 25900 CE\nTARGET: \u20b9307.28\nEvidence: completed_1m_candle\nID 2a8cb714543128 | 09:42 IST",
       "sent": true
     }
   ],
