@@ -1,0 +1,206 @@
+{
+  "day": {
+    "date": "2026-12-09",
+    "diagnostics": {
+      "Kronos": "Native pretrained Kronos-mini forecast successful; no base-model fine-tuning."
+    },
+    "expiry": "2026-12-15",
+    "previous_date": "2026-12-07",
+    "previous_spot": 25921.2,
+    "previous_atm": 25900,
+    "opening_contracts": {
+      "CE": "NSE_FO|52814",
+      "PE": "NSE_FO|52815"
+    },
+    "market_seen": true,
+    "opening_checked": [
+      "CE",
+      "PE"
+    ],
+    "opening_reference": {
+      "CE": {
+        "close": 231.8,
+        "open": 261.75,
+        "key": "NSE_FO|52814"
+      },
+      "PE": {
+        "close": 200.6,
+        "open": 141.4,
+        "key": "NSE_FO|52815"
+      }
+    },
+    "opening_done": true,
+    "forecast_slot": "20261209121",
+    "forecasts": [
+      {
+        "at": "2026-12-09T09:35:34.136283+05:30",
+        "return_15m": -0.0002510267896680407,
+        "reference_close": 25969.9,
+        "reference_bar": "2026-12-09T09:30:00+05:30",
+        "target_bar": "2026-12-09T09:45:00+05:30",
+        "predicted_close": 25963.380859375,
+        "actual_return": 0.002273786190936322,
+        "absolute_error_pct": 0.2524812980604363,
+        "direction_correct": false
+      },
+      {
+        "at": "2026-12-09T10:00:52.912143+05:30",
+        "return_15m": 0.000808311497290326,
+        "reference_close": 25979.6,
+        "reference_bar": "2026-12-09T09:55:00+05:30",
+        "target_bar": "2026-12-09T10:10:00+05:30",
+        "predicted_close": 26000.599609375,
+        "actual_return": 0.0003502748310213466,
+        "absolute_error_pct": 0.04580366662689794,
+        "direction_correct": true
+      },
+      {
+        "at": "2026-12-09T10:30:42.760767+05:30",
+        "return_15m": 0.000567674462110368,
+        "reference_close": 25925.4,
+        "reference_bar": "2026-12-09T10:25:00+05:30",
+        "target_bar": "2026-12-09T10:40:00+05:30",
+        "predicted_close": 25940.1171875,
+        "actual_return": -0.000781087273484693,
+        "absolute_error_pct": 0.1348761735595061,
+        "direction_correct": false
+      },
+      {
+        "at": "2026-12-09T11:00:31.365063+05:30",
+        "return_15m": 0.000232642026584573,
+        "reference_close": 25894.8,
+        "reference_bar": "2026-12-09T10:55:00+05:30",
+        "target_bar": "2026-12-09T11:10:00+05:30",
+        "predicted_close": 25900.82421875,
+        "actual_return": 0.00029735699831623386,
+        "absolute_error_pct": 0.006471497173166085,
+        "direction_correct": true
+      },
+      {
+        "at": "2026-12-09T11:30:50.878215+05:30",
+        "return_15m": 0.000439659738395326,
+        "reference_close": 25913.15,
+        "reference_bar": "2026-12-09T11:25:00+05:30",
+        "target_bar": "2026-12-09T11:40:00+05:30",
+        "predicted_close": 25924.54296875,
+        "actual_return": 0.001522393070699568,
+        "absolute_error_pct": 0.1082733332304242,
+        "direction_correct": true
+      },
+      {
+        "at": "2026-12-09T12:00:40.743852+05:30",
+        "return_15m": -0.00011173083409632412,
+        "reference_close": 25941.25,
+        "reference_bar": "2026-12-09T11:55:00+05:30",
+        "target_bar": "2026-12-09T12:10:00+05:30",
+        "predicted_close": 25938.3515625,
+        "actual_return": -0.0008924010986364195,
+        "absolute_error_pct": 0.07806702645400954,
+        "direction_correct": true
+      },
+      {
+        "at": "2026-12-09T12:31:01.323145+05:30",
+        "return_15m": 0.000474159583248257,
+        "reference_close": 25929.1,
+        "reference_bar": "2026-12-09T12:25:00+05:30",
+        "target_bar": "2026-12-09T12:40:00+05:30",
+        "predicted_close": 25941.39453125,
+        "actual_return": 0.0010200893976266556,
+        "absolute_error_pct": 0.05459298143783986,
+        "direction_correct": true
+      }
+    ],
+    "new_training_cases": 0
+  },
+  "trades": [
+    {
+      "id": "2a8cb714543128",
+      "day": "2026-12-09",
+      "strategy": "S2",
+      "key": "NSE_FO|52814",
+      "strike": 25900.0,
+      "side": "CE",
+      "expiry": "2026-12-15",
+      "entry": 267.2,
+      "entered": "2026-12-09T09:17:13.164130+05:30",
+      "target": 307.28,
+      "stop": 240.48,
+      "direction": "UP",
+      "status": "TARGET",
+      "shadow": false,
+      "features_snapshot": {
+        "key": "NSE_FO|52814",
+        "strike": 25900.0,
+        "side": "CE",
+        "expiry": "2026-12-15",
+        "market": {
+          "ltp": 267.2,
+          "volume": 2199600,
+          "oi": 2254655.0,
+          "close_price": 266.85,
+          "bid_price": 266.8,
+          "bid_qty": 455,
+          "ask_price": 267.5,
+          "ask_qty": 130,
+          "prev_oi": 1824940.0
+        },
+        "greeks": {
+          "vega": 13.1456,
+          "theta": -15.2542,
+          "gamma": 0.0008,
+          "delta": 0.6023,
+          "iv": 14.53,
+          "pop": 38.42
+        },
+        "spot": 25987.15
+      },
+      "last": 303.6,
+      "last_seen": "2026-12-09T09:42:00+05:30",
+      "checked_until": "2026-12-09T09:41:00+05:30",
+      "entry_minute_excluded": true,
+      "previous_close": 231.8,
+      "opening": 261.75,
+      "closed": "2026-12-09T09:42:00+05:30",
+      "exit_price": 307.28,
+      "evidence": "completed_1m_candle",
+      "gross_pct": 14.999999999999991,
+      "net_estimated_pct": 14.499999999999991
+    }
+  ],
+  "learner": {
+    "weights": [
+      0.037459256507164626,
+      0.005315412697750628,
+      0.018263368597453943,
+      0.018071375954209472,
+      0.049314362021035646,
+      0.04183149525075086,
+      0.0030142044873077293,
+      0.04322613550911111,
+      0.0008649142141452344,
+      0.021913368507990826
+    ],
+    "trained_ids": [
+      "b6acbfa524060d",
+      "15c8a6e0e322cc",
+      "39baa78a7ce3ae",
+      "32fef99dacc3dc",
+      "18eb0b9eff7e8b",
+      "46bb9a4731a531",
+      "302a60de30a03c",
+      "5afd4cbadde1a7",
+      "8c8242cfdb3943"
+    ],
+    "brier": [
+      0.25,
+      0.2352399419845218,
+      0.2293077676463842,
+      0.29093709402753015,
+      0.2118485602251541,
+      0.21155868746252854,
+      0.3024535769694665,
+      0.2802250566788143,
+      0.21693071954863374
+    ]
+  }
+}
