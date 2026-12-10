@@ -1,0 +1,25 @@
+MY DAILY LEARNING REVIEW | 2026-12-10
+Recorded market session: 15
+
+WHAT I DID WELL
+- I have no verified target/value hit to call a success today.
+
+WHAT WENT WRONG
+- S2: 25950 PE hit its stop. I saved the entry conditions to compare with future results.
+
+WHAT THE RECORD IS TEACHING ME
+- Encouraging: options with IV of 25% or more: 1 targets and 0 stops across 1 sessions. Average paper result after assumed costs: +14.5% of entry premium. An observation only; not enough comparative evidence for a new rule.
+- I updated my small scoring model from 0 newly resolved alert(s). Kronos was not changed.
+
+WHAT I WILL TRY TOMORROW
+- Keep the entry rules while I collect more evidence. No extra filter is justified yet.
+- I will keep reviewing the opening and value-watch results. Their original rules stay fixed.
+
+MY 15–30 SESSION RECORD
+- 0 trial(s) recorded. Every keep/pause decision and daily plan is saved.
+- Session 15 review reached. Look at the saved summary before treating any repeated pattern as dependable.
+- S1, latest 15 sessions: 9 alerts; 6 target/value hits, 3 stops, 0 unresolved.
+- S2, latest 15 sessions: 13 alerts; 7 target/value hits, 6 stops, 0 unresolved.
+- S3, latest 15 sessions: 99 alerts; 98 target/value hits, 0 stops, 1 unresolved.
+- These periods can have different market conditions; a better result alone does not prove the new rules caused it.
+These are observed patterns, not proven reasons. No forced new rule after a single win or loss.
