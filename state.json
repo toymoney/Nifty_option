@@ -2258,7 +2258,8 @@
           "key": "NSE_FO|52817"
         }
       },
-      "opening_done": true
+      "opening_done": true,
+      "forecast_slot": "20261211091"
     }
   },
   "trades": [
