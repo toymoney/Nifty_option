@@ -2240,7 +2240,25 @@
       "opening_contracts": {
         "CE": "NSE_FO|52816",
         "PE": "NSE_FO|52817"
-      }
+      },
+      "market_seen": true,
+      "opening_checked": [
+        "CE",
+        "PE"
+      ],
+      "opening_reference": {
+        "CE": {
+          "close": 206.9,
+          "open": 43.8,
+          "key": "NSE_FO|52816"
+        },
+        "PE": {
+          "close": 163.5,
+          "open": 332.6,
+          "key": "NSE_FO|52817"
+        }
+      },
+      "opening_done": true
     }
   },
   "trades": [
@@ -10085,6 +10103,59 @@
       "evidence": "completed_1m_candle",
       "gross_pct": -10.000000000000009,
       "net_estimated_pct": -10.500000000000009
+    },
+    {
+      "id": "b9490fd1b779dd",
+      "day": "2026-12-11",
+      "strategy": "S2",
+      "key": "NSE_FO|52817",
+      "strike": 25950.0,
+      "side": "PE",
+      "expiry": "2026-12-15",
+      "entry": 378.6,
+      "entered": "2026-12-11T09:16:18.657321+05:30",
+      "target": 435.39,
+      "stop": 340.74,
+      "direction": "UP",
+      "status": "STOP",
+      "shadow": false,
+      "features_snapshot": {
+        "key": "NSE_FO|52817",
+        "strike": 25950.0,
+        "side": "PE",
+        "expiry": "2026-12-15",
+        "market": {
+          "ltp": 378.6,
+          "volume": 134810,
+          "oi": 1541475.0,
+          "close_price": 267.55,
+          "bid_price": 378.2,
+          "bid_qty": 130,
+          "ask_price": 379.4,
+          "ask_qty": 130,
+          "prev_oi": 1546870.0
+        },
+        "greeks": {
+          "vega": 7.9484,
+          "theta": -13.3812,
+          "gamma": 0.0007,
+          "delta": -0.7913,
+          "iv": 14.34,
+          "pop": 45.65
+        },
+        "spot": 25569.65
+      },
+      "last": 347.4,
+      "last_seen": "2026-12-11T09:19:00+05:30",
+      "checked_until": "2026-12-11T09:18:00+05:30",
+      "entry_minute_excluded": true,
+      "previous_close": 163.5,
+      "opening": 332.6,
+      "closed": "2026-12-11T09:19:00+05:30",
+      "exit_price": 340.74,
+      "evidence": "completed_1m_candle",
+      "gross_pct": -9.999999999999998,
+      "net_estimated_pct": -10.499999999999998
     }
   ],
   "outbox": [
@@ -11511,6 +11582,16 @@
     {
       "id": "online-2026-12-11",
       "text": "Nifty research bot ONLINE | 2026-12-11\nExpiry 2026-12-15; previous-close ATM 25950.\nS1 Kronos + learning; S2 opening gap; S3 relative fair value.\nPaper alerts only. Daily report around 16:15 IST.",
+      "sent": true
+    },
+    {
+      "id": "entry-b9490fd1b779dd",
+      "text": "S2 PAPER RESEARCH | NIFTY 25950 PE\nExpiry 2026-12-15 | 09:16:18 IST\nLTP/reference \u20b9378.60\nPrevious close \u20b9163.50; open \u20b9332.60\nTarget \u20b9435.39 (+15%) | SL \u20b9340.74 (-10%)\nNo trailing SL.\nID b9490fd1b779dd",
+      "sent": true
+    },
+    {
+      "id": "exit-b9490fd1b779dd",
+      "text": "S2 | NIFTY 25950 PE\nSTOP: \u20b9340.74\nEvidence: completed_1m_candle\nID b9490fd1b779dd | 09:19 IST",
       "sent": true
     }
   ],
