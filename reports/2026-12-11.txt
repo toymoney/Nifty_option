@@ -1,0 +1,28 @@
+NIFTY PAPER REPORT | 2026-12-11 | 16:15 IST
+Values/returns are research estimates, not executed trades.
+
+S1: 0 alerts
+
+S2: 1 alerts
+25950 PE: STOP; entry 378.60, last 347.40, net estimate -10.50%
+
+S3: 0 alerts
+
+Silently followed skipped S1 setups: 0; targets missed 0; stops avoided 0.
+
+Kronos underlying forecasts: 3/11 correct direction; MAE 0.115 percentage points.
+
+Counter trades (opposite option, shadow): 0
+
+Learning: 9 resolved S1 samples. Warm-up; no learned filtering yet.
+Forward Brier score: 0.2476 (lower is better; uncalibrated small sample).
+Observed CE/normal_iv: 4/7 targets. Association, not proven cause.
+Observed CE/high_iv: 1/1 targets. Association, not proven cause.
+Observed PE/normal_iv: 1/1 targets. Association, not proven cause.
+forecast magnitude: winners mean 0.135, losses mean 0.130.
+IV/50: winners mean 0.395, losses mean 0.329.
+absolute Delta: winners mean 0.505, losses mean 0.523.
+OI change: winners mean 0.859, losses mean 0.632.
+spread x10: winners mean 0.020, losses mean 0.017.
+S2 rules and S3 model are never rewritten by the learner. Losses can recur.
+Kronos: Native pretrained Kronos-mini forecast successful; no base-model fine-tuning.
