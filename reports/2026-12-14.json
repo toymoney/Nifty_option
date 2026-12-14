@@ -1,0 +1,177 @@
+{
+  "day": {
+    "date": "2026-12-14",
+    "diagnostics": {
+      "Kronos": "Native pretrained Kronos-mini forecast successful; no base-model fine-tuning."
+    },
+    "expiry": "2026-12-15",
+    "previous_date": "2026-12-11",
+    "previous_spot": 25921.8,
+    "previous_atm": 25900,
+    "opening_contracts": {
+      "CE": "NSE_FO|52814",
+      "PE": "NSE_FO|52815"
+    },
+    "market_seen": true,
+    "opening_checked": [
+      "CE",
+      "PE"
+    ],
+    "opening_reference": {
+      "CE": {
+        "close": 166.55,
+        "open": 212.35,
+        "key": "NSE_FO|52814"
+      },
+      "PE": {
+        "close": 115.3,
+        "open": 68.6,
+        "key": "NSE_FO|52815"
+      }
+    },
+    "opening_done": true,
+    "forecast_slot": "20261214121",
+    "forecasts": [
+      {
+        "at": "2026-12-14T09:35:39.323671+05:30",
+        "return_15m": 0.00045167900664533356,
+        "reference_close": 25935.35,
+        "reference_bar": "2026-12-14T09:30:00+05:30",
+        "target_bar": "2026-12-14T09:45:00+05:30",
+        "predicted_close": 25947.064453125
+      },
+      {
+        "at": "2026-12-14T10:00:55.364923+05:30",
+        "return_15m": 0.0006327651025423986,
+        "reference_close": 25911.2,
+        "reference_bar": "2026-12-14T09:55:00+05:30",
+        "target_bar": "2026-12-14T10:10:00+05:30",
+        "predicted_close": 25927.595703125
+      },
+      {
+        "at": "2026-12-14T10:30:44.089111+05:30",
+        "return_15m": 0.0004266468798650447,
+        "reference_close": 25917.95,
+        "reference_bar": "2026-12-14T10:25:00+05:30",
+        "target_bar": "2026-12-14T10:40:00+05:30",
+        "predicted_close": 25929.0078125
+      },
+      {
+        "at": "2026-12-14T11:00:31.999570+05:30",
+        "return_15m": 0.000145110757415301,
+        "reference_close": 25885.4,
+        "reference_bar": "2026-12-14T10:55:00+05:30",
+        "target_bar": "2026-12-14T11:10:00+05:30",
+        "predicted_close": 25889.15625
+      },
+      {
+        "at": "2026-12-14T11:30:50.650989+05:30",
+        "return_15m": -0.00016152743797059887,
+        "reference_close": 25892.95,
+        "reference_bar": "2026-12-14T11:25:00+05:30",
+        "target_bar": "2026-12-14T11:40:00+05:30",
+        "predicted_close": 25888.767578125
+      },
+      {
+        "at": "2026-12-14T12:00:42.341487+05:30",
+        "return_15m": 0.00038206476129887257,
+        "reference_close": 25857.65,
+        "reference_bar": "2026-12-14T11:55:00+05:30",
+        "target_bar": "2026-12-14T12:10:00+05:30",
+        "predicted_close": 25867.529296875
+      }
+    ],
+    "new_training_cases": 0
+  },
+  "trades": [
+    {
+      "id": "1efa5d120386eb",
+      "day": "2026-12-14",
+      "strategy": "S2",
+      "key": "NSE_FO|52814",
+      "strike": 25900.0,
+      "side": "CE",
+      "expiry": "2026-12-15",
+      "entry": 163.0,
+      "entered": "2026-12-14T09:17:54.107752+05:30",
+      "target": 187.45,
+      "stop": 146.7,
+      "direction": "UP",
+      "status": "STOP",
+      "shadow": false,
+      "features_snapshot": {
+        "key": "NSE_FO|52814",
+        "strike": 25900.0,
+        "side": "CE",
+        "expiry": "2026-12-15",
+        "market": {
+          "ltp": 163.0,
+          "volume": 6360055,
+          "oi": 6400355.0,
+          "close_price": 166.55,
+          "bid_price": 160.95,
+          "bid_qty": 195,
+          "ask_price": 161.3,
+          "ask_qty": 65,
+          "prev_oi": 6742645.0
+        },
+        "greeks": {
+          "vega": 5.9605,
+          "theta": -49.7872,
+          "gamma": 0.0012,
+          "delta": 0.5797,
+          "iv": 21.03,
+          "pop": 37.66
+        },
+        "spot": 25957.0
+      },
+      "last": 143.6,
+      "last_seen": "2026-12-14T09:20:00+05:30",
+      "checked_until": "2026-12-14T09:19:00+05:30",
+      "entry_minute_excluded": true,
+      "previous_close": 166.55,
+      "opening": 212.35,
+      "closed": "2026-12-14T09:20:00+05:30",
+      "exit_price": 146.7,
+      "evidence": "completed_1m_candle",
+      "gross_pct": -10.000000000000009,
+      "net_estimated_pct": -10.500000000000009
+    }
+  ],
+  "learner": {
+    "weights": [
+      0.037459256507164626,
+      0.005315412697750628,
+      0.018263368597453943,
+      0.018071375954209472,
+      0.049314362021035646,
+      0.04183149525075086,
+      0.0030142044873077293,
+      0.04322613550911111,
+      0.0008649142141452344,
+      0.021913368507990826
+    ],
+    "trained_ids": [
+      "b6acbfa524060d",
+      "15c8a6e0e322cc",
+      "39baa78a7ce3ae",
+      "32fef99dacc3dc",
+      "18eb0b9eff7e8b",
+      "46bb9a4731a531",
+      "302a60de30a03c",
+      "5afd4cbadde1a7",
+      "8c8242cfdb3943"
+    ],
+    "brier": [
+      0.25,
+      0.2352399419845218,
+      0.2293077676463842,
+      0.29093709402753015,
+      0.2118485602251541,
+      0.21155868746252854,
+      0.3024535769694665,
+      0.2802250566788143,
+      0.21693071954863374
+    ]
+  }
+}
