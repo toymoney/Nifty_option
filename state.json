@@ -11916,6 +11916,11 @@
       "id": "error-2026121414-1",
       "text": "Nifty bot data/processing issue: Upstox retry limit. No invented signals. Retrying.",
       "sent": true
+    },
+    {
+      "id": "error-2026121415-10",
+      "text": "Nifty bot data/processing issue: Upstox retry limit. No invented signals. Retrying.",
+      "sent": true
     }
   ],
   "learner": {
