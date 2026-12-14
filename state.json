@@ -2433,7 +2433,7 @@
         }
       },
       "opening_done": true,
-      "forecast_slot": "20261214120",
+      "forecast_slot": "20261214121",
       "forecasts": [
         {
           "at": "2026-12-14T09:35:39.323671+05:30",
@@ -11900,6 +11900,16 @@
     {
       "id": "exit-1efa5d120386eb",
       "text": "S2 | NIFTY 25900 CE\nSTOP: \u20b9146.70\nEvidence: completed_1m_candle\nID 1efa5d120386eb | 09:20 IST",
+      "sent": true
+    },
+    {
+      "id": "error-2026121412-1",
+      "text": "Nifty bot data/processing issue: Upstox retry limit. No invented signals. Retrying.",
+      "sent": true
+    },
+    {
+      "id": "error-2026121412-10",
+      "text": "Nifty bot data/processing issue: Upstox retry limit. No invented signals. Retrying.",
       "sent": true
     }
   ],
