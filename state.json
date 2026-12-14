@@ -2398,7 +2398,39 @@
       "opening_contracts": {
         "CE": "NSE_FO|52814",
         "PE": "NSE_FO|52815"
-      }
+      },
+      "new_training_cases": 0,
+      "reported": true
+    },
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "diagnostics": {},
+      "expiry": "2026-12-15",
+      "previous_date": "2026-12-11",
+      "previous_spot": 25921.8,
+      "previous_atm": 25900,
+      "opening_contracts": {
+        "CE": "NSE_FO|52814",
+        "PE": "NSE_FO|52815"
+      },
+      "market_seen": true,
+      "opening_checked": [
+        "CE",
+        "PE"
+      ],
+      "opening_reference": {
+        "CE": {
+          "close": 166.55,
+          "open": 212.35,
+          "key": "NSE_FO|52814"
+        },
+        "PE": {
+          "close": 115.3,
+          "open": 68.6,
+          "key": "NSE_FO|52815"
+        }
+      },
+      "opening_done": true
     }
   },
   "trades": [
@@ -10296,6 +10328,59 @@
       "evidence": "completed_1m_candle",
       "gross_pct": -9.999999999999998,
       "net_estimated_pct": -10.499999999999998
+    },
+    {
+      "id": "1efa5d120386eb",
+      "day": "2026-12-14",
+      "strategy": "S2",
+      "key": "NSE_FO|52814",
+      "strike": 25900.0,
+      "side": "CE",
+      "expiry": "2026-12-15",
+      "entry": 163.0,
+      "entered": "2026-12-14T09:17:54.107752+05:30",
+      "target": 187.45,
+      "stop": 146.7,
+      "direction": "UP",
+      "status": "STOP",
+      "shadow": false,
+      "features_snapshot": {
+        "key": "NSE_FO|52814",
+        "strike": 25900.0,
+        "side": "CE",
+        "expiry": "2026-12-15",
+        "market": {
+          "ltp": 163.0,
+          "volume": 6360055,
+          "oi": 6400355.0,
+          "close_price": 166.55,
+          "bid_price": 160.95,
+          "bid_qty": 195,
+          "ask_price": 161.3,
+          "ask_qty": 65,
+          "prev_oi": 6742645.0
+        },
+        "greeks": {
+          "vega": 5.9605,
+          "theta": -49.7872,
+          "gamma": 0.0012,
+          "delta": 0.5797,
+          "iv": 21.03,
+          "pop": 37.66
+        },
+        "spot": 25957.0
+      },
+      "last": 143.6,
+      "last_seen": "2026-12-14T09:20:00+05:30",
+      "checked_until": "2026-12-14T09:19:00+05:30",
+      "entry_minute_excluded": true,
+      "previous_close": 166.55,
+      "opening": 212.35,
+      "closed": "2026-12-14T09:20:00+05:30",
+      "exit_price": 146.7,
+      "evidence": "completed_1m_candle",
+      "gross_pct": -10.000000000000009,
+      "net_estimated_pct": -10.500000000000009
     }
   ],
   "outbox": [
@@ -11742,6 +11827,26 @@
     {
       "id": "online-2026-12-12",
       "text": "Nifty research bot ONLINE | 2026-12-12\nExpiry 2026-12-15; previous-close ATM 25900.\nS1 Kronos + learning; S2 opening gap; S3 relative fair value.\nPaper alerts only. Daily report around 16:15 IST.",
+      "sent": true
+    },
+    {
+      "id": "report-2026-12-12-0",
+      "text": "MY DAILY LEARNING REVIEW | 2026-12-12\nRecorded market session: 16\n\nWHAT I DID WELL\n- I have no verified target/value hit to call a success today.\n\nWHAT WENT WRONG\n- No verified stop hit today. This alone does not prove the decisions were good.\n\nWHAT THE RECORD IS TEACHING ME\n- Encouraging: options with IV of 25% or more: 1 targets and 0 stops across 1 sessions. Average paper result after assumed costs: +14.5% of entry premium. An observation only; not enough comparative evidence for a new rule.\n- I updated my small scoring model from 0 newly resolved alert(s). Kronos was not changed.\n\nWHAT I WILL TRY TOMORROW\n- Keep the entry rules while I collect more evidence. No extra filter is justified yet.\n- I will keep reviewing the opening and value-watch results. Their original rules stay fixed.\n\nMY 15\u201330 SESSION RECORD\n- 0 trial(s) recorded. Every keep/pause decision and daily plan is saved.\n- Next checkpoint: session 30. Calendar days without observed market data do not count.\nThese are observed patterns, not proven reasons. No forced new rule after a single win or loss.\n\nDETAILED RESULTS\nNIFTY PAPER REPORT | 2026-12-12 | 16:15 IST\nValues/returns are research estimates, not executed trades.\n\nS1: 0 alerts\n\nS2: 0 alerts\n\nS3: 0 alerts\n\nSilently followed skipped S1 setups: 0; targets missed 0; stops avoided 0.\n\nCounter trades (opposite option, shadow): 0\n\nLearning: 9 resolved S1 samples. Warm-up; no learned filtering yet.\nForward Brier score: 0.2476 (lower is better; uncalibrated small sample).\nObserved CE/normal_iv: 4/7 targets. Association, not proven cause.\nObserved CE/high_iv: 1/1 targets. Association, not proven cause.\nObserved PE/normal_iv: 1/1 targets. Association, not proven cause.\nforecast magnitude: winners mean 0.135, losses mean 0.130.\nIV/50: winners mean 0.395, losses mean 0.329.\nabsolute Delta: winners mean 0.505, losses mean 0.523.\nOI change: winners mean 0.859, losses mean 0.632.\nspread x10: winners mean 0.020, losses mean 0.017.\nS2 rules and S3 model are never rewritten by the learner. Losses can recur.\n",
+      "sent": true
+    },
+    {
+      "id": "online-2026-12-14",
+      "text": "Nifty research bot ONLINE | 2026-12-14\nExpiry 2026-12-15; previous-close ATM 25900.\nS1 Kronos + learning; S2 opening gap; S3 relative fair value.\nPaper alerts only. Daily report around 16:15 IST.",
+      "sent": true
+    },
+    {
+      "id": "entry-1efa5d120386eb",
+      "text": "S2 PAPER RESEARCH | NIFTY 25900 CE\nExpiry 2026-12-15 | 09:17:54 IST\nLTP/reference \u20b9163.00\nPrevious close \u20b9166.55; open \u20b9212.35\nTarget \u20b9187.45 (+15%) | SL \u20b9146.70 (-10%)\nNo trailing SL.\nID 1efa5d120386eb",
+      "sent": true
+    },
+    {
+      "id": "exit-1efa5d120386eb",
+      "text": "S2 | NIFTY 25900 CE\nSTOP: \u20b9146.70\nEvidence: completed_1m_candle\nID 1efa5d120386eb | 09:20 IST",
       "sent": true
     }
   ],
@@ -15056,6 +15161,222 @@
             "alerts": 1,
             "target": 0,
             "stop": 1,
+            "unresolved": 0
+          },
+          "S3": {
+            "alerts": 0,
+            "target": 0,
+            "stop": 0,
+            "unresolved": 0
+          }
+        },
+        "patterns": [
+          {
+            "tag": "side:CE",
+            "label": "buying calls",
+            "stats": {
+              "cases": 8,
+              "days": 6,
+              "wins": 5,
+              "losses": 3,
+              "mean_net_pct": 5.125285910349266
+            },
+            "comparison": {
+              "cases": 1,
+              "days": 1,
+              "wins": 1,
+              "losses": 0,
+              "mean_net_pct": 14.48973305954825
+            },
+            "difference_pct": -9.364447149198984,
+            "candidate_action": null
+          },
+          {
+            "tag": "side:PE",
+            "label": "buying puts",
+            "stats": {
+              "cases": 1,
+              "days": 1,
+              "wins": 1,
+              "losses": 0,
+              "mean_net_pct": 14.48973305954825
+            },
+            "comparison": {
+              "cases": 8,
+              "days": 6,
+              "wins": 5,
+              "losses": 3,
+              "mean_net_pct": 5.125285910349266
+            },
+            "difference_pct": 9.364447149198984,
+            "candidate_action": null
+          },
+          {
+            "tag": "iv:normal",
+            "label": "options with IV below 25%",
+            "stats": {
+              "cases": 8,
+              "days": 6,
+              "wins": 5,
+              "losses": 3,
+              "mean_net_pct": 5.124002542792798
+            },
+            "comparison": {
+              "cases": 1,
+              "days": 1,
+              "wins": 1,
+              "losses": 0,
+              "mean_net_pct": 14.499999999999991
+            },
+            "difference_pct": -9.375997457207193,
+            "candidate_action": null
+          },
+          {
+            "tag": "iv:high",
+            "label": "options with IV of 25% or more",
+            "stats": {
+              "cases": 1,
+              "days": 1,
+              "wins": 1,
+              "losses": 0,
+              "mean_net_pct": 14.499999999999991
+            },
+            "comparison": {
+              "cases": 8,
+              "days": 6,
+              "wins": 5,
+              "losses": 3,
+              "mean_net_pct": 5.124002542792798
+            },
+            "difference_pct": 9.375997457207193,
+            "candidate_action": null
+          },
+          {
+            "tag": "spread:tight",
+            "label": "options with a bid/ask gap of 1.5% or less",
+            "stats": {
+              "cases": 9,
+              "days": 7,
+              "wins": 6,
+              "losses": 3,
+              "mean_net_pct": 6.165780038038042
+            },
+            "comparison": {
+              "cases": 0,
+              "days": 0,
+              "wins": 0,
+              "losses": 0,
+              "mean_net_pct": null
+            },
+            "difference_pct": null,
+            "candidate_action": null
+          },
+          {
+            "tag": "forecast:small",
+            "label": "Kronos moves below 0.20%",
+            "stats": {
+              "cases": 9,
+              "days": 7,
+              "wins": 6,
+              "losses": 3,
+              "mean_net_pct": 6.165780038038042
+            },
+            "comparison": {
+              "cases": 0,
+              "days": 0,
+              "wins": 0,
+              "losses": 0,
+              "mean_net_pct": null
+            },
+            "difference_pct": null,
+            "candidate_action": null
+          },
+          {
+            "tag": "time:morning",
+            "label": "entries before noon",
+            "stats": {
+              "cases": 5,
+              "days": 5,
+              "wins": 3,
+              "losses": 2,
+              "mean_net_pct": 4.498610541031801
+            },
+            "comparison": {
+              "cases": 4,
+              "days": 2,
+              "wins": 3,
+              "losses": 1,
+              "mean_net_pct": 8.249741909295844
+            },
+            "difference_pct": -3.7511313682640433,
+            "candidate_action": null
+          },
+          {
+            "tag": "time:afternoon",
+            "label": "entries after noon",
+            "stats": {
+              "cases": 4,
+              "days": 2,
+              "wins": 3,
+              "losses": 1,
+              "mean_net_pct": 8.249741909295844
+            },
+            "comparison": {
+              "cases": 5,
+              "days": 5,
+              "wins": 3,
+              "losses": 2,
+              "mean_net_pct": 4.498610541031801
+            },
+            "difference_pct": 3.7511313682640433,
+            "candidate_action": null
+          },
+          {
+            "tag": "oi:rising",
+            "label": "open interest rising by at least 10%",
+            "stats": {
+              "cases": 9,
+              "days": 7,
+              "wins": 6,
+              "losses": 3,
+              "mean_net_pct": 6.165780038038042
+            },
+            "comparison": {
+              "cases": 0,
+              "days": 0,
+              "wins": 0,
+              "losses": 0,
+              "mean_net_pct": null
+            },
+            "difference_pct": null,
+            "candidate_action": null
+          }
+        ],
+        "actions": [],
+        "tomorrow_policy": null,
+        "evaluated_rule": null,
+        "tomorrow_policies": [],
+        "evaluated_rules": [],
+        "active_rules": [],
+        "active_forward": null,
+        "new_training_cases": 0,
+        "milestone": false
+      },
+      "2026-12-12": {
+        "date": "2026-12-12",
+        "session_number": 16,
+        "market_session": false,
+        "today_summary": {
+          "S1": {
+            "alerts": 0,
+            "target": 0,
+            "stop": 0,
+            "unresolved": 0
+          },
+          "S2": {
+            "alerts": 0,
+            "target": 0,
+            "stop": 0,
             "unresolved": 0
           },
           "S3": {
