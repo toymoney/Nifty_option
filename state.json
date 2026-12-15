@@ -10561,9 +10561,9 @@
         },
         "spot": 26048.85
       },
-      "last": 18.75,
-      "last_seen": "2026-12-15T09:23:37.029742+05:30",
-      "checked_until": "2026-12-15T09:22:00.894191+05:30",
+      "last": 39.4,
+      "last_seen": "2026-12-15T09:28:46.742166+05:30",
+      "checked_until": "2026-12-15T09:27:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -35.10391037310775,
       "peer_iv": 23.18703234734404,
@@ -10618,9 +10618,9 @@
         },
         "spot": 26048.85
       },
-      "last": 29.6,
-      "last_seen": "2026-12-15T09:23:37.029742+05:30",
-      "checked_until": "2026-12-15T09:22:00.894191+05:30",
+      "last": 59.4,
+      "last_seen": "2026-12-15T09:28:46.742166+05:30",
+      "checked_until": "2026-12-15T09:27:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -30.893224904077236,
       "peer_iv": 22.37001952413599,
@@ -10675,9 +10675,9 @@
         },
         "spot": 26048.85
       },
-      "last": 86.5,
-      "last_seen": "2026-12-15T09:23:37.029742+05:30",
-      "checked_until": "2026-12-15T09:22:00.894191+05:30",
+      "last": 54.7,
+      "last_seen": "2026-12-15T09:28:46.742166+05:30",
+      "checked_until": "2026-12-15T09:27:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 15.624110813200579,
       "peer_iv": 27.29763683902206,
@@ -10732,9 +10732,9 @@
         },
         "spot": 26048.85
       },
-      "last": 46.25,
-      "last_seen": "2026-12-15T09:23:37.029742+05:30",
-      "checked_until": "2026-12-15T09:22:00.894191+05:30",
+      "last": 85.15,
+      "last_seen": "2026-12-15T09:28:46.742166+05:30",
+      "checked_until": "2026-12-15T09:27:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -27.957397075360486,
       "peer_iv": 21.50471670169583,
@@ -10789,9 +10789,9 @@
         },
         "spot": 26048.85
       },
-      "last": 59.25,
-      "last_seen": "2026-12-15T09:23:37.029742+05:30",
-      "checked_until": "2026-12-15T09:22:00.894191+05:30",
+      "last": 36.75,
+      "last_seen": "2026-12-15T09:28:46.742166+05:30",
+      "checked_until": "2026-12-15T09:27:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 17.385784688978575,
       "peer_iv": 26.26449403119216,
@@ -10846,9 +10846,9 @@
         },
         "spot": 26048.85
       },
-      "last": 68.65,
-      "last_seen": "2026-12-15T09:23:37.029742+05:30",
-      "checked_until": "2026-12-15T09:22:00.894191+05:30",
+      "last": 116.3,
+      "last_seen": "2026-12-15T09:28:46.742166+05:30",
+      "checked_until": "2026-12-15T09:27:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -26.07004772392009,
       "peer_iv": 20.417132432374647,
@@ -10903,9 +10903,9 @@
         },
         "spot": 26048.85
       },
-      "last": 38.25,
-      "last_seen": "2026-12-15T09:23:37.029742+05:30",
-      "checked_until": "2026-12-15T09:22:00.894191+05:30",
+      "last": 23.6,
+      "last_seen": "2026-12-15T09:28:46.742166+05:30",
+      "checked_until": "2026-12-15T09:27:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 20.513847905999175,
       "peer_iv": 25.84768590922211,
@@ -10960,9 +10960,9 @@
         },
         "spot": 26048.85
       },
-      "last": 98.15,
-      "last_seen": "2026-12-15T09:23:37.029742+05:30",
-      "checked_until": "2026-12-15T09:22:00.894191+05:30",
+      "last": 153.2,
+      "last_seen": "2026-12-15T09:28:46.742166+05:30",
+      "checked_until": "2026-12-15T09:27:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -22.23118575892411,
       "peer_iv": 19.434919911416266,
@@ -11017,9 +11017,9 @@
         },
         "spot": 26048.85
       },
-      "last": 23.5,
-      "last_seen": "2026-12-15T09:23:37.029742+05:30",
-      "checked_until": "2026-12-15T09:22:00.894191+05:30",
+      "last": 14.6,
+      "last_seen": "2026-12-15T09:28:46.742166+05:30",
+      "checked_until": "2026-12-15T09:27:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 22.552970839730612,
       "peer_iv": 25.434341257259995,
@@ -11032,6 +11032,66 @@
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
       "severity": "15\u201325%"
+    },
+    {
+      "id": "a1076d0269707c",
+      "day": "2026-12-15",
+      "strategy": "S3",
+      "key": "NSE_FO|52813",
+      "strike": 25850.0,
+      "side": "PE",
+      "expiry": "2026-12-15",
+      "entry": 22.2,
+      "entered": "2026-12-15T09:26:42.999302+05:30",
+      "target": 27.0,
+      "stop": null,
+      "direction": "UP",
+      "status": "VALUE_REACHED",
+      "shadow": false,
+      "features_snapshot": {
+        "key": "NSE_FO|52813",
+        "strike": 25850.0,
+        "side": "PE",
+        "expiry": "2026-12-15",
+        "market": {
+          "ltp": 22.2,
+          "volume": 40126255,
+          "oi": 7508280.0,
+          "close_price": 79.7,
+          "bid_price": 22.25,
+          "bid_qty": 2535,
+          "ask_price": 22.35,
+          "ask_qty": 1495,
+          "prev_oi": 4029610.0
+        },
+        "greeks": {
+          "vega": 2.0441,
+          "theta": -99.5479,
+          "gamma": 0.0018,
+          "delta": -0.224,
+          "iv": 24.6,
+          "pop": 18.87
+        },
+        "spot": 25956.0
+      },
+      "last": 28.1,
+      "last_seen": "2026-12-15T09:27:14.063678+05:30",
+      "checked_until": "2026-12-15T09:26:42.999302+05:30",
+      "entry_minute_excluded": true,
+      "gap_pct": 17.763413550133674,
+      "peer_iv": 24.79789916421707,
+      "time_to_expiry_years": 0.0006911783580035515,
+      "greek_scenarios": {
+        "spot_up_1pct_approx": 2.492814239999994,
+        "spot_down_1pct_approx": 118.77569424,
+        "iv_up_1_percentage_point": 2.0441,
+        "provider_theta": -99.5479
+      },
+      "fair_model": "leave_one_out_peer_IV_Black_Scholes",
+      "severity": "15\u201325%",
+      "closed": "2026-12-15T09:27:14.063678+05:30",
+      "exit_price": 28.1,
+      "evidence": "polled_LTP valuation touch"
     }
   ],
   "outbox": [
@@ -12558,6 +12618,16 @@
     {
       "id": "exit-4a06dc108d97aa",
       "text": "S2 | NIFTY 25950 CE\nTARGET: \u20b9127.82\nEvidence: completed_1m_candle\nID 4a06dc108d97aa | 09:22 IST",
+      "sent": true
+    },
+    {
+      "id": "entry-a1076d0269707c",
+      "text": "S3\nBuy Nifty 25850 PE at 22.2, Target 27, SL 19.98",
+      "sent": true
+    },
+    {
+      "id": "exit-a1076d0269707c",
+      "text": "S3 | NIFTY 25850 PE\nVALUE_REACHED: \u20b928.10\nEvidence: polled_LTP valuation touch\nID a1076d0269707c | 09:27 IST",
       "sent": true
     }
   ],
