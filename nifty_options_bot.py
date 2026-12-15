@@ -595,9 +595,13 @@ class Bot:
                           f'\nExpiry in {trade.get("time_to_expiry_years",0)*365:.2f} days')
             opening=(f'Previous close ₹{trade["previous_close"]:.2f}; open ₹{trade["opening"]:.2f}\n'
                      if strategy=='S2' else '')
-            self.emit('entry-'+ident,f'{strategy} PAPER RESEARCH | NIFTY {c["strike"]:g} {c["side"]}\n'
-                f'Expiry {c["expiry"]} | {t:%H:%M:%S} IST\nLTP/reference ₹{entry:.2f}\n'+opening+details+
-                f'\nID {ident}')
+            # Alert format only (no strategy logic touched): buy-side alerts only.
+            # S3 DOWN = option looks overpriced -> would need a SELL; tracked silently, not sent.
+            if not (strategy=='S3' and trade['direction']=='DOWN'):
+                tgt=trade['target']
+                sl=trade['stop'] if trade.get('stop') else round(entry*.90,2)  # S3 has no tracked SL; display only
+                f=lambda v:f'{v:.2f}'.rstrip('0').rstrip('.')
+                self.emit('entry-'+ident,f'{strategy}\nBuy Nifty {c["strike"]:g} {c["side"]} at {f(entry)}, Target {f(tgt)}, SL {f(sl)}')
         self.save()
         return trade
 
@@ -777,7 +781,7 @@ class Bot:
         if not tr['shadow']:
             label=('Both target and SL inside one candle: first touch unknown; excluded from training.'
                    if status=='AMBIGUOUS' else f'{status}: '+(f'₹{exit_price:.2f}' if exit_price is not None else 'no verified exit'))
-            if status not in ('EOD_OPEN','DATA_MISSING'):
+            if status not in ('EOD_OPEN','DATA_MISSING') and not (tr['strategy']=='S3' and tr.get('direction')=='DOWN'):
                 self.emit('exit-'+tr['id'],f'{tr["strategy"]} | NIFTY {tr["strike"]:g} {tr["side"]}\n'
                     f'{label}\nEvidence: {evidence}\nID {tr["id"]} | {t:%H:%M} IST')
 
