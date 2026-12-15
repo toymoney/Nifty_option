@@ -1,0 +1,42 @@
+NIFTY PAPER REPORT | 2026-12-15 | 16:15 IST
+Values/returns are research estimates, not executed trades.
+
+S1: 0 alerts
+
+S2: 1 alerts
+25950 CE: TARGET; entry 111.15, last 139.10, net estimate +14.50%
+
+S3: 16 alerts
+25900 PE: VALUE_REACHED; entry 20.10, last 13.55, fixed fair 14.88, remaining gap +8.9%
+25950 PE: VALUE_REACHED; entry 31.40, last 26.50, fixed fair 23.99, remaining gap -10.5%
+26000 CE: DATA_MISSING; entry 86.45, last 11.55, fixed fair 102.46, remaining gap +88.7%
+26000 PE: VALUE_REACHED; entry 48.00, last 36.85, fixed fair 37.51, remaining gap +1.8%
+26050 CE: DATA_MISSING; entry 59.55, last 4.05, fixed fair 72.08, remaining gap +94.4%
+26050 PE: DATA_MISSING; entry 70.95, last 88.35, fixed fair 56.28, remaining gap -57.0%
+26100 CE: DATA_MISSING; entry 38.80, last 1.90, fixed fair 48.81, remaining gap +96.1%
+26100 PE: DATA_MISSING; entry 100.65, last 136.35, fixed fair 82.34, remaining gap -65.6%
+26150 CE: DATA_MISSING; entry 24.05, last 1.00, fixed fair 31.05, remaining gap +96.8%
+25850 PE: VALUE_REACHED; entry 22.20, last 28.10, fixed fair 27.00, remaining gap -4.1%
+25750 PE: VALUE_REACHED; entry 17.60, last 19.30, fixed fair 20.79, remaining gap +7.2%
+25800 PE: VALUE_REACHED; entry 32.75, last 31.65, fixed fair 28.35, remaining gap -11.6%
+25800 CE: DATA_MISSING; entry 105.00, last 166.50, fixed fair 88.90, remaining gap -87.3%
+25850 CE: VALUE_REACHED; entry 70.50, last 61.75, fixed fair 60.45, remaining gap -2.2%
+25900 CE: VALUE_REACHED; entry 45.55, last 41.10, fixed fair 38.40, remaining gap -7.0%
+25950 CE: VALUE_REACHED; entry 28.05, last 25.85, fixed fair 23.32, remaining gap -10.8%
+
+Silently followed skipped S1 setups: 0; targets missed 0; stops avoided 0.
+
+Counter trades (opposite option, shadow): 0
+
+Learning: 9 resolved S1 samples. Warm-up; no learned filtering yet.
+Forward Brier score: 0.2476 (lower is better; uncalibrated small sample).
+Observed CE/normal_iv: 4/7 targets. Association, not proven cause.
+Observed CE/high_iv: 1/1 targets. Association, not proven cause.
+Observed PE/normal_iv: 1/1 targets. Association, not proven cause.
+forecast magnitude: winners mean 0.135, losses mean 0.130.
+IV/50: winners mean 0.395, losses mean 0.329.
+absolute Delta: winners mean 0.505, losses mean 0.523.
+OI change: winners mean 0.859, losses mean 0.632.
+spread x10: winners mean 0.020, losses mean 0.017.
+S2 rules and S3 model are never rewritten by the learner. Losses can recur.
+Kronos: Native pretrained Kronos-mini forecast successful; no base-model fine-tuning.
