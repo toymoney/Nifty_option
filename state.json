@@ -10574,8 +10574,8 @@
         },
         "spot": 26048.85
       },
-      "last": 114.45,
-      "last_seen": "2026-12-15T09:56:23.410501+05:30",
+      "last": 100.65,
+      "last_seen": "2026-12-15T09:56:56.449289+05:30",
       "checked_until": "2026-12-15T09:55:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -35.10391037310775,
@@ -10631,8 +10631,8 @@
         },
         "spot": 26048.85
       },
-      "last": 149.75,
-      "last_seen": "2026-12-15T09:56:23.410501+05:30",
+      "last": 134.85,
+      "last_seen": "2026-12-15T09:56:56.449289+05:30",
       "checked_until": "2026-12-15T09:55:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -30.893224904077236,
@@ -10688,8 +10688,8 @@
         },
         "spot": 26048.85
       },
-      "last": 21.0,
-      "last_seen": "2026-12-15T09:56:23.410501+05:30",
+      "last": 23.8,
+      "last_seen": "2026-12-15T09:56:56.449289+05:30",
       "checked_until": "2026-12-15T09:55:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 15.624110813200579,
@@ -10745,8 +10745,8 @@
         },
         "spot": 26048.85
       },
-      "last": 189.45,
-      "last_seen": "2026-12-15T09:56:23.410501+05:30",
+      "last": 172.9,
+      "last_seen": "2026-12-15T09:56:56.449289+05:30",
       "checked_until": "2026-12-15T09:55:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -27.957397075360486,
@@ -10802,8 +10802,8 @@
         },
         "spot": 26048.85
       },
-      "last": 14.0,
-      "last_seen": "2026-12-15T09:56:23.410501+05:30",
+      "last": 15.55,
+      "last_seen": "2026-12-15T09:56:56.449289+05:30",
       "checked_until": "2026-12-15T09:55:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 17.385784688978575,
@@ -10859,8 +10859,8 @@
         },
         "spot": 26048.85
       },
-      "last": 232.25,
-      "last_seen": "2026-12-15T09:56:23.410501+05:30",
+      "last": 215.9,
+      "last_seen": "2026-12-15T09:56:56.449289+05:30",
       "checked_until": "2026-12-15T09:55:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -26.07004772392009,
@@ -10916,8 +10916,8 @@
         },
         "spot": 26048.85
       },
-      "last": 9.35,
-      "last_seen": "2026-12-15T09:56:23.410501+05:30",
+      "last": 10.35,
+      "last_seen": "2026-12-15T09:56:56.449289+05:30",
       "checked_until": "2026-12-15T09:55:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 20.513847905999175,
@@ -10973,8 +10973,8 @@
         },
         "spot": 26048.85
       },
-      "last": 278.15,
-      "last_seen": "2026-12-15T09:56:23.410501+05:30",
+      "last": 259.4,
+      "last_seen": "2026-12-15T09:56:56.449289+05:30",
       "checked_until": "2026-12-15T09:55:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -22.23118575892411,
@@ -11030,8 +11030,8 @@
         },
         "spot": 26048.85
       },
-      "last": 6.3,
-      "last_seen": "2026-12-15T09:56:23.410501+05:30",
+      "last": 6.75,
+      "last_seen": "2026-12-15T09:56:56.449289+05:30",
       "checked_until": "2026-12-15T09:55:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 22.552970839730612,
@@ -12781,6 +12781,11 @@
     {
       "id": "exit-c734d7ae5c72f6",
       "text": "S3 | NIFTY 25750 PE\nVALUE_REACHED: \u20b920.79\nEvidence: completed_1m_candle\nID c734d7ae5c72f6 | 09:50 IST",
+      "sent": true
+    },
+    {
+      "id": "error-2026121510-10",
+      "text": "Nifty bot data/processing issue: Upstox retry limit. No invented signals. Retrying.",
       "sent": true
     }
   ],
