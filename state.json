@@ -2582,7 +2582,25 @@
       "opening_contracts": {
         "CE": "NSE_FO|58730",
         "PE": "NSE_FO|58731"
-      }
+      },
+      "market_seen": true,
+      "opening_checked": [
+        "CE",
+        "PE"
+      ],
+      "opening_reference": {
+        "CE": {
+          "close": 198.95,
+          "open": 148.0,
+          "key": "NSE_FO|58730"
+        },
+        "PE": {
+          "close": 250.55,
+          "open": 225.5,
+          "key": "NSE_FO|58731"
+        }
+      },
+      "opening_done": true
     }
   },
   "trades": [
