@@ -11659,9 +11659,9 @@
         },
         "spot": 25658.3
       },
-      "last": 208.65,
-      "last_seen": "2026-12-16T14:27:38.653023+05:30",
-      "checked_until": "2026-12-16T14:26:00+05:30",
+      "last": 223.65,
+      "last_seen": "2026-12-16T14:32:43.557535+05:30",
+      "checked_until": "2026-12-16T14:31:00+05:30",
       "entry_minute_excluded": true,
       "x": [
         1.0,
@@ -11707,7 +11707,7 @@
       "target": 183.37,
       "stop": 143.5,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "STOP",
       "shadow": true,
       "features_snapshot": {
         "key": "NSE_FO|58630",
@@ -11735,13 +11735,18 @@
         },
         "spot": 25658.3
       },
-      "last": 149.2,
-      "last_seen": "2026-12-16T14:27:38.653023+05:30",
-      "checked_until": "2026-12-16T14:25:00+05:30",
+      "last": 142.25,
+      "last_seen": "2026-12-16T14:29:00+05:30",
+      "checked_until": "2026-12-16T14:28:00+05:30",
       "entry_minute_excluded": true,
       "parent_id": "94b737331411f0",
       "journal_role": "counter",
-      "counter_definition": "Buy opposite CE/PE at same strike and time; shadow only"
+      "counter_definition": "Buy opposite CE/PE at same strike and time; shadow only",
+      "closed": "2026-12-16T14:29:00+05:30",
+      "exit_price": 143.5,
+      "evidence": "completed_1m_candle",
+      "gross_pct": -10.003135779241134,
+      "net_estimated_pct": -10.503135779241134
     }
   ],
   "outbox": [
