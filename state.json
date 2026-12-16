@@ -11631,7 +11631,7 @@
       "target": 231.5,
       "stop": 181.17,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "EOD_OPEN",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|58626",
@@ -11659,9 +11659,9 @@
         },
         "spot": 25658.3
       },
-      "last": 204.85,
-      "last_seen": "2026-12-16T15:28:43.420485+05:30",
-      "checked_until": "2026-12-16T15:27:00+05:30",
+      "last": 203.65,
+      "last_seen": "2026-12-16T15:29:46.354147+05:30",
+      "checked_until": "2026-12-16T15:28:00+05:30",
       "entry_minute_excluded": true,
       "x": [
         1.0,
@@ -11692,7 +11692,12 @@
       "journal_changed": false,
       "journal_reason": "usual setup rules",
       "base_allowed": true,
-      "journal_role": "main"
+      "journal_role": "main",
+      "closed": "2026-12-16T15:30:16.632743+05:30",
+      "exit_price": 203.65,
+      "evidence": "last_available_price; neither barrier verified",
+      "gross_pct": 1.1674118231495223,
+      "net_estimated_pct": 0.6674118231495223
     },
     {
       "id": "664935dceafde8",
