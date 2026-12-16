@@ -13190,6 +13190,16 @@
       "id": "online-2026-12-16",
       "text": "Nifty research bot ONLINE | 2026-12-16\nExpiry 2026-12-22; previous-close ATM 25950.\nS1 Kronos + learning; S2 opening gap; S3 relative fair value.\nPaper alerts only. Daily report around 16:15 IST.",
       "sent": true
+    },
+    {
+      "id": "error-2026121610-1",
+      "text": "Nifty bot data/processing issue: Upstox retry limit. No invented signals. Retrying.",
+      "sent": true
+    },
+    {
+      "id": "error-2026121611-10",
+      "text": "Nifty bot data/processing issue: Upstox retry limit. No invented signals. Retrying.",
+      "sent": true
     }
   ],
   "learner": {
