@@ -11882,7 +11882,7 @@
       "target": 229.19,
       "stop": 179.37,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "TARGET",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|58564",
@@ -11910,9 +11910,9 @@
         },
         "spot": 25472.75
       },
-      "last": 200.3,
-      "last_seen": "2026-12-17T09:36:28.870554+05:30",
-      "checked_until": "2026-12-17T09:35:57.809357+05:30",
+      "last": 234.4,
+      "last_seen": "2026-12-17T09:40:00+05:30",
+      "checked_until": "2026-12-17T09:39:00+05:30",
       "entry_minute_excluded": true,
       "x": [
         1.0,
@@ -11943,7 +11943,12 @@
       "journal_changed": false,
       "journal_reason": "usual setup rules",
       "base_allowed": true,
-      "journal_role": "main"
+      "journal_role": "main",
+      "closed": "2026-12-17T09:40:00+05:30",
+      "exit_price": 229.19,
+      "evidence": "completed_1m_candle",
+      "gross_pct": 14.997491219267435,
+      "net_estimated_pct": 14.497491219267435
     },
     {
       "id": "c9f4c8ef7725a7",
@@ -11958,7 +11963,7 @@
       "target": 163.41,
       "stop": 127.89,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "STOP",
       "shadow": true,
       "features_snapshot": {
         "key": "NSE_FO|58565",
@@ -11986,13 +11991,18 @@
         },
         "spot": 25472.75
       },
-      "last": 140.4,
-      "last_seen": "2026-12-17T09:36:28.870554+05:30",
-      "checked_until": "2026-12-17T09:35:57.809357+05:30",
+      "last": 125.0,
+      "last_seen": "2026-12-17T09:38:00+05:30",
+      "checked_until": "2026-12-17T09:37:00+05:30",
       "entry_minute_excluded": true,
       "parent_id": "12d7d580115882",
       "journal_role": "counter",
-      "counter_definition": "Buy opposite CE/PE at same strike and time; shadow only"
+      "counter_definition": "Buy opposite CE/PE at same strike and time; shadow only",
+      "closed": "2026-12-17T09:38:00+05:30",
+      "exit_price": 127.89,
+      "evidence": "completed_1m_candle",
+      "gross_pct": -9.999999999999998,
+      "net_estimated_pct": -10.499999999999998
     }
   ],
   "outbox": [
@@ -13639,6 +13649,11 @@
     {
       "id": "entry-12d7d580115882",
       "text": "S1\nBuy Nifty 25450 CE at 199.3, Target 229.19, SL 179.37",
+      "sent": true
+    },
+    {
+      "id": "exit-12d7d580115882",
+      "text": "S1 | NIFTY 25450 CE\nTARGET: \u20b9229.19\nEvidence: completed_1m_candle\nID 12d7d580115882 | 09:40 IST",
       "sent": true
     }
   ],
