@@ -11816,7 +11816,7 @@
       "target": 267.43,
       "stop": 209.3,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "STOP",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|58630",
@@ -11844,12 +11844,17 @@
         },
         "spot": 25509.4
       },
-      "last": 233.9,
-      "last_seen": "2026-12-17T09:21:10.502754+05:30",
-      "checked_until": "2026-12-17T09:20:38.733780+05:30",
+      "last": 209.05,
+      "last_seen": "2026-12-17T09:23:00+05:30",
+      "checked_until": "2026-12-17T09:22:00+05:30",
       "entry_minute_excluded": true,
       "previous_close": 151.45,
-      "opening": 183.0
+      "opening": 183.0,
+      "closed": "2026-12-17T09:23:00+05:30",
+      "exit_price": 209.3,
+      "evidence": "completed_1m_candle",
+      "gross_pct": -9.99784992474737,
+      "net_estimated_pct": -10.49784992474737
     }
   ],
   "outbox": [
@@ -13486,6 +13491,11 @@
     {
       "id": "entry-673b29893d6f39",
       "text": "S2\nBuy Nifty 25650 PE at 232.55, Target 267.43, SL 209.3",
+      "sent": true
+    },
+    {
+      "id": "exit-673b29893d6f39",
+      "text": "S2 | NIFTY 25650 PE\nSTOP: \u20b9209.30\nEvidence: completed_1m_candle\nID 673b29893d6f39 | 09:23 IST",
       "sent": true
     }
   ],
