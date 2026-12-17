@@ -2677,7 +2677,9 @@
     },
     "2026-12-17": {
       "date": "2026-12-17",
-      "diagnostics": {},
+      "diagnostics": {
+        "Kronos": "Native pretrained Kronos-mini forecast successful; no base-model fine-tuning."
+      },
       "expiry": "2026-12-22",
       "previous_date": "2026-12-16",
       "previous_spot": 25666.7,
@@ -2703,7 +2705,18 @@
           "key": "NSE_FO|58626"
         }
       },
-      "opening_done": true
+      "opening_done": true,
+      "forecast_slot": "20261217091",
+      "forecasts": [
+        {
+          "at": "2026-12-17T09:35:57.809357+05:30",
+          "return_15m": 0.0026425890155901133,
+          "reference_close": 25484.3,
+          "reference_bar": "2026-12-17T09:30:00+05:30",
+          "target_bar": "2026-12-17T09:45:00+05:30",
+          "predicted_close": 25551.64453125
+        }
+      ]
     }
   },
   "trades": [
@@ -11855,6 +11868,131 @@
       "evidence": "completed_1m_candle",
       "gross_pct": -9.99784992474737,
       "net_estimated_pct": -10.49784992474737
+    },
+    {
+      "id": "12d7d580115882",
+      "day": "2026-12-17",
+      "strategy": "S1",
+      "key": "NSE_FO|58564",
+      "strike": 25450.0,
+      "side": "CE",
+      "expiry": "2026-12-22",
+      "entry": 199.3,
+      "entered": "2026-12-17T09:35:57.809357+05:30",
+      "target": 229.19,
+      "stop": 179.37,
+      "direction": "UP",
+      "status": "OPEN",
+      "shadow": false,
+      "features_snapshot": {
+        "key": "NSE_FO|58564",
+        "strike": 25450.0,
+        "side": "CE",
+        "expiry": "2026-12-22",
+        "market": {
+          "ltp": 199.3,
+          "volume": 2723825,
+          "oi": 818155.0,
+          "close_price": 332.65,
+          "bid_price": 199.3,
+          "bid_qty": 455,
+          "ask_price": 199.7,
+          "ask_qty": 65,
+          "prev_oi": 95225.0
+        },
+        "greeks": {
+          "vega": 12.0828,
+          "theta": -15.9553,
+          "gamma": 0.0009,
+          "delta": 0.5549,
+          "iv": 13.85,
+          "pop": 36.53
+        },
+        "spot": 25472.75
+      },
+      "last": 200.3,
+      "last_seen": "2026-12-17T09:36:28.870554+05:30",
+      "checked_until": "2026-12-17T09:35:57.809357+05:30",
+      "entry_minute_excluded": true,
+      "x": [
+        1.0,
+        0.2642589015590113,
+        0.27699999999999997,
+        0.5549,
+        0.9,
+        0.159553,
+        0.120828,
+        1,
+        0.02007024586051065,
+        0.05333333333333334
+      ],
+      "score_at_entry": 0.537376230921763,
+      "trained_at_entry": 9,
+      "forecast_return": 0.0026425890155901133,
+      "bucket": "CE:normal_iv",
+      "model": "Kronos-mini pretrained + online logistic ranker",
+      "journal_tags": [
+        "side:CE",
+        "time:morning",
+        "iv:normal",
+        "spread:tight",
+        "forecast:strong",
+        "oi:rising"
+      ],
+      "journal_rule_id": null,
+      "journal_changed": false,
+      "journal_reason": "usual setup rules",
+      "base_allowed": true,
+      "journal_role": "main"
+    },
+    {
+      "id": "c9f4c8ef7725a7",
+      "day": "2026-12-17",
+      "strategy": "S1",
+      "key": "NSE_FO|58565",
+      "strike": 25450.0,
+      "side": "PE",
+      "expiry": "2026-12-22",
+      "entry": 142.1,
+      "entered": "2026-12-17T09:35:57.809357+05:30",
+      "target": 163.41,
+      "stop": 127.89,
+      "direction": "UP",
+      "status": "OPEN",
+      "shadow": true,
+      "features_snapshot": {
+        "key": "NSE_FO|58565",
+        "strike": 25450.0,
+        "side": "PE",
+        "expiry": "2026-12-22",
+        "market": {
+          "ltp": 142.1,
+          "volume": 8911760,
+          "oi": 1999400.0,
+          "close_price": 78.55,
+          "bid_price": 141.7,
+          "bid_qty": 650,
+          "ask_price": 142.05,
+          "ask_qty": 260,
+          "prev_oi": 1181700.0
+        },
+        "greeks": {
+          "vega": 12.0834,
+          "theta": -16.0089,
+          "gamma": 0.0009,
+          "delta": -0.4452,
+          "iv": 13.9,
+          "pop": 32.28
+        },
+        "spot": 25472.75
+      },
+      "last": 140.4,
+      "last_seen": "2026-12-17T09:36:28.870554+05:30",
+      "checked_until": "2026-12-17T09:35:57.809357+05:30",
+      "entry_minute_excluded": true,
+      "parent_id": "12d7d580115882",
+      "journal_role": "counter",
+      "counter_definition": "Buy opposite CE/PE at same strike and time; shadow only"
     }
   ],
   "outbox": [
@@ -13496,6 +13634,11 @@
     {
       "id": "exit-673b29893d6f39",
       "text": "S2 | NIFTY 25650 PE\nSTOP: \u20b9209.30\nEvidence: completed_1m_candle\nID 673b29893d6f39 | 09:23 IST",
+      "sent": true
+    },
+    {
+      "id": "entry-12d7d580115882",
+      "text": "S1\nBuy Nifty 25450 CE at 199.3, Target 229.19, SL 179.37",
       "sent": true
     }
   ],
