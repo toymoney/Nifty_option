@@ -1,0 +1,387 @@
+{
+  "day": {
+    "date": "2026-12-17",
+    "diagnostics": {
+      "Kronos": "Native pretrained Kronos-mini forecast successful; no base-model fine-tuning."
+    },
+    "expiry": "2026-12-22",
+    "previous_date": "2026-12-16",
+    "previous_spot": 25666.7,
+    "previous_atm": 25650,
+    "opening_contracts": {
+      "PE": "NSE_FO|58630",
+      "CE": "NSE_FO|58626"
+    },
+    "market_seen": true,
+    "opening_checked": [
+      "PE",
+      "CE"
+    ],
+    "opening_reference": {
+      "PE": {
+        "close": 151.45,
+        "open": 183.0,
+        "key": "NSE_FO|58630"
+      },
+      "CE": {
+        "close": 206.45,
+        "open": 171.0,
+        "key": "NSE_FO|58626"
+      }
+    },
+    "opening_done": true,
+    "forecast_slot": "20261217141",
+    "forecasts": [
+      {
+        "at": "2026-12-17T09:35:57.809357+05:30",
+        "return_15m": 0.0026425890155901133,
+        "reference_close": 25484.3,
+        "reference_bar": "2026-12-17T09:30:00+05:30",
+        "target_bar": "2026-12-17T09:45:00+05:30",
+        "predicted_close": 25551.64453125,
+        "actual_return": 0.0010594758341411215,
+        "absolute_error_pct": 0.15831131814489918,
+        "direction_correct": true
+      },
+      {
+        "at": "2026-12-17T10:00:51.611360+05:30",
+        "return_15m": -0.00022633372845404232,
+        "reference_close": 25477.45,
+        "reference_bar": "2026-12-17T09:55:00+05:30",
+        "target_bar": "2026-12-17T10:10:00+05:30",
+        "predicted_close": 25471.68359375,
+        "actual_return": 0.0013462885806860836,
+        "absolute_error_pct": 0.1572622309140126,
+        "direction_correct": false
+      },
+      {
+        "at": "2026-12-17T10:30:44.323829+05:30",
+        "return_15m": 0.00036651064745529816,
+        "reference_close": 25557.75,
+        "reference_bar": "2026-12-17T10:25:00+05:30",
+        "target_bar": "2026-12-17T10:40:00+05:30",
+        "predicted_close": 25567.1171875,
+        "actual_return": 0.0013850984535024313,
+        "absolute_error_pct": 0.10185878060471332,
+        "direction_correct": true
+      },
+      {
+        "at": "2026-12-17T11:00:37.833581+05:30",
+        "return_15m": -9.891444262655202e-05,
+        "reference_close": 25578.45,
+        "reference_bar": "2026-12-17T10:55:00+05:30",
+        "target_bar": "2026-12-17T11:10:00+05:30",
+        "predicted_close": 25575.919921875,
+        "actual_return": -0.00048087354784986935,
+        "absolute_error_pct": 0.03819591052233173,
+        "direction_correct": true
+      },
+      {
+        "at": "2026-12-17T11:30:32.533527+05:30",
+        "return_15m": 0.00044753105286332584,
+        "reference_close": 25561.25,
+        "reference_bar": "2026-12-17T11:25:00+05:30",
+        "target_bar": "2026-12-17T11:40:00+05:30",
+        "predicted_close": 25572.689453125,
+        "actual_return": 0.0004890214680424165,
+        "absolute_error_pct": 0.004149041517909069,
+        "direction_correct": true
+      },
+      {
+        "at": "2026-12-17T12:00:32.722696+05:30",
+        "return_15m": -0.0002801854964008532,
+        "reference_close": 25616.4,
+        "reference_bar": "2026-12-17T11:55:00+05:30",
+        "target_bar": "2026-12-17T12:10:00+05:30",
+        "predicted_close": 25609.22265625,
+        "actual_return": 0.0005562842553987757,
+        "absolute_error_pct": 0.08364697517996289,
+        "direction_correct": false
+      },
+      {
+        "at": "2026-12-17T12:30:32.429944+05:30",
+        "return_15m": -3.2859634371606994e-05,
+        "reference_close": 25629.85,
+        "reference_bar": "2026-12-17T12:25:00+05:30",
+        "target_bar": "2026-12-17T12:40:00+05:30",
+        "predicted_close": 25629.0078125,
+        "actual_return": 0.00046040066563013404,
+        "absolute_error_pct": 0.049326030000174104,
+        "direction_correct": false
+      },
+      {
+        "at": "2026-12-17T13:00:56.290574+05:30",
+        "return_15m": 5.515748872042536e-05,
+        "reference_close": 25643.9,
+        "reference_bar": "2026-12-17T12:55:00+05:30",
+        "target_bar": "2026-12-17T13:10:00+05:30",
+        "predicted_close": 25645.314453125,
+        "actual_return": -0.0010021876547638975,
+        "absolute_error_pct": 0.10573451434843228,
+        "direction_correct": false
+      },
+      {
+        "at": "2026-12-17T13:30:48.358747+05:30",
+        "return_15m": -0.0005049018507640168,
+        "reference_close": 25619.15,
+        "reference_bar": "2026-12-17T13:25:00+05:30",
+        "target_bar": "2026-12-17T13:40:00+05:30",
+        "predicted_close": 25606.21484375,
+        "actual_return": 0.00016979486048507297,
+        "absolute_error_pct": 0.06746967112490898,
+        "direction_correct": false
+      },
+      {
+        "at": "2026-12-17T14:00:41.355096+05:30",
+        "return_15m": 0.00013992601068935073,
+        "reference_close": 25605.05,
+        "reference_bar": "2026-12-17T13:55:00+05:30",
+        "target_bar": "2026-12-17T14:10:00+05:30",
+        "predicted_close": 25608.6328125,
+        "actual_return": 0.002079667878016167,
+        "absolute_error_pct": 0.19397418673268163,
+        "direction_correct": true
+      },
+      {
+        "at": "2026-12-17T14:30:38.289845+05:30",
+        "return_15m": -0.00021957777747461105,
+        "reference_close": 25663.6,
+        "reference_bar": "2026-12-17T14:25:00+05:30",
+        "target_bar": "2026-12-17T14:40:00+05:30",
+        "predicted_close": 25657.96484375,
+        "actual_return": -0.0006351408220203192,
+        "absolute_error_pct": 0.041556304454570814,
+        "direction_correct": true
+      }
+    ],
+    "new_training_cases": 1
+  },
+  "trades": [
+    {
+      "id": "673b29893d6f39",
+      "day": "2026-12-17",
+      "strategy": "S2",
+      "key": "NSE_FO|58630",
+      "strike": 25650.0,
+      "side": "PE",
+      "expiry": "2026-12-22",
+      "entry": 232.55,
+      "entered": "2026-12-17T09:20:38.733780+05:30",
+      "target": 267.43,
+      "stop": 209.3,
+      "direction": "UP",
+      "status": "STOP",
+      "shadow": false,
+      "features_snapshot": {
+        "key": "NSE_FO|58630",
+        "strike": 25650.0,
+        "side": "PE",
+        "expiry": "2026-12-22",
+        "market": {
+          "ltp": 232.55,
+          "volume": 2530450,
+          "oi": 1824485.0,
+          "close_price": 151.45,
+          "bid_price": 232.05,
+          "bid_qty": 1105,
+          "ask_price": 232.4,
+          "ask_qty": 65,
+          "prev_oi": 2125825.0
+        },
+        "greeks": {
+          "vega": 11.8917,
+          "theta": -16.094,
+          "gamma": 0.0009,
+          "delta": -0.5935,
+          "iv": 14.23,
+          "pop": 38.94
+        },
+        "spot": 25509.4
+      },
+      "last": 209.05,
+      "last_seen": "2026-12-17T09:23:00+05:30",
+      "checked_until": "2026-12-17T09:22:00+05:30",
+      "entry_minute_excluded": true,
+      "previous_close": 151.45,
+      "opening": 183.0,
+      "closed": "2026-12-17T09:23:00+05:30",
+      "exit_price": 209.3,
+      "evidence": "completed_1m_candle",
+      "gross_pct": -9.99784992474737,
+      "net_estimated_pct": -10.49784992474737
+    },
+    {
+      "id": "12d7d580115882",
+      "day": "2026-12-17",
+      "strategy": "S1",
+      "key": "NSE_FO|58564",
+      "strike": 25450.0,
+      "side": "CE",
+      "expiry": "2026-12-22",
+      "entry": 199.3,
+      "entered": "2026-12-17T09:35:57.809357+05:30",
+      "target": 229.19,
+      "stop": 179.37,
+      "direction": "UP",
+      "status": "TARGET",
+      "shadow": false,
+      "features_snapshot": {
+        "key": "NSE_FO|58564",
+        "strike": 25450.0,
+        "side": "CE",
+        "expiry": "2026-12-22",
+        "market": {
+          "ltp": 199.3,
+          "volume": 2723825,
+          "oi": 818155.0,
+          "close_price": 332.65,
+          "bid_price": 199.3,
+          "bid_qty": 455,
+          "ask_price": 199.7,
+          "ask_qty": 65,
+          "prev_oi": 95225.0
+        },
+        "greeks": {
+          "vega": 12.0828,
+          "theta": -15.9553,
+          "gamma": 0.0009,
+          "delta": 0.5549,
+          "iv": 13.85,
+          "pop": 36.53
+        },
+        "spot": 25472.75
+      },
+      "last": 234.4,
+      "last_seen": "2026-12-17T09:40:00+05:30",
+      "checked_until": "2026-12-17T09:39:00+05:30",
+      "entry_minute_excluded": true,
+      "x": [
+        1.0,
+        0.2642589015590113,
+        0.27699999999999997,
+        0.5549,
+        0.9,
+        0.159553,
+        0.120828,
+        1,
+        0.02007024586051065,
+        0.05333333333333334
+      ],
+      "score_at_entry": 0.537376230921763,
+      "trained_at_entry": 9,
+      "forecast_return": 0.0026425890155901133,
+      "bucket": "CE:normal_iv",
+      "model": "Kronos-mini pretrained + online logistic ranker",
+      "journal_tags": [
+        "side:CE",
+        "time:morning",
+        "iv:normal",
+        "spread:tight",
+        "forecast:strong",
+        "oi:rising"
+      ],
+      "journal_rule_id": null,
+      "journal_changed": false,
+      "journal_reason": "usual setup rules",
+      "base_allowed": true,
+      "journal_role": "main",
+      "closed": "2026-12-17T09:40:00+05:30",
+      "exit_price": 229.19,
+      "evidence": "completed_1m_candle",
+      "gross_pct": 14.997491219267435,
+      "net_estimated_pct": 14.497491219267435
+    },
+    {
+      "id": "c9f4c8ef7725a7",
+      "day": "2026-12-17",
+      "strategy": "S1",
+      "key": "NSE_FO|58565",
+      "strike": 25450.0,
+      "side": "PE",
+      "expiry": "2026-12-22",
+      "entry": 142.1,
+      "entered": "2026-12-17T09:35:57.809357+05:30",
+      "target": 163.41,
+      "stop": 127.89,
+      "direction": "UP",
+      "status": "STOP",
+      "shadow": true,
+      "features_snapshot": {
+        "key": "NSE_FO|58565",
+        "strike": 25450.0,
+        "side": "PE",
+        "expiry": "2026-12-22",
+        "market": {
+          "ltp": 142.1,
+          "volume": 8911760,
+          "oi": 1999400.0,
+          "close_price": 78.55,
+          "bid_price": 141.7,
+          "bid_qty": 650,
+          "ask_price": 142.05,
+          "ask_qty": 260,
+          "prev_oi": 1181700.0
+        },
+        "greeks": {
+          "vega": 12.0834,
+          "theta": -16.0089,
+          "gamma": 0.0009,
+          "delta": -0.4452,
+          "iv": 13.9,
+          "pop": 32.28
+        },
+        "spot": 25472.75
+      },
+      "last": 125.0,
+      "last_seen": "2026-12-17T09:38:00+05:30",
+      "checked_until": "2026-12-17T09:37:00+05:30",
+      "entry_minute_excluded": true,
+      "parent_id": "12d7d580115882",
+      "journal_role": "counter",
+      "counter_definition": "Buy opposite CE/PE at same strike and time; shadow only",
+      "closed": "2026-12-17T09:38:00+05:30",
+      "exit_price": 127.89,
+      "evidence": "completed_1m_candle",
+      "gross_pct": -9.999999999999998,
+      "net_estimated_pct": -10.499999999999998
+    }
+  ],
+  "learner": {
+    "weights": [
+      0.05133684580181652,
+      0.008982826706920834,
+      0.022107224217436168,
+      0.025772131696776255,
+      0.061803724355287415,
+      0.04404463061272554,
+      0.004691051204278667,
+      0.057103551797392946,
+      0.0011434374503082995,
+      0.022652909137460764
+    ],
+    "trained_ids": [
+      "b6acbfa524060d",
+      "15c8a6e0e322cc",
+      "39baa78a7ce3ae",
+      "32fef99dacc3dc",
+      "18eb0b9eff7e8b",
+      "46bb9a4731a531",
+      "302a60de30a03c",
+      "5afd4cbadde1a7",
+      "8c8242cfdb3943",
+      "12d7d580115882"
+    ],
+    "brier": [
+      0.25,
+      0.2352399419845218,
+      0.2293077676463842,
+      0.29093709402753015,
+      0.2118485602251541,
+      0.21155868746252854,
+      0.3024535769694665,
+      0.2802250566788143,
+      0.21693071954863374,
+      0.21402075171615395
+    ]
+  }
+}
