@@ -12165,7 +12165,7 @@
       "target": 151.97,
       "stop": 118.94,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "STOP",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|58626",
@@ -12193,12 +12193,17 @@
         },
         "spot": 25599.95
       },
-      "last": 132.15,
-      "last_seen": "2026-12-18T09:17:11.131015+05:30",
-      "checked_until": "2026-12-18T09:17:11.131015+05:30",
+      "last": 121.0,
+      "last_seen": "2026-12-18T09:22:00+05:30",
+      "checked_until": "2026-12-18T09:21:00+05:30",
       "entry_minute_excluded": true,
       "previous_close": 162.5,
-      "opening": 195.05
+      "opening": 195.05,
+      "closed": "2026-12-18T09:22:00+05:30",
+      "exit_price": 118.94,
+      "evidence": "completed_1m_candle",
+      "gross_pct": -9.996216420734017,
+      "net_estimated_pct": -10.496216420734017
     }
   ],
   "outbox": [
@@ -13865,6 +13870,11 @@
     {
       "id": "entry-b2e305e874a5c7",
       "text": "S2\nBuy Nifty 25650 CE at 132.15, Target 151.97, SL 118.94",
+      "sent": true
+    },
+    {
+      "id": "exit-b2e305e874a5c7",
+      "text": "S2 | NIFTY 25650 CE\nSTOP: \u20b9118.94\nEvidence: completed_1m_candle\nID b2e305e874a5c7 | 09:22 IST",
       "sent": true
     }
   ],
