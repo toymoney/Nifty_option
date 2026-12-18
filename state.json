@@ -2837,7 +2837,8 @@
       "date": "2026-12-18",
       "diagnostics": {
         "S2_CE": "Waiting for same-contract previous close and 09:15 candle",
-        "S2_PE": "Waiting for same-contract previous close and 09:15 candle"
+        "S2_PE": "Waiting for same-contract previous close and 09:15 candle",
+        "Kronos": "Native pretrained Kronos-mini forecast successful; no base-model fine-tuning."
       },
       "expiry": "2026-12-22",
       "previous_date": "2026-12-17",
@@ -2864,7 +2865,18 @@
           "open": 101.0,
           "key": "NSE_FO|58630"
         }
-      }
+      },
+      "forecast_slot": "20261218091",
+      "forecasts": [
+        {
+          "at": "2026-12-18T09:35:31.438528+05:30",
+          "return_15m": -0.0007787798894074438,
+          "reference_close": 25571.35,
+          "reference_bar": "2026-12-18T09:30:00+05:30",
+          "target_bar": "2026-12-18T09:45:00+05:30",
+          "predicted_close": 25551.435546875
+        }
+      ]
     }
   },
   "trades": [
