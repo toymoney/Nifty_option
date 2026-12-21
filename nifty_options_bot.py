@@ -1065,9 +1065,6 @@ def main():
     if args.mode=='test':
         contracts=bot.api.get('/v2/option/contract',{'instrument_key':INDEX})
         bot.emit('connection-'+stamp(now()),f'Nifty bot connection test OK. Upstox returned {len(contracts)} contracts. Paper-only; all 4 strategies configured. Daily Journal v2 enabled; Kronos unchanged.')
-```[cite: 5]
-
-If you'd rather skip manual edits, say the word and I'll generate the ready-to-replace `nifty_options_bot.py` and `test_bot.py` files for you to download.
         bot.flush();bot.sync(force=True)
         return
     started=now()
