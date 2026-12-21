@@ -385,7 +385,7 @@ class DailyJournal:
                 'milestone':date in sessions and len(sessions)>0 and len(sessions)%15==0}
         if review['milestone']:
             review['checkpoint_results']={}
-            for strategy in ('S1','S2','S3'):
+            for strategy in ('S1','S2','S3','S4'):
                 windows=[]
                 for label,window in [('latest 15 sessions',sessions[-15:]),('previous 15 sessions',sessions[-30:-15])]:
                     rows=[z for z in self.state['trades'] if z['day'] in window and z['strategy']==strategy and not z.get('shadow')]
@@ -954,7 +954,7 @@ class Bot:
         trades=[z for z in self.state['trades'] if z['day']==day['date']]
         lines=[f'NIFTY PAPER REPORT | {day["date"]} | {t:%H:%M} IST',
                'Values/returns are research estimates, not executed trades.']
-        for strategy in ('S1','S2','S3'):
+        for strategy in ('S1','S2','S3','S4'):
             group=[z for z in trades if z['strategy']==strategy and not z['shadow']]
             lines.append(f'\n{strategy}: {len(group)} alerts')
             for z in group:
@@ -1053,6 +1053,7 @@ class Bot:
         self.valuation_strategy(day,chain,t)
         self.flush()
         self.learning_strategy(day,chain,t)
+        self.s4_strategy(day,chain,t)
 
 
 def main():
@@ -1063,7 +1064,10 @@ def main():
     (bot.dir/'reports').mkdir(exist_ok=True)
     if args.mode=='test':
         contracts=bot.api.get('/v2/option/contract',{'instrument_key':INDEX})
-        bot.emit('connection-'+stamp(now()),f'Nifty bot connection test OK. Upstox returned {len(contracts)} contracts. Paper-only; all 3 strategies configured. Daily Journal v2 enabled; Kronos unchanged.')
+        bot.emit('connection-'+stamp(now()),f'Nifty bot connection test OK. Upstox returned {len(contracts)} contracts. Paper-only; all 4 strategies configured. Daily Journal v2 enabled; Kronos unchanged.')
+```[cite: 5]
+
+If you'd rather skip manual edits, say the word and I'll generate the ready-to-replace `nifty_options_bot.py` and `test_bot.py` files for you to download.
         bot.flush();bot.sync(force=True)
         return
     started=now()
