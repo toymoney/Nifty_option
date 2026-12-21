@@ -1,0 +1,39 @@
+NIFTY PAPER REPORT | 2026-12-21 | 16:28 IST
+Values/returns are research estimates, not executed trades.
+
+S1: 0 alerts
+
+S2: 1 alerts
+25750 PE: STOP; entry 167.10, last 164.90, net estimate -10.50%
+
+S3: 11 alerts
+25400 PE: VALUE_REACHED; entry 15.60, last 21.90, fixed fair 19.89, remaining gap -10.1%
+25450 PE: VALUE_REACHED; entry 22.50, last 28.35, fixed fair 28.61, remaining gap +0.9%
+25500 PE: VALUE_REACHED; entry 32.95, last 40.90, fixed fair 40.78, remaining gap -0.3%
+25550 PE: VALUE_REACHED; entry 46.70, last 57.45, fixed fair 56.87, remaining gap -1.0%
+25600 CE: VALUE_REACHED; entry 112.35, last 96.70, fixed fair 97.19, remaining gap +0.5%
+25600 PE: VALUE_REACHED; entry 65.05, last 79.00, fixed fair 77.59, remaining gap -1.8%
+25650 CE: VALUE_REACHED; entry 86.10, last 72.45, fixed fair 72.94, remaining gap +0.7%
+25700 CE: VALUE_REACHED; entry 63.70, last 53.45, fixed fair 53.76, remaining gap +0.6%
+25750 CE: VALUE_REACHED; entry 47.00, last 38.85, fixed fair 38.87, remaining gap +0.1%
+25800 CE: VALUE_REACHED; entry 34.45, last 27.15, fixed fair 27.74, remaining gap +2.1%
+25350 PE: EOD_OPEN; entry 15.35, last 12.75, fixed fair 18.11, remaining gap +29.6%
+
+Silently followed skipped S1 setups: 0; targets missed 0; stops avoided 0.
+
+Kronos underlying forecasts: 8/11 correct direction; MAE 0.068 percentage points.
+
+Counter trades (opposite option, shadow): 0
+
+Learning: 10 resolved S1 samples. Warm-up; no learned filtering yet.
+Forward Brier score: 0.2443 (lower is better; uncalibrated small sample).
+Observed CE/normal_iv: 5/8 targets. Association, not proven cause.
+Observed CE/high_iv: 1/1 targets. Association, not proven cause.
+Observed PE/normal_iv: 1/1 targets. Association, not proven cause.
+forecast magnitude: winners mean 0.153, losses mean 0.130.
+IV/50: winners mean 0.378, losses mean 0.329.
+absolute Delta: winners mean 0.512, losses mean 0.523.
+OI change: winners mean 0.879, losses mean 0.632.
+spread x10: winners mean 0.020, losses mean 0.017.
+S2 rules and S3 model are never rewritten by the learner. Losses can recur.
+Kronos: Native pretrained Kronos-mini forecast successful; no base-model fine-tuning.
