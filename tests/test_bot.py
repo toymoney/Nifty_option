@@ -104,6 +104,30 @@ class Tests(unittest.TestCase):
     def test_missing_data_not_loss(self):
         z=self.trade();self.bot.monitor(self.day,[],T.replace(hour=16),closing=True)
         self.assertEqual(z['status'],'DATA_MISSING')
+
+    def test_s4_skips_opening_and_lunch_windows(self):
+        chain=[contract(x,'CE',100,20) for x in (25500,25550,25600,25650,25700,25750)]
+        self.day['expiry']='2026-11-24'
+        self.day['forecasts']=[{'at':datetime(2026,11,18,9,40,tzinfo=IST).isoformat(),'return_15m':0.0012}]
+        self.bot.s4_strategy(self.day,chain,datetime(2026,11,18,9,45,tzinfo=IST))
+        self.assertEqual([z for z in self.bot.state['trades'] if z['strategy']=='S4'],[])
+        self.day['forecasts']=[{'at':datetime(2026,11,18,12,30,tzinfo=IST).isoformat(),'return_15m':0.0012}]
+        self.bot.s4_strategy(self.day,chain,datetime(2026,11,18,12,35,tzinfo=IST))
+        self.assertEqual([z for z in self.bot.state['trades'] if z['strategy']=='S4'],[])
+
+    def test_s4_fires_momentum_oi_in_valid_window(self):
+        t_ok=datetime(2026,11,18,11,5,tzinfo=IST)
+        chain=[contract(x,'CE',100,20) for x in (25500,25550,25600,25650,25700,25750)]
+        for c in chain:
+            c['market']['oi']=13000; c['market']['prev_oi']=10000  # +30% OI
+        self.day['expiry']='2026-11-24'
+        self.day['forecasts']=[{'at':(t_ok-timedelta(minutes=5)).isoformat(),'return_15m':0.0010}]
+        with patch.object(self.bot,'fresh',return_value=True):
+            self.bot.s4_strategy(self.day,chain,t_ok)
+        s4=[z for z in self.bot.state['trades'] if z['strategy']=='S4']
+        self.assertEqual(len(s4),1)
+        self.assertEqual(s4[0]['stop'],90.0)
+        self.assertEqual(s4[0]['side'],'CE')
     def test_telegram_failure_keeps_outbox(self):
         self.trade()
         import requests
