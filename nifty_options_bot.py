@@ -564,7 +564,7 @@ class Bot:
 
     def create_trade(self,strategy,c,t,day,extra=None,shadow=False):
         # S1 at most one per 30-min slot; S2/S3 once per contract per session.
-        slot=t.strftime('%H')+str(t.minute//30) if strategy=='S1' else ''
+        slot=t.strftime('%H')+str(t.minute//30) if strategy in ('S1','S4') else ''
         ident=hashlib.sha256(f'{day["date"]}:{strategy}:{c["key"]}:{slot}:{shadow}'.encode()).hexdigest()[:14]
         if any(z['id']==ident for z in self.state['trades']):
             return None
@@ -772,6 +772,95 @@ class Bot:
             if opposite and self.fresh(opposite[0]['key'],t):
                 self.create_trade('S1',opposite[0],t,day,{'parent_id':main['id'],'journal_role':'counter',
                     'counter_definition':'Buy opposite CE/PE at same strike and time; shadow only'},shadow=True)
+                
+    def s4_strategy(self,day,chain,t):
+        # Active only in Kronos's proven high-accuracy windows (skips 09:xx noise and 12:00-13:59 chop).
+        in_window=(dt_time(10,0)<=t.time()<=dt_time(12,0)) or (dt_time(14,0)<=t.time()<=dt_time(14,45))
+        if not in_window:
+            return
+        existing=[z for z in self.state['trades'] if z['day']==day['date'] and z['strategy']=='S4' and not z['shadow']]
+        if len(existing)>=3 or any(z['status']=='OPEN' for z in existing):
+            return
+        forecasts=day.get('forecasts') or []
+        if not forecasts:
+            return
+        latest=forecasts[-1]
+        if (t-parse(latest['at'])).total_seconds()>1200:  # require forecast < 20 min old
+            return
+        f=num(latest.get('return_15m'))
+        if abs(f)<0.0005:  # minimum 0.05% directional forecast
+            return
+        expiry=datetime.fromisoformat(day['expiry']).replace(hour=15,minute=30,tzinfo=IST)
+        secs_left=(expiry-t).total_seconds()
+        if secs_left<14400:  # skip final 4 hours of expiry day to avoid gamma/theta zeroing
+            return
+        years=secs_left/(365*86400)
+        spot=chain[0]['spot']
+        center=atm(spot)
+        side='CE' if f>0 else 'PE'
+        band=[c for c in chain if abs(c['strike']-center)<=250]
+        r=float(os.getenv('RISK_FREE_RATE','.06'))
+        q=float(os.getenv('DIVIDEND_YIELD','.012'))
+
+        best=None
+        for c in band:
+            if c['side']!=side or abs(c['strike']-center)>150:
+                continue
+            if not liquid(c):
+                continue
+            m=c['market']; g=c['greeks']
+            ltp=num(m.get('ltp'))
+            ask=num(m.get('ask_price'))
+            bid=num(m.get('bid_price'))
+            abs_delta=abs(num(g.get('delta')))
+            if ltp<35 or not (0.30<=abs_delta<=0.65):
+                continue
+            if ask<=0 or bid<=0 or (ask-bid)/ltp>0.015:
+                continue
+            prev_oi=num(m.get('prev_oi'))
+            oi_chg=(num(m.get('oi'))-prev_oi)/prev_oi if prev_oi>0 else 0.0
+            vol=peer_iv(c,band)
+            if vol is None:
+                continue
+            fair=bs(spot,c['strike'],years,vol,side,r,q)
+            if fair<10:
+                continue
+            gap=(fair-ltp)/fair
+            exec_gap=(fair-ask)/fair
+
+            path_a=(gap>=0.08 and exec_gap>=0.06)
+            path_b=(abs(f)>=0.0008 and oi_chg>=0.20 and gap>=-0.03)
+            if not (path_a or path_b):
+                continue
+
+            # Rank candidates: prioritize value confluence, OI surge, and near-ATM delta.
+            score=(max(0.0,exec_gap)*3.0)+(min(max(oi_chg,0.0),2.0)*0.4)+(abs(f)*100.0)-(abs(abs_delta-0.50)*0.5)
+            if best is None or score>best[0]:
+                best=(score,c,fair,gap,vol,oi_chg,'value_kronos' if path_a else 'momentum_oi')
+
+        if best is None:
+            return
+        score,c,fair,gap,vol,oi_chg,mode=best
+        if not self.fresh(c['key'],t):
+            return
+        entry=num(c['market'].get('ltp'))
+        # Realistic hard target (+15%, or fair value capped at +18% when Path A has 12-18% upside) + hard -10% SL.
+        if mode=='value_kronos' and entry*1.12<=fair<=entry*1.18:
+            target=round(fair,2)
+        else:
+            target=round(entry*1.15,2)
+        self.create_trade('S4',c,t,day,{
+            'target':target,
+            'stop':round(entry*0.90,2),
+            'direction':'UP',
+            'forecast_return':f,
+            's4_mode':mode,
+            's4_score':round(score,4),
+            'gap_pct':round(gap*100,2),
+            'peer_iv':round(vol*100,2),
+            'oi_change_pct':round(oi_chg*100,2),
+            'fair_value':round(fair,2),
+        })
 
     def finish(self,tr,status,t,exit_price=None,evidence='completed_1m_candle'):
         tr.update(status=status,closed=stamp(t),exit_price=exit_price,evidence=evidence)
