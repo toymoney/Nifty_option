@@ -376,7 +376,7 @@ class DailyJournal:
                    'target':len([z for z in today if z['strategy']==s and z['status'] in ('TARGET','VALUE_REACHED')]),
                    'stop':len([z for z in today if z['strategy']==s and z['status']=='STOP']),
                    'unresolved':len([z for z in today if z['strategy']==s and z['status'] not in ('TARGET','STOP','VALUE_REACHED')])}
-                    for s in ('S1','S2','S3')},
+                    for s in ('S1','S2','S3','S4')},
                 'patterns':patterns,'actions':actions,'tomorrow_policy':frozen,'evaluated_rule':evaluated,
                 'tomorrow_policies':frozen_rules,'evaluated_rules':evaluated_rules,
                 'active_rules':[{**r,'forward':dict(r['forward'])} for r in active_rules],
