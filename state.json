@@ -13882,6 +13882,63 @@
       "closed": "2026-12-22T09:38:00+05:30",
       "exit_price": 53.79,
       "evidence": "completed_1m_candle"
+    },
+    {
+      "id": "ae68872fb3c5a2",
+      "day": "2026-12-22",
+      "strategy": "S3",
+      "key": "NSE_FO|58557",
+      "strike": 25350.0,
+      "side": "PE",
+      "expiry": "2026-12-22",
+      "entry": 31.5,
+      "entered": "2026-12-22T12:11:36.444765+05:30",
+      "target": 37.39,
+      "stop": null,
+      "direction": "UP",
+      "status": "OPEN",
+      "shadow": false,
+      "features_snapshot": {
+        "key": "NSE_FO|58557",
+        "strike": 25350.0,
+        "side": "PE",
+        "expiry": "2026-12-22",
+        "market": {
+          "ltp": 31.5,
+          "volume": 752420695,
+          "oi": 20658495.0,
+          "close_price": 12.4,
+          "bid_price": 31.55,
+          "bid_qty": 3185,
+          "ask_price": 31.65,
+          "ask_qty": 2665,
+          "prev_oi": 4382105.0
+        },
+        "greeks": {
+          "vega": 1.9626,
+          "theta": -125.2877,
+          "gamma": 0.0046,
+          "delta": -0.4703,
+          "iv": 17.64,
+          "pop": 33.17
+        },
+        "spot": 25346.5
+      },
+      "last": 31.5,
+      "last_seen": "2026-12-22T12:11:36.444765+05:30",
+      "checked_until": "2026-12-22T12:11:36.444765+05:30",
+      "entry_minute_excluded": true,
+      "gap_pct": 15.75769276305665,
+      "peer_iv": 18.248096471821384,
+      "time_to_expiry_years": 0.00037745926036910195,
+      "greek_scenarios": {
+        "spot_up_1pct_approx": 28.557774817500018,
+        "spot_down_1pct_approx": 266.9669538175,
+        "iv_up_1_percentage_point": 1.9626,
+        "provider_theta": -125.2877
+      },
+      "fair_model": "leave_one_out_peer_IV_Black_Scholes",
+      "severity": "15\u201325%"
     }
   ],
   "outbox": [
@@ -15683,6 +15740,11 @@
     {
       "id": "exit-04d7aa763fd80f",
       "text": "S1 | NIFTY 25450 CE\nSTOP: \u20b958.15\nEvidence: completed_1m_candle\nID 04d7aa763fd80f | 09:37 IST",
+      "sent": true
+    },
+    {
+      "id": "entry-ae68872fb3c5a2",
+      "text": "S3\nBuy Nifty 25350 PE at 31.5, Target 37.39, SL 28.35",
       "sent": true
     }
   ],
