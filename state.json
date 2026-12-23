@@ -15665,7 +15665,7 @@
       "target": 134.78,
       "stop": 105.48,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "STOP",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|64020",
@@ -15693,9 +15693,9 @@
         },
         "spot": 25415.9
       },
-      "last": 105.8,
-      "last_seen": "2026-12-23T12:37:41.882268+05:30",
-      "checked_until": "2026-12-23T12:35:00+05:30",
+      "last": 106.9,
+      "last_seen": "2026-12-23T12:38:00+05:30",
+      "checked_until": "2026-12-23T12:37:00+05:30",
       "entry_minute_excluded": true,
       "x": [
         1.0,
@@ -15726,7 +15726,12 @@
       "journal_changed": false,
       "journal_reason": "usual setup rules",
       "base_allowed": true,
-      "journal_role": "main"
+      "journal_role": "main",
+      "closed": "2026-12-23T12:38:00+05:30",
+      "exit_price": 105.48,
+      "evidence": "completed_1m_candle",
+      "gross_pct": -9.999999999999998,
+      "net_estimated_pct": -10.499999999999998
     },
     {
       "id": "aa72ef59832624",
@@ -15769,9 +15774,9 @@
         },
         "spot": 25415.9
       },
-      "last": 183.8,
-      "last_seen": "2026-12-23T12:37:41.882268+05:30",
-      "checked_until": "2026-12-23T12:36:00+05:30",
+      "last": 183.0,
+      "last_seen": "2026-12-23T12:42:48.194082+05:30",
+      "checked_until": "2026-12-23T12:40:00+05:30",
       "entry_minute_excluded": true,
       "parent_id": "9d509b911a891e",
       "journal_role": "counter",
@@ -17727,6 +17732,11 @@
     {
       "id": "entry-9d509b911a891e",
       "text": "S1\nBuy Nifty 25400 PE at 117.2, Target 134.78, SL 105.48",
+      "sent": true
+    },
+    {
+      "id": "exit-9d509b911a891e",
+      "text": "S1 | NIFTY 25400 PE\nSTOP: \u20b9105.48\nEvidence: completed_1m_candle\nID 9d509b911a891e | 12:38 IST",
       "sent": true
     }
   ],
