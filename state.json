@@ -15145,7 +15145,7 @@
       "target": 123.47,
       "stop": null,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "VALUE_REACHED",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|63990",
@@ -15173,9 +15173,9 @@
         },
         "spot": 25394.0
       },
-      "last": 118.75,
-      "last_seen": "2026-12-23T10:10:44.035779+05:30",
-      "checked_until": "2026-12-23T10:09:00+05:30",
+      "last": 121.8,
+      "last_seen": "2026-12-23T10:11:00+05:30",
+      "checked_until": "2026-12-23T10:10:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 20.628562615438646,
       "peer_iv": 11.606725809030412,
@@ -15187,7 +15187,10 @@
         "provider_theta": -11.7188
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
-      "severity": "15\u201325%"
+      "severity": "15\u201325%",
+      "closed": "2026-12-23T10:11:00+05:30",
+      "exit_price": 123.47,
+      "evidence": "completed_1m_candle"
     },
     {
       "id": "6ddb473f4967b2",
@@ -15262,7 +15265,7 @@
       "target": 145.58,
       "stop": null,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "VALUE_REACHED",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|64020",
@@ -15290,9 +15293,9 @@
         },
         "spot": 25394.0
       },
-      "last": 142.0,
-      "last_seen": "2026-12-23T10:10:44.035779+05:30",
-      "checked_until": "2026-12-23T10:09:00+05:30",
+      "last": 144.45,
+      "last_seen": "2026-12-23T10:11:00+05:30",
+      "checked_until": "2026-12-23T10:10:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 20.318469815859945,
       "peer_iv": 11.534261396969873,
@@ -15304,7 +15307,10 @@
         "provider_theta": -11.9406
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
-      "severity": "15\u201325%"
+      "severity": "15\u201325%",
+      "closed": "2026-12-23T10:11:00+05:30",
+      "exit_price": 145.58,
+      "evidence": "completed_1m_candle"
     },
     {
       "id": "3254a33741973a",
@@ -15319,7 +15325,7 @@
       "target": 169.88,
       "stop": null,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "VALUE_REACHED",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|64036",
@@ -15347,9 +15353,9 @@
         },
         "spot": 25394.0
       },
-      "last": 166.9,
-      "last_seen": "2026-12-23T10:10:44.035779+05:30",
-      "checked_until": "2026-12-23T10:08:00+05:30",
+      "last": 170.15,
+      "last_seen": "2026-12-23T10:11:00+05:30",
+      "checked_until": "2026-12-23T10:10:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 19.205525230650984,
       "peer_iv": 11.431930570590195,
@@ -15361,7 +15367,10 @@
         "provider_theta": -12.0688
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
-      "severity": "15\u201325%"
+      "severity": "15\u201325%",
+      "closed": "2026-12-23T10:11:00+05:30",
+      "exit_price": 169.88,
+      "evidence": "completed_1m_candle"
     },
     {
       "id": "a23cb8587c52fa",
@@ -15376,7 +15385,7 @@
       "target": 197.24,
       "stop": null,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "VALUE_REACHED",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|55329",
@@ -15404,9 +15413,9 @@
         },
         "spot": 25394.0
       },
-      "last": 195.0,
-      "last_seen": "2026-12-23T10:10:44.035779+05:30",
-      "checked_until": "2026-12-23T10:08:00+05:30",
+      "last": 198.05,
+      "last_seen": "2026-12-23T10:11:00+05:30",
+      "checked_until": "2026-12-23T10:10:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 18.37198259172851,
       "peer_iv": 11.363243377821508,
@@ -15418,7 +15427,10 @@
         "provider_theta": -12.0318
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
-      "severity": "15\u201325%"
+      "severity": "15\u201325%",
+      "closed": "2026-12-23T10:11:00+05:30",
+      "exit_price": 197.24,
+      "evidence": "completed_1m_candle"
     },
     {
       "id": "22e9212bee34dc",
@@ -17525,6 +17537,26 @@
     {
       "id": "exit-2eab8f029e8e3c",
       "text": "S3 | NIFTY 25600 PE\nVALUE_REACHED: \u20b9259.86\nEvidence: completed_1m_candle\nID 2eab8f029e8e3c | 10:10 IST",
+      "sent": true
+    },
+    {
+      "id": "exit-0cd511fbe6c2d1",
+      "text": "S3 | NIFTY 25350 PE\nVALUE_REACHED: \u20b9123.47\nEvidence: completed_1m_candle\nID 0cd511fbe6c2d1 | 10:11 IST",
+      "sent": true
+    },
+    {
+      "id": "exit-9fb50098acef81",
+      "text": "S3 | NIFTY 25400 PE\nVALUE_REACHED: \u20b9145.58\nEvidence: completed_1m_candle\nID 9fb50098acef81 | 10:11 IST",
+      "sent": true
+    },
+    {
+      "id": "exit-3254a33741973a",
+      "text": "S3 | NIFTY 25450 PE\nVALUE_REACHED: \u20b9169.88\nEvidence: completed_1m_candle\nID 3254a33741973a | 10:11 IST",
+      "sent": true
+    },
+    {
+      "id": "exit-a23cb8587c52fa",
+      "text": "S3 | NIFTY 25500 PE\nVALUE_REACHED: \u20b9197.24\nEvidence: completed_1m_candle\nID a23cb8587c52fa | 10:11 IST",
       "sent": true
     }
   ],
