@@ -16164,9 +16164,9 @@
         },
         "spot": 25331.5
       },
-      "last": 84.85,
-      "last_seen": "2026-12-24T10:19:08.343185+05:30",
-      "checked_until": "2026-12-24T10:17:00+05:30",
+      "last": 86.65,
+      "last_seen": "2026-12-24T10:24:17.803305+05:30",
+      "checked_until": "2026-12-24T10:22:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -16.030597700653,
       "peer_iv": 9.856233645590885,
@@ -16221,9 +16221,9 @@
         },
         "spot": 25331.5
       },
-      "last": 67.55,
-      "last_seen": "2026-12-24T10:19:08.343185+05:30",
-      "checked_until": "2026-12-24T10:18:00+05:30",
+      "last": 69.2,
+      "last_seen": "2026-12-24T10:24:17.803305+05:30",
+      "checked_until": "2026-12-24T10:22:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -17.187577112889464,
       "peer_iv": 9.910626336202768,
@@ -16278,9 +16278,9 @@
         },
         "spot": 25331.5
       },
-      "last": 53.2,
-      "last_seen": "2026-12-24T10:19:08.343185+05:30",
-      "checked_until": "2026-12-24T10:17:00+05:30",
+      "last": 54.55,
+      "last_seen": "2026-12-24T10:24:17.803305+05:30",
+      "checked_until": "2026-12-24T10:23:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -18.00628019448749,
       "peer_iv": 9.970611531834084,
@@ -16290,6 +16290,63 @@
         "spot_down_1pct_approx": -38.649979426250006,
         "iv_up_1_percentage_point": 10.4207,
         "provider_theta": -9.9488
+      },
+      "fair_model": "leave_one_out_peer_IV_Black_Scholes",
+      "severity": "15\u201325%"
+    },
+    {
+      "id": "64e042ff4a0235",
+      "day": "2026-12-24",
+      "strategy": "S3",
+      "key": "NSE_FO|63788",
+      "strike": 25100.0,
+      "side": "PE",
+      "expiry": "2026-12-29",
+      "entry": 40.15,
+      "entered": "2026-12-24T10:23:15.903465+05:30",
+      "target": 47.4,
+      "stop": null,
+      "direction": "UP",
+      "status": "OPEN",
+      "shadow": false,
+      "features_snapshot": {
+        "key": "NSE_FO|63788",
+        "strike": 25100.0,
+        "side": "PE",
+        "expiry": "2026-12-29",
+        "market": {
+          "ltp": 40.15,
+          "volume": 20446530,
+          "oi": 3695315.0,
+          "close_price": 24.15,
+          "bid_price": 39.9,
+          "bid_qty": 260,
+          "ask_price": 40.0,
+          "ask_qty": 455,
+          "prev_oi": 3956420.0
+        },
+        "greeks": {
+          "vega": 8.7565,
+          "theta": -9.3292,
+          "gamma": 0.0009,
+          "delta": -0.2108,
+          "iv": 11.11,
+          "pop": 18.09
+        },
+        "spot": 25319.2
+      },
+      "last": 39.3,
+      "last_seen": "2026-12-24T10:24:17.803305+05:30",
+      "checked_until": "2026-12-24T10:23:15.903465+05:30",
+      "entry_minute_excluded": true,
+      "gap_pct": 15.297052105581399,
+      "peer_iv": 11.123653209082514,
+      "time_to_expiry_years": 0.014282220209760275,
+      "greek_scenarios": {
+        "spot_up_1pct_approx": -24.525088611200005,
+        "spot_down_1pct_approx": 82.2206585888,
+        "iv_up_1_percentage_point": 8.7565,
+        "provider_theta": -9.3292
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
       "severity": "15\u201325%"
@@ -18294,6 +18351,11 @@
     {
       "id": "exit-8fbc6ebf0ef43e",
       "text": "S4 | NIFTY 25350 PE\nTARGET: \u20b9111.38\nEvidence: completed_1m_candle\nID 8fbc6ebf0ef43e | 10:16 IST",
+      "sent": true
+    },
+    {
+      "id": "entry-64e042ff4a0235",
+      "text": "S3\nBuy Nifty 25100 PE at 40.15, Target 47.4, SL 36.13",
       "sent": true
     }
   ],
