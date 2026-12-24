@@ -1,0 +1,54 @@
+NIFTY PAPER REPORT | 2026-12-24 | 16:15 IST
+Values/returns are research estimates, not executed trades.
+
+S1: 0 alerts
+
+S2: 1 alerts
+25550 PE: TARGET; entry 159.30, last 179.50, net estimate +14.50%
+
+S3: 22 alerts
+25650 CE: VALUE_REACHED; entry 50.15, last 43.35, fixed fair 43.46, remaining gap +0.3%
+25450 CE: VALUE_REACHED; entry 87.65, last 75.50, fixed fair 75.54, remaining gap +0.1%
+25500 CE: VALUE_REACHED; entry 69.60, last 57.95, fixed fair 59.39, remaining gap +2.4%
+25550 CE: VALUE_REACHED; entry 54.40, last 45.35, fixed fair 46.10, remaining gap +1.6%
+25100 PE: VALUE_REACHED; entry 40.15, last 47.00, fixed fair 47.40, remaining gap +0.8%
+25150 PE: VALUE_REACHED; entry 49.55, last 59.60, fixed fair 58.48, remaining gap -1.9%
+25400 CE: VALUE_REACHED; entry 108.55, last 91.35, fixed fair 93.66, remaining gap +2.5%
+25200 PE: VALUE_REACHED; entry 62.20, last 74.60, fixed fair 73.46, remaining gap -1.6%
+25350 CE: VALUE_REACHED; entry 136.90, last 118.75, fixed fair 118.81, remaining gap +0.1%
+25250 CE: VALUE_REACHED; entry 187.90, last 159.25, fixed fair 162.45, remaining gap +2.0%
+25250 PE: EOD_OPEN; entry 86.40, last 94.20, fixed fair 102.35, remaining gap +8.0%
+25300 CE: VALUE_REACHED; entry 158.65, last 128.90, fixed fair 134.87, remaining gap +4.4%
+25300 PE: VALUE_REACHED; entry 81.10, last 97.25, fixed fair 96.22, remaining gap -1.1%
+25200 CE: VALUE_REACHED; entry 239.35, last 214.50, fixed fair 207.72, remaining gap -3.3%
+25350 PE: VALUE_REACHED; entry 105.30, last 125.75, fixed fair 125.95, remaining gap +0.2%
+25400 PE: VALUE_REACHED; entry 129.50, last 155.75, fixed fair 153.09, remaining gap -1.7%
+25150 CE: VALUE_REACHED; entry 275.10, last 239.20, fixed fair 239.16, remaining gap -0.0%
+25450 PE: VALUE_REACHED; entry 153.00, last 182.70, fixed fair 180.01, remaining gap -1.5%
+25500 PE: VALUE_REACHED; entry 187.65, last 222.60, fixed fair 222.42, remaining gap -0.1%
+25100 CE: VALUE_REACHED; entry 294.15, last 262.90, fixed fair 254.11, remaining gap -3.5%
+25550 PE: VALUE_REACHED; entry 201.90, last 240.30, fixed fair 240.20, remaining gap -0.0%
+25050 PE: EOD_OPEN; entry 32.65, last 30.50, fixed fair 42.05, remaining gap +27.5%
+
+S4: 2 alerts
+25250 PE: STOP; entry 66.45, last 59.50, net estimate -10.49%
+25350 PE: TARGET; entry 96.85, last 113.70, net estimate +14.50%
+
+Silently followed skipped S1 setups: 0; targets missed 0; stops avoided 0.
+
+Kronos underlying forecasts: 5/11 correct direction; MAE 0.076 percentage points.
+
+Counter trades (opposite option, shadow): 0
+
+Learning: 12 resolved S1 samples. Warm-up; no learned filtering yet.
+Forward Brier score: 0.2548 (lower is better; uncalibrated small sample).
+Observed CE/normal_iv: 5/9 targets. Association, not proven cause.
+Observed CE/high_iv: 1/1 targets. Association, not proven cause.
+Observed PE/normal_iv: 1/2 targets. Association, not proven cause.
+forecast magnitude: winners mean 0.153, losses mean 0.128.
+IV/50: winners mean 0.378, losses mean 0.326.
+absolute Delta: winners mean 0.512, losses mean 0.516.
+OI change: winners mean 0.879, losses mean 0.777.
+spread x10: winners mean 0.020, losses mean 0.019.
+S2 rules and S3 model are never rewritten by the learner. Losses can recur.
+Kronos: Native pretrained Kronos-mini forecast successful; no base-model fine-tuning.
