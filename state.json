@@ -3437,7 +3437,9 @@
     },
     "2026-12-24": {
       "date": "2026-12-24",
-      "diagnostics": {},
+      "diagnostics": {
+        "Kronos": "Native pretrained Kronos-mini forecast successful; no base-model fine-tuning."
+      },
       "expiry": "2026-12-29",
       "previous_date": "2026-12-23",
       "previous_spot": 25526.0,
@@ -3463,7 +3465,18 @@
           "key": "NSE_FO|64038"
         }
       },
-      "opening_done": true
+      "opening_done": true,
+      "forecast_slot": "20261224091",
+      "forecasts": [
+        {
+          "at": "2026-12-24T09:35:52.719989+05:30",
+          "return_15m": 0.00033416696471388896,
+          "reference_close": 25443.4,
+          "reference_bar": "2026-12-24T09:30:00+05:30",
+          "target_bar": "2026-12-24T09:45:00+05:30",
+          "predicted_close": 25451.90234375
+        }
+      ]
     }
   },
   "trades": [
@@ -15967,9 +15980,9 @@
         },
         "spot": 25432.55
       },
-      "last": 50.15,
-      "last_seen": "2026-12-24T09:33:18.357076+05:30",
-      "checked_until": "2026-12-24T09:33:18.357076+05:30",
+      "last": 52.4,
+      "last_seen": "2026-12-24T09:38:24.553259+05:30",
+      "checked_until": "2026-12-24T09:37:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -15.398087121430676,
       "peer_iv": 9.600952625397102,
