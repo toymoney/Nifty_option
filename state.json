@@ -16106,9 +16106,9 @@
         },
         "spot": 25381.7
       },
-      "last": 99.25,
-      "last_seen": "2026-12-24T10:08:56.117423+05:30",
-      "checked_until": "2026-12-24T10:07:23.829796+05:30",
+      "last": 103.45,
+      "last_seen": "2026-12-24T10:14:01.643046+05:30",
+      "checked_until": "2026-12-24T10:12:00+05:30",
       "entry_minute_excluded": true,
       "forecast_return": -0.0006918241742116527,
       "s4_mode": "value_kronos",
