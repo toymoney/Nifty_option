@@ -15886,7 +15886,7 @@
       "target": 183.19,
       "stop": 143.37,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "TARGET",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|64038",
@@ -15914,12 +15914,17 @@
         },
         "spot": 25462.8
       },
-      "last": 163.8,
-      "last_seen": "2026-12-24T09:18:03.059855+05:30",
-      "checked_until": "2026-12-24T09:17:01.047490+05:30",
+      "last": 179.5,
+      "last_seen": "2026-12-24T09:21:00+05:30",
+      "checked_until": "2026-12-24T09:20:00+05:30",
       "entry_minute_excluded": true,
       "previous_close": 155.55,
-      "opening": 171.2
+      "opening": 171.2,
+      "closed": "2026-12-24T09:21:00+05:30",
+      "exit_price": 183.19,
+      "evidence": "completed_1m_candle",
+      "gross_pct": 14.99686126804769,
+      "net_estimated_pct": 14.49686126804769
     }
   ],
   "outbox": [
@@ -17896,6 +17901,11 @@
     {
       "id": "entry-6b172f2ba05d4a",
       "text": "S2\nBuy Nifty 25550 PE at 159.3, Target 183.19, SL 143.37",
+      "sent": true
+    },
+    {
+      "id": "exit-6b172f2ba05d4a",
+      "text": "S2 | NIFTY 25550 PE\nTARGET: \u20b9183.19\nEvidence: completed_1m_candle\nID 6b172f2ba05d4a | 09:21 IST",
       "sent": true
     }
   ],
