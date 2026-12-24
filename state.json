@@ -3434,6 +3434,18 @@
       ],
       "new_training_cases": 1,
       "reported": true
+    },
+    "2026-12-24": {
+      "date": "2026-12-24",
+      "diagnostics": {},
+      "expiry": "2026-12-29",
+      "previous_date": "2026-12-23",
+      "previous_spot": 25526.0,
+      "previous_atm": 25550,
+      "opening_contracts": {
+        "CE": "NSE_FO|64037",
+        "PE": "NSE_FO|64038"
+      }
     }
   },
   "trades": [
@@ -17808,6 +17820,11 @@
     {
       "id": "report-2026-12-23-1",
       "text": "25400 CE: TARGET\n\nLearning: 12 resolved S1 samples. Warm-up; no learned filtering yet.\nForward Brier score: 0.2548 (lower is better; uncalibrated small sample).\nObserved CE/normal_iv: 5/9 targets. Association, not proven cause.\nObserved CE/high_iv: 1/1 targets. Association, not proven cause.\nObserved PE/normal_iv: 1/2 targets. Association, not proven cause.\nforecast magnitude: winners mean 0.153, losses mean 0.128.\nIV/50: winners mean 0.378, losses mean 0.326.\nabsolute Delta: winners mean 0.512, losses mean 0.516.\nOI change: winners mean 0.879, losses mean 0.777.\nspread x10: winners mean 0.020, losses mean 0.019.\nS2 rules and S3 model are never rewritten by the learner. Losses can recur.\nKronos: Native pretrained Kronos-mini forecast successful; no base-model fine-tuning.\n",
+      "sent": true
+    },
+    {
+      "id": "online-2026-12-24",
+      "text": "Nifty research bot ONLINE | 2026-12-24\nExpiry 2026-12-29; previous-close ATM 25550.\nS1 Kronos + learning; S2 opening gap; S3 relative fair value.\nPaper alerts only. Daily report around 16:15 IST.",
       "sent": true
     }
   ],
