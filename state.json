@@ -3770,7 +3770,7 @@
       },
       "market_seen": true,
       "opening_done": true,
-      "forecast_slot": "20261229120",
+      "forecast_slot": "20261229121",
       "forecasts": [
         {
           "at": "2026-12-29T11:29:45.109096+05:30",
@@ -3795,6 +3795,14 @@
           "reference_bar": "2026-12-29T11:55:00+05:30",
           "target_bar": "2026-12-29T12:10:00+05:30",
           "predicted_close": 25266.86328125
+        },
+        {
+          "at": "2026-12-29T12:30:40.978020+05:30",
+          "return_15m": 0.00046497921138133336,
+          "reference_close": 25206.1,
+          "reference_bar": "2026-12-29T12:25:00+05:30",
+          "target_bar": "2026-12-29T12:40:00+05:30",
+          "predicted_close": 25217.8203125
         }
       ]
     }
@@ -19667,6 +19675,63 @@
       "closed": "2026-12-29T12:28:00+05:30",
       "exit_price": 34.01,
       "evidence": "completed_1m_candle"
+    },
+    {
+      "id": "a9f5f5cf0358a5",
+      "day": "2026-12-29",
+      "strategy": "S3",
+      "key": "NSE_FO|63792",
+      "strike": 25150.0,
+      "side": "CE",
+      "expiry": "2026-12-29",
+      "entry": 67.95,
+      "entered": "2026-12-29T12:31:41.527089+05:30",
+      "target": 57.76,
+      "stop": null,
+      "direction": "DOWN",
+      "status": "OPEN",
+      "shadow": false,
+      "features_snapshot": {
+        "key": "NSE_FO|63792",
+        "strike": 25150.0,
+        "side": "CE",
+        "expiry": "2026-12-29",
+        "market": {
+          "ltp": 67.95,
+          "volume": 37037130,
+          "oi": 4812145.0,
+          "close_price": 233.15,
+          "bid_price": 67.9,
+          "bid_qty": 390,
+          "ask_price": 68.05,
+          "ask_qty": 845,
+          "prev_oi": 536445.0
+        },
+        "greeks": {
+          "vega": 1.4319,
+          "theta": -98.3816,
+          "gamma": 0.0039,
+          "delta": 0.7636,
+          "iv": 17.03,
+          "pop": 44.41
+        },
+        "spot": 25194.2
+      },
+      "last": 77.15,
+      "last_seen": "2026-12-29T12:34:13.489333+05:30",
+      "checked_until": "2026-12-29T12:33:00+05:30",
+      "entry_minute_excluded": true,
+      "gap_pct": -17.639843735380925,
+      "peer_iv": 16.43008264461268,
+      "time_to_expiry_years": 0.0003392463505517504,
+      "greek_scenarios": {
+        "spot_up_1pct_approx": 316.1587153598,
+        "spot_down_1pct_approx": -68.6071070402,
+        "iv_up_1_percentage_point": 1.4319,
+        "provider_theta": -98.3816
+      },
+      "fair_model": "leave_one_out_peer_IV_Black_Scholes",
+      "severity": "15\u201325%"
     }
   ],
   "outbox": [
