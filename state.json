@@ -3885,7 +3885,7 @@
         }
       },
       "opening_done": true,
-      "forecast_slot": "20261230100",
+      "forecast_slot": "20261230101",
       "forecasts": [
         {
           "at": "2026-12-30T09:35:34.004924+05:30",
@@ -3902,6 +3902,14 @@
           "reference_bar": "2026-12-30T09:55:00+05:30",
           "target_bar": "2026-12-30T10:10:00+05:30",
           "predicted_close": 25478.07421875
+        },
+        {
+          "at": "2026-12-30T10:30:31.791555+05:30",
+          "return_15m": -0.0005587481484177204,
+          "reference_close": 25417.45,
+          "reference_bar": "2026-12-30T10:25:00+05:30",
+          "target_bar": "2026-12-30T10:40:00+05:30",
+          "predicted_close": 25403.248046875
         }
       ]
     }
@@ -20070,9 +20078,9 @@
         },
         "spot": 25453.15
       },
-      "last": 129.2,
-      "last_seen": "2026-12-30T10:25:24.246292+05:30",
-      "checked_until": "2026-12-30T10:24:00+05:30",
+      "last": 133.85,
+      "last_seen": "2026-12-30T10:30:31.791555+05:30",
+      "checked_until": "2026-12-30T10:28:00+05:30",
       "entry_minute_excluded": true,
       "parent_id": "d101feb8aa068a",
       "journal_role": "counter",
@@ -20179,9 +20187,9 @@
         },
         "spot": 25422.95
       },
-      "last": 51.3,
-      "last_seen": "2026-12-30T10:25:24.246292+05:30",
-      "checked_until": "2026-12-30T10:24:00+05:30",
+      "last": 53.6,
+      "last_seen": "2026-12-30T10:30:31.791555+05:30",
+      "checked_until": "2026-12-30T10:29:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 16.098417716058236,
       "peer_iv": 11.335583015163797,
@@ -20236,9 +20244,9 @@
         },
         "spot": 25422.95
       },
-      "last": 95.4,
-      "last_seen": "2026-12-30T10:25:24.246292+05:30",
-      "checked_until": "2026-12-30T10:24:00+05:30",
+      "last": 91.15,
+      "last_seen": "2026-12-30T10:30:31.791555+05:30",
+      "checked_until": "2026-12-30T10:29:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -15.32373203582211,
       "peer_iv": 11.529750017961089,
@@ -20251,6 +20259,59 @@
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
       "severity": "15\u201325%"
+    },
+    {
+      "id": "618bd3d19de605",
+      "day": "2026-12-30",
+      "strategy": "S4",
+      "key": "NSE_FO|44090",
+      "strike": 25450.0,
+      "side": "PE",
+      "expiry": "2027-01-05",
+      "entry": 133.85,
+      "entered": "2026-12-30T10:30:31.791555+05:30",
+      "target": 153.93,
+      "stop": 120.47,
+      "direction": "UP",
+      "status": "OPEN",
+      "shadow": false,
+      "features_snapshot": {
+        "key": "NSE_FO|44090",
+        "strike": 25450.0,
+        "side": "PE",
+        "expiry": "2027-01-05",
+        "market": {
+          "ltp": 133.85,
+          "volume": 48097595,
+          "oi": 5308290.0,
+          "close_price": 257.85,
+          "bid_price": 134.05,
+          "bid_qty": 260,
+          "ask_price": 134.35,
+          "ask_qty": 390,
+          "prev_oi": 822510.0
+        },
+        "greeks": {
+          "vega": 13.24,
+          "theta": -11.089,
+          "gamma": 0.0012,
+          "delta": -0.4893,
+          "iv": 10.4,
+          "pop": 34.33
+        },
+        "spot": 25410.15
+      },
+      "last": 133.85,
+      "last_seen": "2026-12-30T10:30:31.791555+05:30",
+      "checked_until": "2026-12-30T10:30:31.791555+05:30",
+      "entry_minute_excluded": true,
+      "forecast_return": -0.0005587481484177204,
+      "s4_mode": "value_kronos",
+      "s4_score": 1.1136,
+      "gap_pct": 9.11,
+      "peer_iv": 10.4,
+      "oi_change_pct": 545.38,
+      "fair_value": 147.27
     }
   ],
   "outbox": [
@@ -22547,6 +22608,11 @@
     {
       "id": "entry-29df85262ac332",
       "text": "S3\nBuy Nifty 25200 PE at 48.7, Target 58.04, SL 43.83",
+      "sent": true
+    },
+    {
+      "id": "entry-618bd3d19de605",
+      "text": "S4\nBuy Nifty 25450 PE at 133.85, Target 153.93, SL 120.47",
       "sent": true
     }
   ],
