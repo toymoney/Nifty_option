@@ -3885,7 +3885,7 @@
         }
       },
       "opening_done": true,
-      "forecast_slot": "20261230101",
+      "forecast_slot": "20261230110",
       "forecasts": [
         {
           "at": "2026-12-30T09:35:34.004924+05:30",
@@ -3910,6 +3910,14 @@
           "reference_bar": "2026-12-30T10:25:00+05:30",
           "target_bar": "2026-12-30T10:40:00+05:30",
           "predicted_close": 25403.248046875
+        },
+        {
+          "at": "2026-12-30T11:00:39.148352+05:30",
+          "return_15m": 0.00026810446536207344,
+          "reference_close": 25342.85,
+          "reference_bar": "2026-12-30T10:55:00+05:30",
+          "target_bar": "2026-12-30T11:10:00+05:30",
+          "predicted_close": 25349.64453125
         }
       ]
     }
@@ -20402,7 +20410,7 @@
       "target": 149.67,
       "stop": 117.14,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "TARGET",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|44085",
@@ -20430,9 +20438,9 @@
         },
         "spot": 25369.05
       },
-      "last": 140.15,
-      "last_seen": "2026-12-30T10:56:03.820485+05:30",
-      "checked_until": "2026-12-30T10:54:00+05:30",
+      "last": 154.1,
+      "last_seen": "2026-12-30T10:57:00+05:30",
+      "checked_until": "2026-12-30T10:56:00+05:30",
       "entry_minute_excluded": true,
       "forecast_return": -0.0005587481484177204,
       "s4_mode": "value_kronos",
@@ -20440,7 +20448,12 @@
       "gap_pct": 9.59,
       "peer_iv": 10.52,
       "oi_change_pct": 347.17,
-      "fair_value": 143.96
+      "fair_value": 143.96,
+      "closed": "2026-12-30T10:57:00+05:30",
+      "exit_price": 149.67,
+      "evidence": "completed_1m_candle",
+      "gross_pct": 14.998079139454457,
+      "net_estimated_pct": 14.498079139454457
     }
   ],
   "outbox": [
@@ -22757,6 +22770,11 @@
     {
       "id": "entry-58b78c61c09301",
       "text": "S4\nBuy Nifty 25400 PE at 130.15, Target 149.67, SL 117.14",
+      "sent": true
+    },
+    {
+      "id": "exit-58b78c61c09301",
+      "text": "S4 | NIFTY 25400 PE\nTARGET: \u20b9149.67\nEvidence: completed_1m_candle\nID 58b78c61c09301 | 10:57 IST",
       "sent": true
     }
   ],
