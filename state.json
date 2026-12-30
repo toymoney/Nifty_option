@@ -20454,6 +20454,120 @@
       "evidence": "completed_1m_candle",
       "gross_pct": 14.998079139454457,
       "net_estimated_pct": 14.498079139454457
+    },
+    {
+      "id": "fca71f6d3032cd",
+      "day": "2026-12-30",
+      "strategy": "S3",
+      "key": "NSE_FO|44086",
+      "strike": 25450.0,
+      "side": "CE",
+      "expiry": "2027-01-05",
+      "entry": 112.2,
+      "entered": "2026-12-30T11:07:45.406505+05:30",
+      "target": 97.22,
+      "stop": null,
+      "direction": "DOWN",
+      "status": "OPEN",
+      "shadow": false,
+      "features_snapshot": {
+        "key": "NSE_FO|44086",
+        "strike": 25450.0,
+        "side": "CE",
+        "expiry": "2027-01-05",
+        "market": {
+          "ltp": 112.2,
+          "volume": 57782725,
+          "oi": 5180565.0,
+          "close_price": 87.35,
+          "bid_price": 112.2,
+          "bid_qty": 390,
+          "ask_price": 112.45,
+          "ask_qty": 780,
+          "prev_oi": 2581540.0
+        },
+        "greeks": {
+          "vega": 12.839,
+          "theta": -12.1129,
+          "gamma": 0.001,
+          "delta": 0.4111,
+          "iv": 11.67,
+          "pop": 29.72
+        },
+        "spot": 25300.0
+      },
+      "last": 101.75,
+      "last_seen": "2026-12-30T11:11:18.975161+05:30",
+      "checked_until": "2026-12-30T11:10:00+05:30",
+      "entry_minute_excluded": true,
+      "gap_pct": -15.413612285994272,
+      "peer_iv": 11.640433499047209,
+      "time_to_expiry_years": 0.01693729685105911,
+      "greek_scenarios": {
+        "spot_up_1pct_approx": 136.0128,
+        "spot_down_1pct_approx": -72.00380000000001,
+        "iv_up_1_percentage_point": 12.839,
+        "provider_theta": -12.1129
+      },
+      "fair_model": "leave_one_out_peer_IV_Black_Scholes",
+      "severity": "15\u201325%"
+    },
+    {
+      "id": "23b8ea39fd12b6",
+      "day": "2026-12-30",
+      "strategy": "S3",
+      "key": "NSE_FO|44091",
+      "strike": 25500.0,
+      "side": "CE",
+      "expiry": "2027-01-05",
+      "entry": 91.75,
+      "entered": "2026-12-30T11:07:45.406505+05:30",
+      "target": 79.23,
+      "stop": null,
+      "direction": "DOWN",
+      "status": "OPEN",
+      "shadow": false,
+      "features_snapshot": {
+        "key": "NSE_FO|44091",
+        "strike": 25500.0,
+        "side": "CE",
+        "expiry": "2027-01-05",
+        "market": {
+          "ltp": 91.75,
+          "volume": 86505965,
+          "oi": 11244025.0,
+          "close_price": 72.15,
+          "bid_price": 92.15,
+          "bid_qty": 1755,
+          "ask_price": 92.35,
+          "ask_qty": 65,
+          "prev_oi": 6183190.0
+        },
+        "greeks": {
+          "vega": 12.3516,
+          "theta": -11.5386,
+          "gamma": 0.001,
+          "delta": 0.3603,
+          "iv": 11.55,
+          "pop": 26.95
+        },
+        "spot": 25300.0
+      },
+      "last": 83.15,
+      "last_seen": "2026-12-30T11:11:18.975161+05:30",
+      "checked_until": "2026-12-30T11:10:00+05:30",
+      "entry_minute_excluded": true,
+      "gap_pct": -15.795711618032476,
+      "peer_iv": 11.561857903645516,
+      "time_to_expiry_years": 0.01693729685105911,
+      "greek_scenarios": {
+        "spot_up_1pct_approx": 123.16040000000001,
+        "spot_down_1pct_approx": -59.1514,
+        "iv_up_1_percentage_point": 12.3516,
+        "provider_theta": -11.5386
+      },
+      "fair_model": "leave_one_out_peer_IV_Black_Scholes",
+      "severity": "15\u201325%"
     }
   ],
   "outbox": [
