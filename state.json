@@ -19989,9 +19989,9 @@
         },
         "spot": 25453.15
       },
-      "last": 179.05,
-      "last_seen": "2026-12-30T10:10:04.438901+05:30",
-      "checked_until": "2026-12-30T10:09:00+05:30",
+      "last": 175.2,
+      "last_seen": "2026-12-30T10:15:11.344788+05:30",
+      "checked_until": "2026-12-30T10:14:00+05:30",
       "entry_minute_excluded": true,
       "x": [
         1.0,
@@ -20065,13 +20065,70 @@
         },
         "spot": 25453.15
       },
-      "last": 122.1,
-      "last_seen": "2026-12-30T10:10:04.438901+05:30",
-      "checked_until": "2026-12-30T10:08:00+05:30",
+      "last": 124.45,
+      "last_seen": "2026-12-30T10:15:11.344788+05:30",
+      "checked_until": "2026-12-30T10:14:00+05:30",
       "entry_minute_excluded": true,
       "parent_id": "d101feb8aa068a",
       "journal_role": "counter",
       "counter_definition": "Buy opposite CE/PE at same strike and time; shadow only"
+    },
+    {
+      "id": "24e8160bdbce42",
+      "day": "2026-12-30",
+      "strategy": "S3",
+      "key": "NSE_FO|44117",
+      "strike": 25650.0,
+      "side": "CE",
+      "expiry": "2027-01-05",
+      "entry": 90.15,
+      "entered": "2026-12-30T10:12:07.521395+05:30",
+      "target": 77.7,
+      "stop": null,
+      "direction": "DOWN",
+      "status": "OPEN",
+      "shadow": false,
+      "features_snapshot": {
+        "key": "NSE_FO|44117",
+        "strike": 25650.0,
+        "side": "CE",
+        "expiry": "2027-01-05",
+        "market": {
+          "ltp": 90.15,
+          "volume": 19564480,
+          "oi": 2218970.0,
+          "close_price": 37.85,
+          "bid_price": 90.15,
+          "bid_qty": 520,
+          "ask_price": 90.4,
+          "ask_qty": 1235,
+          "prev_oi": 1057095.0
+        },
+        "greeks": {
+          "vega": 12.3871,
+          "theta": -11.3479,
+          "gamma": 0.001,
+          "delta": 0.3543,
+          "iv": 11.4,
+          "pop": 26.61
+        },
+        "spot": 25447.65
+      },
+      "last": 81.25,
+      "last_seen": "2026-12-30T10:15:11.344788+05:30",
+      "checked_until": "2026-12-30T10:14:00+05:30",
+      "entry_minute_excluded": true,
+      "gap_pct": -16.025024149819533,
+      "peer_iv": 11.38571187543472,
+      "time_to_expiry_years": 0.01704314049356291,
+      "greek_scenarios": {
+        "spot_up_1pct_approx": 122.540168476125,
+        "spot_down_1pct_approx": -57.781879423875,
+        "iv_up_1_percentage_point": 12.3871,
+        "provider_theta": -11.3479
+      },
+      "fair_model": "leave_one_out_peer_IV_Black_Scholes",
+      "severity": "15\u201325%"
     }
   ],
   "outbox": [
