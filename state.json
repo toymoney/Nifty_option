@@ -20312,9 +20312,9 @@
         },
         "spot": 25410.15
       },
-      "last": 140.1,
-      "last_seen": "2026-12-30T10:35:39.534531+05:30",
-      "checked_until": "2026-12-30T10:34:00+05:30",
+      "last": 143.0,
+      "last_seen": "2026-12-30T10:40:44.458370+05:30",
+      "checked_until": "2026-12-30T10:39:00+05:30",
       "entry_minute_excluded": true,
       "forecast_return": -0.0005587481484177204,
       "s4_mode": "value_kronos",
