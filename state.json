@@ -20050,7 +20050,7 @@
       "target": 137.6,
       "stop": 107.69,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "TARGET",
       "shadow": true,
       "features_snapshot": {
         "key": "NSE_FO|44090",
@@ -20078,13 +20078,18 @@
         },
         "spot": 25453.15
       },
-      "last": 133.85,
-      "last_seen": "2026-12-30T10:30:31.791555+05:30",
-      "checked_until": "2026-12-30T10:28:00+05:30",
+      "last": 142.3,
+      "last_seen": "2026-12-30T10:32:00+05:30",
+      "checked_until": "2026-12-30T10:31:00+05:30",
       "entry_minute_excluded": true,
       "parent_id": "d101feb8aa068a",
       "journal_role": "counter",
-      "counter_definition": "Buy opposite CE/PE at same strike and time; shadow only"
+      "counter_definition": "Buy opposite CE/PE at same strike and time; shadow only",
+      "closed": "2026-12-30T10:32:00+05:30",
+      "exit_price": 137.6,
+      "evidence": "completed_1m_candle",
+      "gross_pct": 15.002089427496855,
+      "net_estimated_pct": 14.502089427496855
     },
     {
       "id": "24e8160bdbce42",
@@ -20159,7 +20164,7 @@
       "target": 58.04,
       "stop": null,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "VALUE_REACHED",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|44005",
@@ -20187,9 +20192,9 @@
         },
         "spot": 25422.95
       },
-      "last": 53.6,
-      "last_seen": "2026-12-30T10:30:31.791555+05:30",
-      "checked_until": "2026-12-30T10:29:00+05:30",
+      "last": 57.75,
+      "last_seen": "2026-12-30T10:32:00+05:30",
+      "checked_until": "2026-12-30T10:31:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 16.098417716058236,
       "peer_iv": 11.335583015163797,
@@ -20201,7 +20206,10 @@
         "provider_theta": -8.9916
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
-      "severity": "15\u201325%"
+      "severity": "15\u201325%",
+      "closed": "2026-12-30T10:32:00+05:30",
+      "exit_price": 58.04,
+      "evidence": "completed_1m_candle"
     },
     {
       "id": "758c52e3640817",
@@ -20216,7 +20224,7 @@
       "target": 87.45,
       "stop": null,
       "direction": "DOWN",
-      "status": "OPEN",
+      "status": "VALUE_REACHED",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|44109",
@@ -20244,9 +20252,9 @@
         },
         "spot": 25422.95
       },
-      "last": 91.15,
-      "last_seen": "2026-12-30T10:30:31.791555+05:30",
-      "checked_until": "2026-12-30T10:29:00+05:30",
+      "last": 85.2,
+      "last_seen": "2026-12-30T10:32:00+05:30",
+      "checked_until": "2026-12-30T10:31:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -15.32373203582211,
       "peer_iv": 11.529750017961089,
@@ -20258,7 +20266,10 @@
         "provider_theta": -11.6581
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
-      "severity": "15\u201325%"
+      "severity": "15\u201325%",
+      "closed": "2026-12-30T10:32:00+05:30",
+      "exit_price": 87.45,
+      "evidence": "completed_1m_candle"
     },
     {
       "id": "618bd3d19de605",
@@ -20301,9 +20312,9 @@
         },
         "spot": 25410.15
       },
-      "last": 133.85,
-      "last_seen": "2026-12-30T10:30:31.791555+05:30",
-      "checked_until": "2026-12-30T10:30:31.791555+05:30",
+      "last": 140.1,
+      "last_seen": "2026-12-30T10:35:39.534531+05:30",
+      "checked_until": "2026-12-30T10:34:00+05:30",
       "entry_minute_excluded": true,
       "forecast_return": -0.0005587481484177204,
       "s4_mode": "value_kronos",
@@ -22613,6 +22624,11 @@
     {
       "id": "entry-618bd3d19de605",
       "text": "S4\nBuy Nifty 25450 PE at 133.85, Target 153.93, SL 120.47",
+      "sent": true
+    },
+    {
+      "id": "exit-29df85262ac332",
+      "text": "S3 | NIFTY 25200 PE\nVALUE_REACHED: \u20b958.04\nEvidence: completed_1m_candle\nID 29df85262ac332 | 10:32 IST",
       "sent": true
     }
   ],
