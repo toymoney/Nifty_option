@@ -19887,7 +19887,7 @@
       "target": 311.53,
       "stop": 243.81,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "TARGET",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|44006",
@@ -19915,12 +19915,17 @@
         },
         "spot": 25393.55
       },
-      "last": 287.5,
-      "last_seen": "2026-12-30T09:19:18.136348+05:30",
-      "checked_until": "2026-12-30T09:17:15.112606+05:30",
+      "last": 314.0,
+      "last_seen": "2026-12-30T09:21:00+05:30",
+      "checked_until": "2026-12-30T09:20:00+05:30",
       "entry_minute_excluded": true,
       "previous_close": 175.55,
-      "opening": 210.65
+      "opening": 210.65,
+      "closed": "2026-12-30T09:21:00+05:30",
+      "exit_price": 311.53,
+      "evidence": "completed_1m_candle",
+      "gross_pct": 14.998154300479882,
+      "net_estimated_pct": 14.498154300479882
     }
   ],
   "outbox": [
@@ -22197,6 +22202,11 @@
     {
       "id": "entry-b2f3ee0c44dbd5",
       "text": "S2\nBuy Nifty 25250 CE at 270.9, Target 311.53, SL 243.81",
+      "sent": true
+    },
+    {
+      "id": "exit-b2f3ee0c44dbd5",
+      "text": "S2 | NIFTY 25250 CE\nTARGET: \u20b9311.53\nEvidence: completed_1m_candle\nID b2f3ee0c44dbd5 | 09:21 IST",
       "sent": true
     }
   ],
