@@ -20342,7 +20342,7 @@
       "target": 89.04,
       "stop": null,
       "direction": "DOWN",
-      "status": "OPEN",
+      "status": "VALUE_REACHED",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|44105",
@@ -20370,9 +20370,9 @@
         },
         "spot": 25375.2
       },
-      "last": 90.9,
-      "last_seen": "2026-12-30T10:50:57.814862+05:30",
-      "checked_until": "2026-12-30T10:49:00+05:30",
+      "last": 88.4,
+      "last_seen": "2026-12-30T10:53:00+05:30",
+      "checked_until": "2026-12-30T10:52:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -15.675488179880832,
       "peer_iv": 11.633725550315045,
@@ -20384,7 +20384,10 @@
         "provider_theta": -11.8702
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
-      "severity": "15\u201325%"
+      "severity": "15\u201325%",
+      "closed": "2026-12-30T10:53:00+05:30",
+      "exit_price": 89.04,
+      "evidence": "completed_1m_candle"
     },
     {
       "id": "58b78c61c09301",
@@ -20427,9 +20430,9 @@
         },
         "spot": 25369.05
       },
-      "last": 139.25,
-      "last_seen": "2026-12-30T10:50:57.814862+05:30",
-      "checked_until": "2026-12-30T10:49:00+05:30",
+      "last": 140.15,
+      "last_seen": "2026-12-30T10:56:03.820485+05:30",
+      "checked_until": "2026-12-30T10:54:00+05:30",
       "entry_minute_excluded": true,
       "forecast_return": -0.0005587481484177204,
       "s4_mode": "value_kronos",
