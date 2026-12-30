@@ -19989,9 +19989,9 @@
         },
         "spot": 25453.15
       },
-      "last": 177.35,
-      "last_seen": "2026-12-30T10:04:58.918943+05:30",
-      "checked_until": "2026-12-30T10:03:00+05:30",
+      "last": 179.05,
+      "last_seen": "2026-12-30T10:10:04.438901+05:30",
+      "checked_until": "2026-12-30T10:09:00+05:30",
       "entry_minute_excluded": true,
       "x": [
         1.0,
@@ -20065,9 +20065,9 @@
         },
         "spot": 25453.15
       },
-      "last": 124.85,
-      "last_seen": "2026-12-30T10:04:58.918943+05:30",
-      "checked_until": "2026-12-30T10:03:00+05:30",
+      "last": 122.1,
+      "last_seen": "2026-12-30T10:10:04.438901+05:30",
+      "checked_until": "2026-12-30T10:08:00+05:30",
       "entry_minute_excluded": true,
       "parent_id": "d101feb8aa068a",
       "journal_role": "counter",
