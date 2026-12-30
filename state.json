@@ -20468,7 +20468,7 @@
       "target": 97.22,
       "stop": null,
       "direction": "DOWN",
-      "status": "OPEN",
+      "status": "VALUE_REACHED",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|44086",
@@ -20496,9 +20496,9 @@
         },
         "spot": 25300.0
       },
-      "last": 101.75,
-      "last_seen": "2026-12-30T11:11:18.975161+05:30",
-      "checked_until": "2026-12-30T11:10:00+05:30",
+      "last": 97.15,
+      "last_seen": "2026-12-30T11:14:53.205405+05:30",
+      "checked_until": "2026-12-30T11:13:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -15.413612285994272,
       "peer_iv": 11.640433499047209,
@@ -20510,7 +20510,10 @@
         "provider_theta": -12.1129
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
-      "severity": "15\u201325%"
+      "severity": "15\u201325%",
+      "closed": "2026-12-30T11:14:53.205405+05:30",
+      "exit_price": 97.15,
+      "evidence": "polled_LTP valuation touch"
     },
     {
       "id": "23b8ea39fd12b6",
@@ -20525,7 +20528,7 @@
       "target": 79.23,
       "stop": null,
       "direction": "DOWN",
-      "status": "OPEN",
+      "status": "VALUE_REACHED",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|44091",
@@ -20553,9 +20556,9 @@
         },
         "spot": 25300.0
       },
-      "last": 83.15,
-      "last_seen": "2026-12-30T11:11:18.975161+05:30",
-      "checked_until": "2026-12-30T11:10:00+05:30",
+      "last": 78.85,
+      "last_seen": "2026-12-30T11:15:00+05:30",
+      "checked_until": "2026-12-30T11:14:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": -15.795711618032476,
       "peer_iv": 11.561857903645516,
@@ -20567,7 +20570,10 @@
         "provider_theta": -11.5386
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
-      "severity": "15\u201325%"
+      "severity": "15\u201325%",
+      "closed": "2026-12-30T11:15:00+05:30",
+      "exit_price": 79.23,
+      "evidence": "completed_1m_candle"
     }
   ],
   "outbox": [
