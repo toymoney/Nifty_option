@@ -3989,6 +3989,18 @@
       ],
       "new_training_cases": 1,
       "reported": true
+    },
+    "2026-12-31": {
+      "date": "2026-12-31",
+      "diagnostics": {},
+      "expiry": "2027-01-05",
+      "previous_date": "2026-12-30",
+      "previous_spot": 25078.65,
+      "previous_atm": 25100,
+      "opening_contracts": {
+        "CE": "NSE_FO|43995",
+        "PE": "NSE_FO|43999"
+      }
     }
   },
   "trades": [
@@ -22969,6 +22981,11 @@
     {
       "id": "report-2026-12-30-0",
       "text": "MY DAILY LEARNING REVIEW | 2026-12-30\nRecorded market session: 28\n\nWHAT I DID WELL\n- S2: 25250 CE reached the target.\n- S3: 25650 CE reached its model value.\n- S3: 25200 PE reached its model value.\n- S3: 25600 CE reached its model value.\n\nWHAT WENT WRONG\n- S1: 25450 CE hit its stop. I saved the entry conditions to compare with future results.\n\nWHAT THE RECORD IS TEACHING ME\n- Encouraging: options with IV of 25% or more: 1 targets and 0 stops across 1 sessions. Average paper result after assumed costs: +14.5% of entry premium. An observation only; not enough comparative evidence for a new rule.\n- I updated my small scoring model from 1 newly resolved alert(s). Kronos was not changed.\n\nWHAT I WILL TRY TOMORROW\n- Keep the entry rules while I collect more evidence. No extra filter is justified yet.\n- I will keep reviewing the opening and value-watch results. Their original rules stay fixed.\n\nMY 15\u201330 SESSION RECORD\n- 0 trial(s) recorded. Every keep/pause decision and daily plan is saved.\n- Next checkpoint: session 30. Calendar days without observed market data do not count.\nThese are observed patterns, not proven reasons. No forced new rule after a single win or loss.\n\nDETAILED RESULTS\nNIFTY PAPER REPORT | 2026-12-30 | 16:30 IST\nValues/returns are research estimates, not executed trades.\n\nS1: 1 alerts\n25450 CE: STOP; entry 185.30, last 166.60, net estimate -10.50%\n\nS2: 1 alerts\n25250 CE: TARGET; entry 270.90, last 314.00, net estimate +14.50%\n\nS3: 6 alerts\n25650 CE: VALUE_REACHED; entry 90.15, last 77.40, fixed fair 77.70, remaining gap +0.4%\n25200 PE: VALUE_REACHED; entry 48.70, last 57.75, fixed fair 58.04, remaining gap +0.5%\n25600 CE: VALUE_REACHED; entry 100.85, last 85.20, fixed fair 87.45, remaining gap +2.6%\n25550 CE: VALUE_REACHED; entry 103.00, last 88.40, fixed fair 89.04, remaining gap +0.7%\n25450 CE: VALUE_REACHED; entry 112.20, last 97.15, fixed fair 97.22, remaining gap +0.1%\n25500 CE: VALUE_REACHED; entry 91.75, last 78.85, fixed fair 79.23, remaining gap +0.5%\n\nS4: 2 alerts\n25450 PE: TARGET; entry 133.85, last 155.15, net estimate +14.50%\n25400 PE: TARGET; entry 130.15, last 154.10, net estimate +14.50%\n\nSilently followed skipped S1 setups: 0; targets missed 0; stops avoided 0.\n\nKronos underlying forecasts: 3/9 correct direction; MAE 0.152 percentage points.\n\nCounter trades (opposite option, shadow): 1\n25450 PE: TARGET\n\nLearning: 13 resolved S1 samples. Warm-up; no learned filtering yet.\nForward Brier score: 0.2555 (lower is better; uncalibrated small sample).\nObserved CE/normal_iv: 5/10 targets. Association, not proven cause.\nObserved CE/high_iv: 1/1 targets. Association, not proven cause.\nObserved PE/normal_iv: 1/2 targets. Association, not proven cause.\nforecast magnitude: winners mean 0.153, losses mean 0.127.\nIV/50: winners mean 0.378, losses mean 0.313.\nabsolute Delta: winners mean 0.512, losses mean 0.520.\nOI change: winners mean 0.879, losses mean 0.732.\nspread x10: winners mean 0.020, losses mean 0.020.\nS2 rules and S3 model are never rewritten by the learner. Losses can recur.\nKronos: Native pretrained Kronos-mini forecast successful; no base-model fine-tuning.\n",
+      "sent": true
+    },
+    {
+      "id": "online-2026-12-31",
+      "text": "Nifty research bot ONLINE | 2026-12-31\nExpiry 2027-01-05; previous-close ATM 25100.\nS1 Kronos + learning; S2 opening gap; S3 relative fair value.\nPaper alerts only. Daily report around 16:15 IST.",
       "sent": true
     }
   ],
