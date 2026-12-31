@@ -4021,7 +4021,7 @@
         }
       },
       "opening_done": true,
-      "forecast_slot": "20261231120",
+      "forecast_slot": "20261231121",
       "forecasts": [
         {
           "at": "2026-12-31T09:35:32.545449+05:30",
@@ -4070,6 +4070,14 @@
           "reference_bar": "2026-12-31T11:55:00+05:30",
           "target_bar": "2026-12-31T12:10:00+05:30",
           "predicted_close": 25045.765625
+        },
+        {
+          "at": "2026-12-31T12:46:43.586692+05:30",
+          "return_15m": 5.1527812074292356e-05,
+          "reference_close": 25107.8,
+          "reference_bar": "2026-12-31T12:40:00+05:30",
+          "target_bar": "2026-12-31T12:55:00+05:30",
+          "predicted_close": 25109.09375
         }
       ]
     }
@@ -20793,7 +20801,7 @@
       "target": 144.61,
       "stop": 113.17,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "STOP",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|43999",
@@ -20821,9 +20829,9 @@
         },
         "spot": 25092.65
       },
-      "last": 125.7,
-      "last_seen": "2026-12-31T12:43:08.420260+05:30",
-      "checked_until": "2026-12-31T12:41:00+05:30",
+      "last": 110.85,
+      "last_seen": "2026-12-31T12:45:00+05:30",
+      "checked_until": "2026-12-31T12:44:00+05:30",
       "entry_minute_excluded": true,
       "x": [
         1.0,
@@ -20854,7 +20862,12 @@
       "journal_changed": false,
       "journal_reason": "usual setup rules",
       "base_allowed": true,
-      "journal_role": "main"
+      "journal_role": "main",
+      "closed": "2026-12-31T12:45:00+05:30",
+      "exit_price": 113.17,
+      "evidence": "completed_1m_candle",
+      "gross_pct": -10.003976143141147,
+      "net_estimated_pct": -10.503976143141147
     },
     {
       "id": "49fc267257e53f",
@@ -23255,6 +23268,11 @@
     {
       "id": "entry-3a863e9fdf2a13",
       "text": "S1\nBuy Nifty 25100 PE at 125.75, Target 144.61, SL 113.17",
+      "sent": true
+    },
+    {
+      "id": "exit-3a863e9fdf2a13",
+      "text": "S1 | NIFTY 25100 PE\nSTOP: \u20b9113.17\nEvidence: completed_1m_candle\nID 3a863e9fdf2a13 | 12:45 IST",
       "sent": true
     }
   ],
