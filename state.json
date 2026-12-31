@@ -21072,7 +21072,7 @@
       "target": 179.63,
       "stop": 140.58,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "STOP",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|44002",
@@ -21100,9 +21100,9 @@
         },
         "spot": 25180.8
       },
-      "last": 135.25,
-      "last_seen": "2026-12-31T13:34:01.791555+05:30",
-      "checked_until": "2026-12-31T13:32:00+05:30",
+      "last": 133.65,
+      "last_seen": "2026-12-31T13:34:00+05:30",
+      "checked_until": "2026-12-31T13:33:00+05:30",
       "entry_minute_excluded": true,
       "x": [
         1.0,
@@ -21133,7 +21133,12 @@
       "journal_changed": false,
       "journal_reason": "usual setup rules",
       "base_allowed": true,
-      "journal_role": "main"
+      "journal_role": "main",
+      "closed": "2026-12-31T13:34:00+05:30",
+      "exit_price": 140.58,
+      "evidence": "completed_1m_candle",
+      "gross_pct": -9.999999999999986,
+      "net_estimated_pct": -10.499999999999986
     },
     {
       "id": "b1e08b92057261",
@@ -23564,6 +23569,11 @@
     {
       "id": "entry-83c6e73d74b82b",
       "text": "S1\nBuy Nifty 25200 CE at 156.2, Target 179.63, SL 140.58",
+      "sent": true
+    },
+    {
+      "id": "exit-83c6e73d74b82b",
+      "text": "S1 | NIFTY 25200 CE\nSTOP: \u20b9140.58\nEvidence: completed_1m_candle\nID 83c6e73d74b82b | 13:34 IST",
       "sent": true
     }
   ],
