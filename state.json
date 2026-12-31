@@ -20944,7 +20944,7 @@
       "target": 48.32,
       "stop": null,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "VALUE_REACHED",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|43990",
@@ -20972,9 +20972,9 @@
         },
         "spot": 25215.4
       },
-      "last": 39.85,
-      "last_seen": "2026-12-31T13:23:48.327915+05:30",
-      "checked_until": "2026-12-31T13:22:00+05:30",
+      "last": 49.4,
+      "last_seen": "2026-12-31T13:27:54.300981+05:30",
+      "checked_until": "2026-12-31T13:26:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 16.19115878586591,
       "peer_iv": 11.287466492172053,
@@ -20986,7 +20986,10 @@
         "provider_theta": -9.5604
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
-      "severity": "15\u201325%"
+      "severity": "15\u201325%",
+      "closed": "2026-12-31T13:27:54.300981+05:30",
+      "exit_price": 49.4,
+      "evidence": "polled_LTP valuation touch"
     },
     {
       "id": "fd13ce8149df63",
@@ -21001,7 +21004,7 @@
       "target": 59.39,
       "stop": null,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "VALUE_REACHED",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|43994",
@@ -21029,9 +21032,9 @@
         },
         "spot": 25215.4
       },
-      "last": 49.3,
-      "last_seen": "2026-12-31T13:23:48.327915+05:30",
-      "checked_until": "2026-12-31T13:22:00+05:30",
+      "last": 59.55,
+      "last_seen": "2026-12-31T13:27:00+05:30",
+      "checked_until": "2026-12-31T13:26:00+05:30",
       "entry_minute_excluded": true,
       "gap_pct": 15.468854119183156,
       "peer_iv": 11.046858404061824,
@@ -21043,7 +21046,10 @@
         "provider_theta": -10.3551
       },
       "fair_model": "leave_one_out_peer_IV_Black_Scholes",
-      "severity": "15\u201325%"
+      "severity": "15\u201325%",
+      "closed": "2026-12-31T13:27:00+05:30",
+      "exit_price": 59.39,
+      "evidence": "completed_1m_candle"
     }
   ],
   "outbox": [
@@ -23405,6 +23411,16 @@
     {
       "id": "entry-fd13ce8149df63",
       "text": "S3\nBuy Nifty 25050 PE at 50.2, Target 59.39, SL 45.18",
+      "sent": true
+    },
+    {
+      "id": "exit-fd13ce8149df63",
+      "text": "S3 | NIFTY 25050 PE\nVALUE_REACHED: \u20b959.39\nEvidence: completed_1m_candle\nID fd13ce8149df63 | 13:27 IST",
+      "sent": true
+    },
+    {
+      "id": "exit-5d43bf17d9f345",
+      "text": "S3 | NIFTY 25000 PE\nVALUE_REACHED: \u20b949.40\nEvidence: polled_LTP valuation touch\nID 5d43bf17d9f345 | 13:27 IST",
       "sent": true
     }
   ],
