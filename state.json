@@ -4000,7 +4000,25 @@
       "opening_contracts": {
         "CE": "NSE_FO|43995",
         "PE": "NSE_FO|43999"
-      }
+      },
+      "market_seen": true,
+      "opening_checked": [
+        "CE",
+        "PE"
+      ],
+      "opening_reference": {
+        "CE": {
+          "close": 174.95,
+          "open": 168.0,
+          "key": "NSE_FO|43995"
+        },
+        "PE": {
+          "close": 130.2,
+          "open": 152.8,
+          "key": "NSE_FO|43999"
+        }
+      },
+      "opening_done": true
     }
   },
   "trades": [
@@ -20655,6 +20673,59 @@
       "closed": "2026-12-30T11:15:00+05:30",
       "exit_price": 79.23,
       "evidence": "completed_1m_candle"
+    },
+    {
+      "id": "59e6055febe047",
+      "day": "2026-12-31",
+      "strategy": "S2",
+      "key": "NSE_FO|43999",
+      "strike": 25100.0,
+      "side": "PE",
+      "expiry": "2027-01-05",
+      "entry": 133.15,
+      "entered": "2026-12-31T09:17:16.943213+05:30",
+      "target": 153.12,
+      "stop": 119.84,
+      "direction": "UP",
+      "status": "TARGET",
+      "shadow": false,
+      "features_snapshot": {
+        "key": "NSE_FO|43999",
+        "strike": 25100.0,
+        "side": "PE",
+        "expiry": "2027-01-05",
+        "market": {
+          "ltp": 133.15,
+          "volume": 5629715,
+          "oi": 5749445.0,
+          "close_price": 130.2,
+          "bid_price": 133.25,
+          "bid_qty": 195,
+          "ask_price": 133.45,
+          "ask_qty": 130,
+          "prev_oi": 4344665.0
+        },
+        "greeks": {
+          "vega": 11.9644,
+          "theta": -14.1115,
+          "gamma": 0.0011,
+          "delta": -0.4559,
+          "iv": 12.41,
+          "pop": 32.77
+        },
+        "spot": 25098.8
+      },
+      "last": 155.4,
+      "last_seen": "2026-12-31T09:20:00+05:30",
+      "checked_until": "2026-12-31T09:19:00+05:30",
+      "entry_minute_excluded": true,
+      "previous_close": 130.2,
+      "opening": 152.8,
+      "closed": "2026-12-31T09:20:00+05:30",
+      "exit_price": 153.12,
+      "evidence": "completed_1m_candle",
+      "gross_pct": 14.998122418325188,
+      "net_estimated_pct": 14.498122418325188
     }
   ],
   "outbox": [
@@ -22986,6 +23057,16 @@
     {
       "id": "online-2026-12-31",
       "text": "Nifty research bot ONLINE | 2026-12-31\nExpiry 2027-01-05; previous-close ATM 25100.\nS1 Kronos + learning; S2 opening gap; S3 relative fair value.\nPaper alerts only. Daily report around 16:15 IST.",
+      "sent": true
+    },
+    {
+      "id": "entry-59e6055febe047",
+      "text": "S2\nBuy Nifty 25100 PE at 133.15, Target 153.12, SL 119.84",
+      "sent": true
+    },
+    {
+      "id": "exit-59e6055febe047",
+      "text": "S2 | NIFTY 25100 PE\nTARGET: \u20b9153.12\nEvidence: completed_1m_candle\nID 59e6055febe047 | 09:20 IST",
       "sent": true
     }
   ],
