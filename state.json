@@ -21301,7 +21301,7 @@
       "target": 203.2,
       "stop": 159.03,
       "direction": "UP",
-      "status": "OPEN",
+      "status": "STOP",
       "shadow": false,
       "features_snapshot": {
         "key": "NSE_FO|44042",
@@ -21329,12 +21329,17 @@
         },
         "spot": 25195.35
       },
-      "last": 170.2,
-      "last_seen": "2027-01-01T09:39:11.172477+05:30",
-      "checked_until": "2027-01-01T09:37:00+05:30",
+      "last": 163.7,
+      "last_seen": "2027-01-01T09:41:00+05:30",
+      "checked_until": "2027-01-01T09:40:00+05:30",
       "entry_minute_excluded": true,
       "previous_close": 142.6,
-      "opening": 171.15
+      "opening": 171.15,
+      "closed": "2027-01-01T09:41:00+05:30",
+      "exit_price": 159.03,
+      "evidence": "completed_1m_candle",
+      "gross_pct": -9.999999999999998,
+      "net_estimated_pct": -10.499999999999998
     }
   ],
   "outbox": [
@@ -23731,6 +23736,11 @@
     {
       "id": "entry-2b6677873a0072",
       "text": "S2\nBuy Nifty 25300 PE at 176.7, Target 203.2, SL 159.03",
+      "sent": true
+    },
+    {
+      "id": "exit-2b6677873a0072",
+      "text": "S2 | NIFTY 25300 PE\nSTOP: \u20b9159.03\nEvidence: completed_1m_candle\nID 2b6677873a0072 | 09:41 IST",
       "sent": true
     }
   ],
