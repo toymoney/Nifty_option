@@ -4150,7 +4150,9 @@
     },
     "2027-01-01": {
       "date": "2027-01-01",
-      "diagnostics": {},
+      "diagnostics": {
+        "Kronos": "Native pretrained Kronos-mini forecast successful; no base-model fine-tuning."
+      },
       "expiry": "2027-01-05",
       "previous_date": "2026-12-31",
       "previous_spot": 25309.9,
@@ -4176,7 +4178,18 @@
           "key": "NSE_FO|44042"
         }
       },
-      "opening_done": true
+      "opening_done": true,
+      "forecast_slot": "20270101091",
+      "forecasts": [
+        {
+          "at": "2027-01-01T09:35:38.929067+05:30",
+          "return_15m": 0.000305671450270939,
+          "reference_close": 25181.5,
+          "reference_bar": "2027-01-01T09:30:00+05:30",
+          "target_bar": "2027-01-01T09:45:00+05:30",
+          "predicted_close": 25189.197265625
+        }
+      ]
     }
   },
   "trades": [
@@ -21316,9 +21329,9 @@
         },
         "spot": 25195.35
       },
-      "last": 179.4,
-      "last_seen": "2027-01-01T09:34:05.729562+05:30",
-      "checked_until": "2027-01-01T09:32:00+05:30",
+      "last": 170.2,
+      "last_seen": "2027-01-01T09:39:11.172477+05:30",
+      "checked_until": "2027-01-01T09:37:00+05:30",
       "entry_minute_excluded": true,
       "previous_close": 142.6,
       "opening": 171.15
